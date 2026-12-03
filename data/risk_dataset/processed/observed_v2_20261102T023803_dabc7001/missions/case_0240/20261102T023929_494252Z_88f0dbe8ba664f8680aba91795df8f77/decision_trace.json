@@ -1,0 +1,57 @@
+{
+  "run_id": "20261102T023929_494252Z_88f0dbe8ba664f8680aba91795df8f77",
+  "trace_version": 1,
+  "events": [
+    {
+      "trace_index": 0,
+      "kind": "environment_event_observed",
+      "state": {
+        "time_s": 49.47798686198591,
+        "position": [
+          15,
+          0
+        ],
+        "battery_wh": 78.03286165852843,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.024147727272727272,
+        "covered_cells": 34,
+        "scanned_sha256": "571e2a8ae621d28e0ec8f41ecfd0da95968e57e9b46f931ce2de29f10babcd58"
+      },
+      "telemetry_step": 17,
+      "started_event_ids": [
+        0
+      ],
+      "ended_event_ids": [],
+      "active_event_ids": [
+        0
+      ]
+    },
+    {
+      "trace_index": 1,
+      "kind": "mission_outcome",
+      "state": {
+        "time_s": 1592.229466483132,
+        "position": [
+          1,
+          1
+        ],
+        "battery_wh": 16.068655648647344,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.3181818181818182,
+        "covered_cells": 448,
+        "scanned_sha256": "3a608d11fc240ef965f0d725132981e9e0f36723894503fd1bff76947ad0446d"
+      },
+      "telemetry_step": 517,
+      "status": "returned_early",
+      "reason": "return_reserve_triggered",
+      "returned_to_base": true,
+      "replan_count": 0
+    }
+  ]
+}

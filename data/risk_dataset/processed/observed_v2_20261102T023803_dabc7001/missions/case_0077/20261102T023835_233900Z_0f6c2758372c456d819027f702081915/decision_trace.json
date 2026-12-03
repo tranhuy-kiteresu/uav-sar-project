@@ -1,0 +1,417 @@
+{
+  "run_id": "20261102T023835_233900Z_0f6c2758372c456d819027f702081915",
+  "trace_version": 1,
+  "events": [
+    {
+      "trace_index": 0,
+      "kind": "environment_event_observed",
+      "state": {
+        "time_s": 46.438966921250724,
+        "position": [
+          4,
+          4
+        ],
+        "battery_wh": 78.09700374770102,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.016973125884016973,
+        "covered_cells": 24,
+        "scanned_sha256": "39f775e0774530af40738646dc74ac079579c9a5d0640893af68a8dc1db0f6dd"
+      },
+      "telemetry_step": 15,
+      "started_event_ids": [
+        0
+      ],
+      "ended_event_ids": [],
+      "active_event_ids": [
+        0
+      ]
+    },
+    {
+      "trace_index": 1,
+      "kind": "environment_event_observed",
+      "state": {
+        "time_s": 187.27260939030165,
+        "position": [
+          39,
+          1
+        ],
+        "battery_wh": 72.34024152230546,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.0983026874115983,
+        "covered_cells": 139,
+        "scanned_sha256": "dfe0484d9f8149b1a5e48a76a441871eec021b671f842c5be7495d36659a7968"
+      },
+      "telemetry_step": 56,
+      "started_event_ids": [],
+      "ended_event_ids": [
+        0
+      ],
+      "active_event_ids": []
+    },
+    {
+      "trace_index": 2,
+      "kind": "return_planned",
+      "state": {
+        "time_s": 1517.8864736532244,
+        "position": [
+          15,
+          14
+        ],
+        "battery_wh": 18.569578393547662,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.35007072135785006,
+        "covered_cells": 495,
+        "scanned_sha256": "653bf86ecfad38e2191adceee0bd7a3bd688a3b325f68e0ae3ca437ff1878fdf"
+      },
+      "telemetry_step": 472,
+      "trigger": "return_reserve_triggered",
+      "action": "return_to_base",
+      "before": {
+        "time_s": 1517.8864736532244,
+        "position": [
+          15,
+          14
+        ],
+        "battery_wh": 18.569578393547662,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.35007072135785006,
+        "covered_cells": 495,
+        "scanned_sha256": "653bf86ecfad38e2191adceee0bd7a3bd688a3b325f68e0ae3ca437ff1878fdf"
+      },
+      "after": {
+        "time_s": 1517.8864736532244,
+        "position": [
+          15,
+          14
+        ],
+        "battery_wh": 18.569578393547662,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.35007072135785006,
+        "covered_cells": 495,
+        "scanned_sha256": "653bf86ecfad38e2191adceee0bd7a3bd688a3b325f68e0ae3ca437ff1878fdf"
+      },
+      "completed_at_s": 1517.8864736532244,
+      "simulated_delay_s": 0.0,
+      "configured_delay_s": 0.0,
+      "delay_rejection_reason": null,
+      "cpu_latency_s": 0.004861200000050303,
+      "cpu_exceeded_simulated_delay": true,
+      "goal": [
+        1,
+        1
+      ],
+      "route": [
+        [
+          15,
+          14
+        ],
+        [
+          15,
+          13
+        ],
+        [
+          14,
+          13
+        ],
+        [
+          13,
+          12
+        ],
+        [
+          12,
+          11
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "estimated_return_wh": 2.5125784065780485,
+      "candidate_costs": [
+        {
+          "route": [
+            [
+              15,
+              14
+            ],
+            [
+              15,
+              13
+            ],
+            [
+              14,
+              13
+            ],
+            [
+              13,
+              12
+            ],
+            [
+              12,
+              11
+            ],
+            [
+              11,
+              11
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              5,
+              7
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "energy_wh": 2.5125784065780485,
+          "budget_reason": null
+        },
+        {
+          "route": [
+            [
+              15,
+              14
+            ],
+            [
+              15,
+              13
+            ],
+            [
+              14,
+              12
+            ],
+            [
+              13,
+              11
+            ],
+            [
+              12,
+              10
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              10,
+              8
+            ],
+            [
+              9,
+              7
+            ],
+            [
+              8,
+              7
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              5,
+              7
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "energy_wh": 2.5125784065780485,
+          "budget_reason": null
+        }
+      ],
+      "reserve_wh": 16.0,
+      "reserve_feasible": true,
+      "energy_feasible": true,
+      "remaining_waypoints": 115
+    },
+    {
+      "trace_index": 3,
+      "kind": "mission_outcome",
+      "state": {
+        "time_s": 1580.8550220777652,
+        "position": [
+          1,
+          1
+        ],
+        "battery_wh": 16.056999986969636,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.35007072135785006,
+        "covered_cells": 495,
+        "scanned_sha256": "653bf86ecfad38e2191adceee0bd7a3bd688a3b325f68e0ae3ca437ff1878fdf"
+      },
+      "telemetry_step": 493,
+      "status": "returned_early",
+      "reason": "return_reserve_triggered",
+      "returned_to_base": true,
+      "replan_count": 0
+    }
+  ]
+}

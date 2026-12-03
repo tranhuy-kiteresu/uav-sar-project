@@ -1,0 +1,195 @@
+protocol: operational-current-state-v1
+generator_version: synthetic-operational-missions-v1
+label_scope: assumed_current_operating_envelope_not_accident_probability
+seed: 20261107
+splits:
+  train:
+    start: 7100
+    count: 120
+  validation:
+    start: 7300
+    count: 30
+  test:
+    start: 7600
+    count: 60
+steps_per_mission: 60
+step_s: 10.0
+atmosphere:
+  sea_level_pressure_pa: 101325.0
+  scale_height_m: 8434.5
+nominal:
+  altitude_m: 50.0
+  distance_controller_m: 100.0
+  pressure_deviation_pa: 0.0
+  temperature_c: 28.0
+  wind_m_s: 1.0
+  battery_ratio: 0.9
+  drain_wh_s: 0.04
+  motor_health: 1.0
+  gps_quality: 1.0
+valid_ranges:
+  altitude_m:
+  - 0
+  - 500
+  distance_controller_m:
+  - 0
+  - 10000
+  pressure_pa:
+  - 50000
+  - 110000
+  temperature_c:
+  - -30
+  - 70
+  wind_m_s:
+  - 0
+  - 30
+  battery_ratio:
+  - 0
+  - 1
+  drain_wh_s:
+  - 0
+  - 2
+  motor_health:
+  - 0
+  - 1
+  gps_quality:
+  - 0
+  - 1
+rules:
+  altitude_m:
+    direction: high
+    thresholds:
+    - 90
+    - 110
+    - 130
+    recommendation: Giảm độ cao về giới hạn nhiệm vụ nếu địa hình và chướng ngại cho
+      phép.
+  distance_controller_m:
+    direction: high
+    thresholds:
+    - 1000
+    - 1500
+    - 2000
+    recommendation: Kiểm tra liên lạc; thu hẹp phạm vi hoạt động và chuẩn bị đường
+      về.
+  pressure_deviation_pa:
+    direction: high
+    thresholds:
+    - 300
+    - 700
+    - 1200
+    recommendation: Đối chiếu cảm biến áp suất và độ cao; tạm dừng mở rộng vùng tìm
+      kiếm.
+  temperature_c:
+    direction: high
+    thresholds:
+    - 35
+    - 42
+    - 50
+    recommendation: Theo dõi nhiệt; giảm tải và cân nhắc kết thúc nhiệm vụ.
+  wind_m_s:
+    direction: high
+    thresholds:
+    - 3
+    - 4
+    - 6
+    recommendation: Đánh giá gió và đường về; không tiếp tục tìm kiếm ngoài giới hạn
+      gió đã công bố.
+  battery_ratio:
+    direction: low
+    thresholds:
+    - 0.4
+    - 0.3
+    - 0.2
+    recommendation: Kiểm tra năng lượng đường về và dự trữ; ưu tiên trở về hoặc hạ
+      cánh an toàn.
+  drain_wh_s:
+    direction: high
+    thresholds:
+    - 0.07
+    - 0.1
+    - 0.15
+    recommendation: Kiểm tra mức tiêu hao bất thường; tính lại khả năng về với pin
+      hiện tại.
+  motor_health:
+    direction: low
+    thresholds:
+    - 0.9
+    - 0.7
+    - 0.5
+    recommendation: Kiểm tra động cơ; cân nhắc hạ cánh khẩn cấp tại vị trí đã xác
+      nhận an toàn.
+  gps_quality:
+    direction: low
+    thresholds:
+    - 0.8
+    - 0.5
+    - 0.2
+    recommendation: Kiểm tra định vị; không dựa vào tọa độ không đáng tin để tự động
+      đổi đường.
+generation_ranges:
+  altitude_m:
+  - 30
+  - 150
+  distance_controller_m:
+  - 50
+  - 2500
+  pressure_deviation_pa:
+  - 0
+  - 1800
+  temperature_c:
+  - 25
+  - 58
+  wind_m_s:
+  - 0
+  - 9
+  battery_ratio:
+  - 0.1
+  - 0.95
+  drain_wh_s:
+  - 0.03
+  - 0.22
+  motor_health:
+  - 0.2
+  - 1.0
+  gps_quality:
+  - 0.05
+  - 1.0
+models:
+  decision_tree:
+    max_depth: 12
+    min_samples_leaf: 3
+  random_forest:
+    n_estimators: 120
+    max_depth: 14
+    min_samples_leaf: 2
+    n_jobs: 2
+  xgboost:
+    n_estimators: 140
+    max_depth: 4
+    learning_rate: 0.08
+    n_jobs: 2
+recommendations:
+  normal: Tiếp tục theo dõi; kiểm tra pin dự trữ và đường về trước khi mở rộng tìm
+    kiếm.
+  alert: Thông báo người điều khiển và đánh giá lại nhiệm vụ.
+  critical: Ưu tiên kiểm tra phương án về hoặc hạ cánh an toàn; người điều khiển quyết
+    định.
+  disagreement: AI và kiểm tra ngưỡng chưa thống nhất; đối chiếu cảm biến trước khi
+    quyết định.
+output_dir: data/risk_dataset/processed/operational_v1
+max_observation_age_s: 5.0
+development_seen_test_seeds:
+  start: 7400
+  count: 60
+  reason: first_nine_used_by_early_unit_fixture_before_official_training
+dynamics:
+  amplitude_range:
+  - 0.75
+  - 1.0
+  progress_noise_std: 0.025
+  normal_altitude_range_m:
+  - 35.0
+  - 70.0
+  battery_start_ratio: 0.95
+  battery_drop_ratio: 0.35

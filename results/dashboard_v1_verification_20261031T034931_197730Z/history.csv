@@ -1,0 +1,3 @@
+﻿run_id,method,scenario_id,seed,status,termination_reason,is_finalized,distance_m,energy_used_wh,battery_wh,coverage,weighted_coverage
+20261031T022509_197608Z_272b90388e3b4380a15f814b9fd81d49,m3,S01,42,returned_early,plan_exhausted,True,633.1370849898476,7.442809041582064,72.55719095841812,0.9777777777777777,0.9846153846153847
+20261031T022508_757429Z_5466f1e845c74e979be46f4a08bf3314,m2,S01,42,completed,coverage_complete_and_returned,True,1096.98484809835,12.788762623041784,67.21123737695842,1.0,1.0

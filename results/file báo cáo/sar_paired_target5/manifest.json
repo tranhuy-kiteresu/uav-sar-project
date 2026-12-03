@@ -1,0 +1,470 @@
+{
+  "protocol": "sar-paired-detection-target-v1",
+  "target": 5,
+  "profile": "extended",
+  "split": "test",
+  "created_at_utc": "2026-12-03T06:03:08.888796+00:00",
+  "corpus_manifest_sha256": "48cd38258d06a72920f282ba959b5afd2e3271f7b1f9fde44df52db0e8ab6f94",
+  "sensor_seed": 20261203,
+  "search_stop_rule": "unknown-victim-count",
+  "mission": {
+    "version": "corpus-sar-autonomy-v1",
+    "mission_id": "SAR-MISSION-002",
+    "search_area_xyxy": [
+      0,
+      0,
+      39,
+      39
+    ],
+    "launch_xy": null,
+    "waypoints_xy": [],
+    "altitude_m": 50.0,
+    "speed_m_s": 5.5,
+    "max_duration_s": 2400,
+    "reserve_percent": 20.0,
+    "weather": {
+      "max_wind_m_s": 4.0,
+      "min_gps_quality": 0.2,
+      "min_link_quality": 0.2
+    },
+    "search_mode": "priority",
+    "uav_count": 1,
+    "no_target_timeout_s": 240.0,
+    "max_battery_temperature_c": 50.0,
+    "sensor_ready": true,
+    "faults": [],
+    "conditions": {
+      "seed": 20261203,
+      "wind_scale": 1.0,
+      "gust_at_s": 90.0,
+      "gust_duration_s": 60.0,
+      "gust_m_s": 0.0,
+      "max_instability": 0.9,
+      "motor_start_c": 32.0,
+      "motor_limit_c": 80.0,
+      "motor_load": 1.0,
+      "detection_probability": 0.85
+    }
+  },
+  "battery": {
+    "battery_id": "BAT-SAR-STANDARD",
+    "remaining_percent": 100.0,
+    "design_capacity_wh": 160,
+    "temperature_c": 29.0,
+    "charge_cycles": 28,
+    "design_cycle_life": 500,
+    "health_percent": 98.0
+  },
+  "maps": [
+    {
+      "map_id": "SAR-0003",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0012",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0013",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0024",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0031",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0033",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0044",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0070",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0077",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0079",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0084",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0093",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0099",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0101",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0112",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0142",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0149",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0153",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0157",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0167",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0174",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0183",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0191",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0199",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0205",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0206",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0210",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0224",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0225",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0252",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0254",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0259",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0265",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0272",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0301",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0306",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0317",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0384",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0386",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0400",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0401",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0417",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0421",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0426",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0430",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0431",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0444",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0448",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0450",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0453",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0459",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0505",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0509",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0525",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0532",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0542",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0543",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0564",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0565",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0573",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0575",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0587",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0595",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0598",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0626",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0634",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0638",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0650",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0660",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0680",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0682",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0698",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0705",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0724",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0746",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0752",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0766",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0771",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0779",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0818",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0826",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0836",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0853",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0864",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0869",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0880",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0882",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0886",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0890",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0895",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0898",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0910",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0915",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0923",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0926",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0927",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0929",
+      "difficulty": "medium"
+    },
+    {
+      "map_id": "SAR-0937",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0939",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0940",
+      "difficulty": "easy"
+    },
+    {
+      "map_id": "SAR-0966",
+      "difficulty": "hard"
+    },
+    {
+      "map_id": "SAR-0974",
+      "difficulty": "medium"
+    }
+  ],
+  "expected_runs": 306,
+  "bootstrap_samples": 3000
+}

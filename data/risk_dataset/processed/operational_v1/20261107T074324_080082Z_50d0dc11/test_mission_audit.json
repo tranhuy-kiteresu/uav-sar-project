@@ -1,0 +1,23 @@
+{
+  "source_predictions_sha256": "17326b1054c8f0b7cefa6348692a04f28880c85a9a18e1039ede8e88e8fe8528",
+  "independent_unit": "whole synthetic mission; contiguous episodes within a mission are correlated",
+  "test_missions": 60,
+  "models": {
+    "decision_tree": {
+      "missions_with_critical": 54,
+      "missions_with_all_critical_samples_missed": 0
+    },
+    "random_forest": {
+      "missions_with_critical": 54,
+      "missions_with_all_critical_samples_missed": 2
+    },
+    "xgboost": {
+      "missions_with_critical": 54,
+      "missions_with_all_critical_samples_missed": 3
+    },
+    "rule": {
+      "missions_with_critical": 54,
+      "missions_with_all_critical_samples_missed": 0
+    }
+  }
+}

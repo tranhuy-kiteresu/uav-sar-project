@@ -1,0 +1,47 @@
+# Preregistered S01-only policy change; reference parameters are assumptions.
+experiments:
+  profile: victim_search_s01_v1
+  methods: [m2, belief_search]
+  time_budget_s: 900.0
+map:
+  generator_version: connected-quality-v2
+  quality_gate:
+    min_reachable_fraction: 0.5
+    max_attempts: 32
+    max_placement_draws: 10000
+flight_limits:
+  max_wind_m_s: 4.0
+  provenance: assumed_reference_simulation_not_hardware
+search_study:
+  version: victim-belief-search-s01-v1
+  sensor_seed_offset: 200000
+  minimum_expected_gain: 0.0001
+  max_decisions: 2000
+  discovery_fraction_targets: [0.25, 0.5, 0.75, 1.0]
+  belief_assumption: independent_Bernoulli_cells_not_count_or_separation_conditioned
+  sensor_contract: keyed_position_visit_v1_assumed_Pd
+  physics_contract:
+    wind: legacy_projection_v1_unused_in_zero_wind_study
+    turning: not_modeled
+    scan: legacy_atomic_move_plus_scan_including_return
+    initial_scan: legacy_free_initial_observation
+    clock: simulation_action_time_CPU_wall_separate_no_realtime_guarantee
+  connector_contract: geometric_shortest_then_priced_S01_no_wind_no_turn_cost
+research:
+  workers: 2
+  evaluation_start_seed: 5100
+  evaluation_count: 30
+  pilot_seeds: [95010, 95011]
+  pilot_methods: [m2, belief_search]
+  methods: [m2, belief_search]
+  candidate_method: belief_search
+  scenarios: [scenarios/s01_static_clear.yaml]
+  validation_seeds: [5200, 5201, 5202, 5203, 5204, 5205, 5206, 5207, 5208, 5209,
+    5210, 5211, 5212, 5213, 5214, 5215, 5216, 5217, 5218, 5219,
+    5220, 5221, 5222, 5223, 5224, 5225, 5226, 5227, 5228, 5229]
+  validation_methods: [m2, belief_search]
+  validation_candidate: belief_search
+  validation_scenarios: [scenarios/s01_static_clear.yaml]
+  planner_seed_offset: 100000
+  bootstrap_repetitions: 2000
+  bootstrap_seed: 20261105

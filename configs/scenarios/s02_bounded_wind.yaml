@@ -1,0 +1,11 @@
+scenario_id: S02_BOUND
+description: Reference wind ramp inside the assumed 4 m/s envelope
+weather:
+  wind_speed_profile: ramp
+  wind_speed: 0.0
+  wind_max: 2.8
+  wind_ramp_duration_s: 120.0
+  wind_dir_deg: 45.0
+  temperature: 28.0
+dynamic_events: []
+faults: {}

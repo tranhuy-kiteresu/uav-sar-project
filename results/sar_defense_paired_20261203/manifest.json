@@ -1,0 +1,177 @@
+{
+  "protocol": "paired-corpus-defense-v1",
+  "registered_at_utc": "2026-12-02T17:37:19.346394+00:00",
+  "map_selection_seed": 20261203,
+  "split": "test",
+  "per_tier": 4,
+  "corpus_manifest_sha256": "48cd38258d06a72920f282ba959b5afd2e3271f7b1f9fde44df52db0e8ab6f94",
+  "maps": [
+    {
+      "map_id": "SAR-0205",
+      "difficulty": "easy",
+      "files": {
+        "scenario.json": "a19996bd161ee64d8f841dda7b343ee3fa6d647c3882ffc0acaa82eb28874165",
+        "labels.json": "84afc96a5fad6822c20c0c599b11f92117cdc1fe11b1ebb3a59aa747c75e9dec",
+        "layers.npz": "548d169872e1c68fcfb69b8c7a39c67b7e15fcc6d01db455706c4740e144ae15",
+        "map.png": "34fabcb57012302d06be1827e54c4677289b149588c22f4e43354793a4c6569c"
+      }
+    },
+    {
+      "map_id": "SAR-0070",
+      "difficulty": "easy",
+      "files": {
+        "scenario.json": "ab5f93522567f190ea02d7ba80dc2537d3de8f5e2e5e62d9627c368566122f2f",
+        "labels.json": "de1fbc6abad3697490c2665dde346226ad51bb897e728b33d199f96d542c63c7",
+        "layers.npz": "4a3c95477b4910129b44846f2680145143b724c09fabe14b0ce62bb597210749",
+        "map.png": "ef899fb3da03a933fbcde560fb7a6ca146421d173f8f71b6f7b6b06f255a65b9"
+      }
+    },
+    {
+      "map_id": "SAR-0301",
+      "difficulty": "easy",
+      "files": {
+        "scenario.json": "b2d1ebbaa0410c0a9edacb05e8c5692dab3381167221596c8b8739f4be3142e5",
+        "labels.json": "af8c147113883343c589ce5f31e7739057fec7572a99a55a6a6c98593c8a5c89",
+        "layers.npz": "4d99b5d1e2cf0120ef61568cfbda1dc7ee8558f4342f0da1d24774ec85c1ade5",
+        "map.png": "19bf18a4c6e0e046f22e8819bff0d6b939d33fa067d9934cc7c8ec6ed9243cef"
+      }
+    },
+    {
+      "map_id": "SAR-0595",
+      "difficulty": "easy",
+      "files": {
+        "scenario.json": "997bdf39d2a2ddd8ab12980a71c5300379440b548767e81d551073934f01ab68",
+        "labels.json": "7290af2782b3e9a80cba8aa99cc5bc62e9ec55e5bf9bee74ca0a3c0af144fd2a",
+        "layers.npz": "9dc67f11968d235fe63ed2e329c502e3fbeebc143bb61cf13e84e724105f13b7",
+        "map.png": "95d23cbe6c48c60e4e6f9309b7fb81f3272130ad434ea972f63f9f522e94844f"
+      }
+    },
+    {
+      "map_id": "SAR-0587",
+      "difficulty": "medium",
+      "files": {
+        "scenario.json": "60f880c1ba9ce10027c019e0227f969b24f47a50acf1e6b45ba0004cc8da5155",
+        "labels.json": "b0ed027f338384b18413e82e41e130b5f88b55b0c5a93fc281bcb83c7ebeb406",
+        "layers.npz": "487fe00fb82ead8ed02b260a5397562a0616e7cfb5e2a3200f3c61577970996e",
+        "map.png": "61d0fce6b58ca1d460d4f5ec444f34550689169081f78e67e061df23f6a3f02e"
+      }
+    },
+    {
+      "map_id": "SAR-0638",
+      "difficulty": "medium",
+      "files": {
+        "scenario.json": "a86ddcfde090ac3e90eb7233ab91e22815f88e647eb4fa7f8b80b21252fcf214",
+        "labels.json": "09e3d5761dd3588c1676c3a93ad9b43201bba90de8f7eb2e2b470e8ccc065167",
+        "layers.npz": "573b6d0f60d7e25106b0898c8a142e6cc3c3b6acdd4a36e670021958958d23a5",
+        "map.png": "62c3c360e295752d6c7ff6859ba58bce223c7c875fffe56f15e5f72b8be0e3d6"
+      }
+    },
+    {
+      "map_id": "SAR-0191",
+      "difficulty": "medium",
+      "files": {
+        "scenario.json": "6cc8b10448b0245bc2780b9be296c0cc5649a4b728fc2161bdb6a4912dd838ea",
+        "labels.json": "4c09df6d40a94ad2e2302a169f564448136fe0f31c255b2ae04f5a676f64a8e1",
+        "layers.npz": "8d88066c859763f5d8ff34413a4dbdcda3dfb4beeb490c4ae08c22f301c81ff2",
+        "map.png": "26a14900ee99d4d8ec8fd52d92a43a33e1f06fef666b54170a89a30d74e712da"
+      }
+    },
+    {
+      "map_id": "SAR-0746",
+      "difficulty": "medium",
+      "files": {
+        "scenario.json": "fb9791b7776e831e2328f1c48c200eee6e31cc3978d6c3e6b538aa41ab5b9e36",
+        "labels.json": "aa6e465d6c13f14419f6bf262a696286b131595e322f55b288aded3030305e9c",
+        "layers.npz": "f98cb827b1d50c8e39c4baeadf6496b157853a90c57f99bd4a054e07b0514a39",
+        "map.png": "61cdc4f2ddf242692b2a28fd9149d031e300aaa68e40b2af9d43b250efb87b67"
+      }
+    },
+    {
+      "map_id": "SAR-0174",
+      "difficulty": "hard",
+      "files": {
+        "scenario.json": "41bf7914acba80f56de9611fcf14d32840206a013d5a8d4b69f1be7405b365fc",
+        "labels.json": "9e576379b2d3042705da760185ddf756c76959e702f26357e86884d78bf81556",
+        "layers.npz": "13efb8f1965a80bf42a8d8d469d27b5550fa890423f5ab364869e143ca0b7881",
+        "map.png": "dbaa953b2624cb745933696b7882f1d78bc9c3808d78b80d5545a068b398662c"
+      }
+    },
+    {
+      "map_id": "SAR-0093",
+      "difficulty": "hard",
+      "files": {
+        "scenario.json": "e605a3394f02ed17e6814b08f16d7600c0f7afbe1d1422a31dab014f5944a493",
+        "labels.json": "5a0178b518637f2f9795216a0c8af32aabbe8f5313b34c035e4d4e60067fea01",
+        "layers.npz": "4e4f688aa83d41fe09dcabd092c6e2081b301df83ef508def4dd17041de345fb",
+        "map.png": "615bdac7f0dc7adf9925a7466593bf13f35526ad47a8113206570cc3f6274730"
+      }
+    },
+    {
+      "map_id": "SAR-0771",
+      "difficulty": "hard",
+      "files": {
+        "scenario.json": "957e583924b5cf599233cbe3a50b9e5be216ebc02f94cb4cf142b74740b27c7a",
+        "labels.json": "56c4b9e1794b34a3b9141b72678569d11b8c8d45ed8298af47caa952c6c4a76e",
+        "layers.npz": "99f8802b017c01932fffe7c3413ea7612064c9c45c0b6657de1a831dee758ff9",
+        "map.png": "f16fdc7affa508755ffb3e71bcb48f21d667419ebcff50341562a5c71dc4534b"
+      }
+    },
+    {
+      "map_id": "SAR-0864",
+      "difficulty": "hard",
+      "files": {
+        "scenario.json": "71770fe02b82f3e8b345099493b8e3fb52f88f3e6482e04de18dbe1bfe3baca7",
+        "labels.json": "1371cf27ccb05b1377fe12a33490b557704ff89a239aeae26fe535a3d0f87ce6",
+        "layers.npz": "39a714b9fd3768cfbf04bb28c3177e04819b7c921fd63dfee5717d84691de556",
+        "map.png": "86107ed102da0e62bbb7e0bcd27f459e7ebffd868094d0aca59177728f862ea3"
+      }
+    }
+  ],
+  "settings": {
+    "baseline": [
+      {},
+      {},
+      {}
+    ],
+    "battery_limited": [
+      {},
+      {},
+      {
+        "remaining_percent": 34.0
+      }
+    ],
+    "motor_heating": [
+      {},
+      {
+        "motor_start_c": 68.0,
+        "motor_load": 2.2
+      },
+      {}
+    ],
+    "midflight_gust": [
+      {},
+      {
+        "gust_at_s": 60.0,
+        "gust_duration_s": 80.0,
+        "gust_m_s": 5.0
+      },
+      {}
+    ],
+    "poor_detection": [
+      {},
+      {
+        "detection_probability": 0.25
+      },
+      {}
+    ]
+  },
+  "strategies": {
+    "sweep": "Quét zíc-zắc + A*",
+    "priority": "Ưu tiên P1/P2 theo khoảng cách + A*",
+    "risk": "Ưu tiên P1/P2 theo rủi ro + A*"
+  },
+  "primary_metric": "number of detected victims",
+  "planning_rule": "AI advice disabled identically; same underlying runtime and sensor seed",
+  "uncertainty_method": "descriptive bootstrap resampling the map; five scenarios are repeated measurements",
+  "expected_runs": 180
+}

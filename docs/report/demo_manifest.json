@@ -1,0 +1,25 @@
+{
+  "selection": "first registered environment seed, illustrative only",
+  "seed": 6100,
+  "study_code": "SAR-P12-EVAL",
+  "runs": {
+    "m2": {
+      "run_id": "20261107T073855_833058Z_b4c09b682d68464fbc0f243a18423f8d",
+      "path": "data/scenarios_output/assignment_evaluation_20261107_v1/runs/case_0000/20261107T073855_833058Z_b4c09b682d68464fbc0f243a18423f8d",
+      "victims_found": 5,
+      "victims_total": 8,
+      "coverage": 0.64,
+      "status": "returned_early",
+      "returned_with_reserve": true
+    },
+    "belief_search": {
+      "run_id": "20261107T073855_832055Z_a9c96ee32e3842f7a9054e392c178f63",
+      "path": "data/scenarios_output/assignment_evaluation_20261107_v1/runs/case_0001/20261107T073855_832055Z_a9c96ee32e3842f7a9054e392c178f63",
+      "victims_found": 8,
+      "victims_total": 8,
+      "coverage": 0.9933333333333333,
+      "status": "returned_early",
+      "returned_with_reserve": true
+    }
+  }
+}

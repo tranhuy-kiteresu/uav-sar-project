@@ -1,0 +1,97 @@
+{
+  "new_missions": 420,
+  "same_world_pairs": 210,
+  "source_missions_including_development": 540,
+  "contributing_missions": 532,
+  "zero_window_sources": [
+    {
+      "run_id": "20261102T023812_793115Z_5737c4212f604c8ba6478b27b2800500",
+      "seed": 2003,
+      "split": "train",
+      "reason": "observation_stale_or_missing_return"
+    },
+    {
+      "run_id": "20261102T023812_802640Z_8d63e67b3de74752bd105afc807639ef",
+      "seed": 2003,
+      "split": "train",
+      "reason": "observation_stale_or_missing_return"
+    },
+    {
+      "run_id": "20261102T023823_919843Z_81bd76a6018344aebaba4d8cdf491f4e",
+      "seed": 2020,
+      "split": "train",
+      "reason": "observation_stale_or_missing_return"
+    },
+    {
+      "run_id": "20261102T023824_307006Z_e74f7cc0555a4c8aa989455d7dee58ab",
+      "seed": 2020,
+      "split": "train",
+      "reason": "observation_stale_or_missing_return"
+    },
+    {
+      "run_id": "20261102T023832_190140Z_cb00e293c4594707914d373bf1cf859e",
+      "seed": 2003,
+      "split": "train",
+      "reason": "observation_stale_or_missing_return"
+    },
+    {
+      "run_id": "20261102T023832_634053Z_9e7410b2cba24ed9912541113530f6ab",
+      "seed": 2003,
+      "split": "train",
+      "reason": "observation_stale_or_missing_return"
+    },
+    {
+      "run_id": "20261102T023842_209185Z_ce9f1a39fa714f2caa92e876d32d35b1",
+      "seed": 2020,
+      "split": "train",
+      "reason": "observation_stale_or_missing_return"
+    },
+    {
+      "run_id": "20261102T023842_232291Z_388fa7049783468e9aa06545e0ee7ebd",
+      "seed": 2020,
+      "split": "train",
+      "reason": "observation_stale_or_missing_return"
+    }
+  ],
+  "physical_telemetry_rows_audited": 240956,
+  "observation_records_audited": 202967,
+  "future_labels_recomputed": 236198,
+  "dataset_rows": 236198,
+  "statuses_including_development": {
+    "returned_early": 540
+  },
+  "source_zip_dataset_and_source_archives_verified": true,
+  "model_reload_predictions_match": true,
+  "test_by_policy_support": [
+    {
+      "method": "row_order",
+      "rows": 15421,
+      "missions": 30,
+      "critical_rows": 828,
+      "critical_missions": 25,
+      "critical_seed_groups": 25,
+      "critical_recall": 0.8840579710144928
+    },
+    {
+      "method": "row_rule",
+      "rows": 12264,
+      "missions": 30,
+      "critical_rows": 31,
+      "critical_missions": 6,
+      "critical_seed_groups": 6,
+      "critical_recall": 0.4838709677419355
+    }
+  ],
+  "predictive_difference": {
+    "metric": "macroF1 selected minus observed-route rule",
+    "independent_seed_groups": 30,
+    "mean_observed_delta": 0.1642200526496771,
+    "paired_group_bootstrap_95": [
+      0.14562989149291514,
+      0.1875627679354795
+    ],
+    "model_reselected": false
+  },
+  "mission_benefit_demonstrated": false,
+  "m4_enabled": false
+}

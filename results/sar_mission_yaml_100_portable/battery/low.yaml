@@ -1,0 +1,7 @@
+battery_id: BAT-SAR-LOW
+remaining_percent: 12.0
+design_capacity_wh: 80.0
+temperature_c: 29.0
+charge_cycles: 28
+design_cycle_life: 500
+health_percent: 98.0

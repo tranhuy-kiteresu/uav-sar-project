@@ -1,0 +1,19 @@
+BATTERY_INSUFFICIENT: {severity: high, cause: "Năng lượng khả dụng không đủ cho chặng bay và đường về có dự trữ.", action: reject, can_continue: false}
+GPS_LOSS: {severity: critical, cause: "Mất định vị khi bay.", action: stop, can_continue: false}
+LINK_LOSS: {severity: high, cause: "Mất hoặc suy giảm liên lạc với trạm.", action: return, can_continue: false}
+LOW_BATTERY: {severity: high, cause: "Pin yếu hoặc dự trữ cho đường về sắp không đủ.", action: return, can_continue: false}
+HIGH_WIND: {severity: high, cause: "Gió đo được vượt giới hạn nhiệm vụ.", action: return, can_continue: false}
+SENSOR_FAULT: {severity: high, cause: "Camera hoặc cảm biến tìm kiếm không khả dụng.", action: return, can_continue: false}
+NO_TARGET: {severity: medium, cause: "Quá thời gian theo dõi mà chưa có phát hiện mới.", action: review_search, can_continue: true}
+COLLISION: {severity: critical, cause: "Va chạm giả lập hoặc bước bay không hợp lệ.", action: stop, can_continue: false}
+BATTERY_OVERHEAT: {severity: critical, cause: "Nhiệt độ pin vượt ngưỡng cấu hình.", action: return, can_continue: false}
+NO_FLY: {severity: high, cause: "Ô cấm bay xuất hiện trên vùng hoạt động.", action: return, can_continue: false}
+MOTOR_FAULT: {severity: critical, cause: "Lỗi động cơ.", action: stop, can_continue: false}
+TIME_BUDGET: {severity: medium, cause: "Cần dành thời gian còn lại để về trạm.", action: return, can_continue: false}
+RETURN_UNAVAILABLE: {severity: critical, cause: "Không có đường về hợp lệ trong ngân sách hoặc mất định vị.", action: stop, can_continue: false}
+GPS_PREFLIGHT: {severity: high, cause: "Định vị ở trạm không đạt ngưỡng trước khi bay.", action: reject, can_continue: false}
+WAYPOINT_UNAVAILABLE: {severity: high, cause: "Điểm bay cấu hình nằm ngoài vùng có thể điều hướng.", action: reject, can_continue: false}
+WIND_INSTABILITY: {severity: high, cause: "Gió và nhiễu động làm chỉ số mất ổn định vượt ngưỡng.", action: return, can_continue: false}
+WIND_GUST_LIMIT: {severity: high, cause: "Gió giật vượt giới hạn trên chặng bay đang xét.", action: return, can_continue: false}
+MOTOR_OVERHEAT: {severity: high, cause: "Nhiệt động cơ vượt ngưỡng quy định của lượt mô phỏng.", action: return, can_continue: false}
+MOTOR_THERMAL_LIMIT: {severity: critical, cause: "Nhiệt động cơ vượt ngưỡng dừng mô phỏng.", action: stop, can_continue: false}

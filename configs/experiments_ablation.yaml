@@ -1,0 +1,27 @@
+# Frozen full-size S01 ablation; validation is a separate development cohort.
+experiments:
+  profile: research_ablation
+  repetitions: 30
+  time_budget_s: null
+chromosome:
+  waypoint_strategy: row_endpoints
+  permutation_mutation_weights: [0.35, 0.30, 0.35]
+ga:
+  population_size: 80
+  generations: 150
+  elitism_count: 5
+  tournament_size: 3
+  crossover_prob: 0.85
+  mutation_prob: 0.15
+early_stop:
+  no_improve_generations: 30
+  target_fitness: 0.0
+research:
+  workers: 4
+  evaluation_start_seed: 1100
+  evaluation_count: 30
+  pilot_seeds: [9000, 9001]
+  methods: [row_order, row_random, m3]
+  scenarios: [scenarios/s01_static_clear.yaml]
+  validation_seeds: [9002, 9003]
+  validation_scenarios: [scenarios/s02_wind_gust.yaml, scenarios/s03_new_danger_zone.yaml]

@@ -1,0 +1,15 @@
+scenario_id: S02
+description: "Gió mạnh tăng dần — Dynamic Risk từ môi trường"
+purpose: "Kiểm tra M4 có re-plan khi gió vượt ngưỡng không; so sánh energy cost M1-M4"
+
+weather:
+  wind_speed_profile: "ramp"
+  wind_speed: 2.0          # m/s ban đầu
+  wind_max: 18.0           # m/s đỉnh (≥ 15 → High risk)
+  wind_ramp_duration_s: 240.0   # 4 phút để đạt wind_max
+  wind_dir_deg: 45.0       # hướng Đông-Bắc (đây là headwind cho hành trình điển hình)
+  temperature: 25.0
+
+dynamic_events: []
+
+faults: {}

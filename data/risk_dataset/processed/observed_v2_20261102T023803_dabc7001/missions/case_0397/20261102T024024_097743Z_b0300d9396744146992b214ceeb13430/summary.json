@@ -1,0 +1,4400 @@
+{
+  "status": "returned_early",
+  "termination_reason": "return_reserve_triggered",
+  "partial": false,
+  "search_stop_reason": "return_reserve_triggered",
+  "returned_to_base": true,
+  "returned_with_reserve": true,
+  "return_reserve_shortfall_wh": 0.0,
+  "coverage_complete": false,
+  "final_position": [
+    1,
+    1
+  ],
+  "distance_m": 5388.599564173219,
+  "time_s": 1573.2414076543985,
+  "environment_time_s": 1573.2414076543985,
+  "energy_used_wh": 63.98316109298294,
+  "battery_wh": 16.016838907017387,
+  "coverage": 0.3273766976411723,
+  "weighted_coverage": 0.32920925228617537,
+  "coverage_by_zone": {
+    "P1": 0.2903225806451613,
+    "P2": 0.3867924528301887,
+    "P3": 0.3198494825964252
+  },
+  "victims_found": 3,
+  "victims_total": 8,
+  "found_victim_ids": [
+    2,
+    5,
+    7
+  ],
+  "covered_cells": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      18,
+      0
+    ],
+    [
+      19,
+      0
+    ],
+    [
+      24,
+      0
+    ],
+    [
+      25,
+      0
+    ],
+    [
+      26,
+      0
+    ],
+    [
+      27,
+      0
+    ],
+    [
+      28,
+      0
+    ],
+    [
+      29,
+      0
+    ],
+    [
+      30,
+      0
+    ],
+    [
+      31,
+      0
+    ],
+    [
+      32,
+      0
+    ],
+    [
+      33,
+      0
+    ],
+    [
+      34,
+      0
+    ],
+    [
+      35,
+      0
+    ],
+    [
+      36,
+      0
+    ],
+    [
+      37,
+      0
+    ],
+    [
+      38,
+      0
+    ],
+    [
+      39,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      7,
+      1
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      9,
+      1
+    ],
+    [
+      17,
+      1
+    ],
+    [
+      18,
+      1
+    ],
+    [
+      19,
+      1
+    ],
+    [
+      24,
+      1
+    ],
+    [
+      25,
+      1
+    ],
+    [
+      26,
+      1
+    ],
+    [
+      27,
+      1
+    ],
+    [
+      28,
+      1
+    ],
+    [
+      29,
+      1
+    ],
+    [
+      30,
+      1
+    ],
+    [
+      31,
+      1
+    ],
+    [
+      32,
+      1
+    ],
+    [
+      33,
+      1
+    ],
+    [
+      34,
+      1
+    ],
+    [
+      35,
+      1
+    ],
+    [
+      36,
+      1
+    ],
+    [
+      37,
+      1
+    ],
+    [
+      38,
+      1
+    ],
+    [
+      39,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      8,
+      2
+    ],
+    [
+      9,
+      2
+    ],
+    [
+      10,
+      2
+    ],
+    [
+      11,
+      2
+    ],
+    [
+      12,
+      2
+    ],
+    [
+      16,
+      2
+    ],
+    [
+      17,
+      2
+    ],
+    [
+      18,
+      2
+    ],
+    [
+      19,
+      2
+    ],
+    [
+      20,
+      2
+    ],
+    [
+      21,
+      2
+    ],
+    [
+      22,
+      2
+    ],
+    [
+      23,
+      2
+    ],
+    [
+      24,
+      2
+    ],
+    [
+      25,
+      2
+    ],
+    [
+      26,
+      2
+    ],
+    [
+      27,
+      2
+    ],
+    [
+      28,
+      2
+    ],
+    [
+      29,
+      2
+    ],
+    [
+      30,
+      2
+    ],
+    [
+      31,
+      2
+    ],
+    [
+      32,
+      2
+    ],
+    [
+      33,
+      2
+    ],
+    [
+      34,
+      2
+    ],
+    [
+      35,
+      2
+    ],
+    [
+      36,
+      2
+    ],
+    [
+      37,
+      2
+    ],
+    [
+      38,
+      2
+    ],
+    [
+      39,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      8,
+      3
+    ],
+    [
+      9,
+      3
+    ],
+    [
+      10,
+      3
+    ],
+    [
+      11,
+      3
+    ],
+    [
+      12,
+      3
+    ],
+    [
+      13,
+      3
+    ],
+    [
+      15,
+      3
+    ],
+    [
+      16,
+      3
+    ],
+    [
+      17,
+      3
+    ],
+    [
+      19,
+      3
+    ],
+    [
+      20,
+      3
+    ],
+    [
+      21,
+      3
+    ],
+    [
+      25,
+      3
+    ],
+    [
+      26,
+      3
+    ],
+    [
+      27,
+      3
+    ],
+    [
+      28,
+      3
+    ],
+    [
+      29,
+      3
+    ],
+    [
+      30,
+      3
+    ],
+    [
+      35,
+      3
+    ],
+    [
+      36,
+      3
+    ],
+    [
+      37,
+      3
+    ],
+    [
+      38,
+      3
+    ],
+    [
+      39,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      10,
+      4
+    ],
+    [
+      11,
+      4
+    ],
+    [
+      12,
+      4
+    ],
+    [
+      14,
+      4
+    ],
+    [
+      15,
+      4
+    ],
+    [
+      16,
+      4
+    ],
+    [
+      19,
+      4
+    ],
+    [
+      20,
+      4
+    ],
+    [
+      21,
+      4
+    ],
+    [
+      25,
+      4
+    ],
+    [
+      26,
+      4
+    ],
+    [
+      28,
+      4
+    ],
+    [
+      29,
+      4
+    ],
+    [
+      30,
+      4
+    ],
+    [
+      31,
+      4
+    ],
+    [
+      32,
+      4
+    ],
+    [
+      33,
+      4
+    ],
+    [
+      34,
+      4
+    ],
+    [
+      35,
+      4
+    ],
+    [
+      36,
+      4
+    ],
+    [
+      37,
+      4
+    ],
+    [
+      38,
+      4
+    ],
+    [
+      39,
+      4
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      10,
+      5
+    ],
+    [
+      11,
+      5
+    ],
+    [
+      12,
+      5
+    ],
+    [
+      13,
+      5
+    ],
+    [
+      14,
+      5
+    ],
+    [
+      15,
+      5
+    ],
+    [
+      19,
+      5
+    ],
+    [
+      20,
+      5
+    ],
+    [
+      25,
+      5
+    ],
+    [
+      26,
+      5
+    ],
+    [
+      29,
+      5
+    ],
+    [
+      30,
+      5
+    ],
+    [
+      31,
+      5
+    ],
+    [
+      32,
+      5
+    ],
+    [
+      33,
+      5
+    ],
+    [
+      34,
+      5
+    ],
+    [
+      35,
+      5
+    ],
+    [
+      36,
+      5
+    ],
+    [
+      37,
+      5
+    ],
+    [
+      38,
+      5
+    ],
+    [
+      39,
+      5
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      10,
+      6
+    ],
+    [
+      11,
+      6
+    ],
+    [
+      12,
+      6
+    ],
+    [
+      13,
+      6
+    ],
+    [
+      14,
+      6
+    ],
+    [
+      18,
+      6
+    ],
+    [
+      19,
+      6
+    ],
+    [
+      20,
+      6
+    ],
+    [
+      25,
+      6
+    ],
+    [
+      26,
+      6
+    ],
+    [
+      30,
+      6
+    ],
+    [
+      31,
+      6
+    ],
+    [
+      32,
+      6
+    ],
+    [
+      33,
+      6
+    ],
+    [
+      34,
+      6
+    ],
+    [
+      35,
+      6
+    ],
+    [
+      36,
+      6
+    ],
+    [
+      37,
+      6
+    ],
+    [
+      38,
+      6
+    ],
+    [
+      39,
+      6
+    ],
+    [
+      0,
+      7
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      9,
+      7
+    ],
+    [
+      10,
+      7
+    ],
+    [
+      11,
+      7
+    ],
+    [
+      12,
+      7
+    ],
+    [
+      13,
+      7
+    ],
+    [
+      14,
+      7
+    ],
+    [
+      15,
+      7
+    ],
+    [
+      16,
+      7
+    ],
+    [
+      17,
+      7
+    ],
+    [
+      18,
+      7
+    ],
+    [
+      19,
+      7
+    ],
+    [
+      20,
+      7
+    ],
+    [
+      25,
+      7
+    ],
+    [
+      26,
+      7
+    ],
+    [
+      29,
+      7
+    ],
+    [
+      30,
+      7
+    ],
+    [
+      31,
+      7
+    ],
+    [
+      32,
+      7
+    ],
+    [
+      33,
+      7
+    ],
+    [
+      34,
+      7
+    ],
+    [
+      35,
+      7
+    ],
+    [
+      36,
+      7
+    ],
+    [
+      37,
+      7
+    ],
+    [
+      38,
+      7
+    ],
+    [
+      39,
+      7
+    ],
+    [
+      0,
+      8
+    ],
+    [
+      5,
+      8
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      9,
+      8
+    ],
+    [
+      10,
+      8
+    ],
+    [
+      11,
+      8
+    ],
+    [
+      12,
+      8
+    ],
+    [
+      13,
+      8
+    ],
+    [
+      14,
+      8
+    ],
+    [
+      15,
+      8
+    ],
+    [
+      16,
+      8
+    ],
+    [
+      17,
+      8
+    ],
+    [
+      18,
+      8
+    ],
+    [
+      19,
+      8
+    ],
+    [
+      20,
+      8
+    ],
+    [
+      25,
+      8
+    ],
+    [
+      26,
+      8
+    ],
+    [
+      27,
+      8
+    ],
+    [
+      28,
+      8
+    ],
+    [
+      29,
+      8
+    ],
+    [
+      30,
+      8
+    ],
+    [
+      31,
+      8
+    ],
+    [
+      32,
+      8
+    ],
+    [
+      33,
+      8
+    ],
+    [
+      34,
+      8
+    ],
+    [
+      35,
+      8
+    ],
+    [
+      36,
+      8
+    ],
+    [
+      37,
+      8
+    ],
+    [
+      38,
+      8
+    ],
+    [
+      39,
+      8
+    ],
+    [
+      0,
+      9
+    ],
+    [
+      1,
+      9
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      3,
+      9
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      5,
+      9
+    ],
+    [
+      6,
+      9
+    ],
+    [
+      7,
+      9
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      9,
+      9
+    ],
+    [
+      12,
+      9
+    ],
+    [
+      13,
+      9
+    ],
+    [
+      14,
+      9
+    ],
+    [
+      15,
+      9
+    ],
+    [
+      16,
+      9
+    ],
+    [
+      17,
+      9
+    ],
+    [
+      18,
+      9
+    ],
+    [
+      19,
+      9
+    ],
+    [
+      25,
+      9
+    ],
+    [
+      26,
+      9
+    ],
+    [
+      27,
+      9
+    ],
+    [
+      28,
+      9
+    ],
+    [
+      29,
+      9
+    ],
+    [
+      30,
+      9
+    ],
+    [
+      31,
+      9
+    ],
+    [
+      32,
+      9
+    ],
+    [
+      33,
+      9
+    ],
+    [
+      34,
+      9
+    ],
+    [
+      35,
+      9
+    ],
+    [
+      36,
+      9
+    ],
+    [
+      37,
+      9
+    ],
+    [
+      38,
+      9
+    ],
+    [
+      39,
+      9
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      1,
+      10
+    ],
+    [
+      2,
+      10
+    ],
+    [
+      3,
+      10
+    ],
+    [
+      4,
+      10
+    ],
+    [
+      5,
+      10
+    ],
+    [
+      6,
+      10
+    ],
+    [
+      7,
+      10
+    ],
+    [
+      8,
+      10
+    ],
+    [
+      12,
+      10
+    ],
+    [
+      13,
+      10
+    ],
+    [
+      14,
+      10
+    ],
+    [
+      15,
+      10
+    ],
+    [
+      16,
+      10
+    ],
+    [
+      17,
+      10
+    ],
+    [
+      18,
+      10
+    ],
+    [
+      19,
+      10
+    ],
+    [
+      24,
+      10
+    ],
+    [
+      25,
+      10
+    ],
+    [
+      26,
+      10
+    ],
+    [
+      27,
+      10
+    ],
+    [
+      28,
+      10
+    ],
+    [
+      29,
+      10
+    ],
+    [
+      30,
+      10
+    ],
+    [
+      31,
+      10
+    ],
+    [
+      32,
+      10
+    ],
+    [
+      33,
+      10
+    ],
+    [
+      34,
+      10
+    ],
+    [
+      35,
+      10
+    ],
+    [
+      36,
+      10
+    ],
+    [
+      37,
+      10
+    ],
+    [
+      38,
+      10
+    ],
+    [
+      39,
+      10
+    ],
+    [
+      0,
+      11
+    ],
+    [
+      1,
+      11
+    ],
+    [
+      2,
+      11
+    ],
+    [
+      3,
+      11
+    ],
+    [
+      4,
+      11
+    ],
+    [
+      5,
+      11
+    ],
+    [
+      6,
+      11
+    ],
+    [
+      7,
+      11
+    ],
+    [
+      8,
+      11
+    ],
+    [
+      9,
+      11
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      11,
+      11
+    ],
+    [
+      12,
+      11
+    ],
+    [
+      13,
+      11
+    ],
+    [
+      14,
+      11
+    ],
+    [
+      15,
+      11
+    ],
+    [
+      16,
+      11
+    ],
+    [
+      17,
+      11
+    ],
+    [
+      18,
+      11
+    ],
+    [
+      19,
+      11
+    ],
+    [
+      24,
+      11
+    ],
+    [
+      25,
+      11
+    ],
+    [
+      26,
+      11
+    ],
+    [
+      27,
+      11
+    ],
+    [
+      28,
+      11
+    ],
+    [
+      29,
+      11
+    ],
+    [
+      30,
+      11
+    ],
+    [
+      31,
+      11
+    ],
+    [
+      32,
+      11
+    ],
+    [
+      33,
+      11
+    ],
+    [
+      34,
+      11
+    ],
+    [
+      35,
+      11
+    ],
+    [
+      36,
+      11
+    ],
+    [
+      37,
+      11
+    ],
+    [
+      38,
+      11
+    ],
+    [
+      39,
+      11
+    ],
+    [
+      0,
+      12
+    ],
+    [
+      1,
+      12
+    ],
+    [
+      2,
+      12
+    ],
+    [
+      3,
+      12
+    ],
+    [
+      4,
+      12
+    ],
+    [
+      5,
+      12
+    ],
+    [
+      6,
+      12
+    ],
+    [
+      7,
+      12
+    ],
+    [
+      8,
+      12
+    ],
+    [
+      9,
+      12
+    ],
+    [
+      10,
+      12
+    ],
+    [
+      11,
+      12
+    ],
+    [
+      12,
+      12
+    ],
+    [
+      13,
+      12
+    ],
+    [
+      14,
+      12
+    ],
+    [
+      15,
+      12
+    ],
+    [
+      16,
+      12
+    ],
+    [
+      17,
+      12
+    ],
+    [
+      18,
+      12
+    ],
+    [
+      19,
+      12
+    ],
+    [
+      24,
+      12
+    ],
+    [
+      25,
+      12
+    ],
+    [
+      26,
+      12
+    ],
+    [
+      27,
+      12
+    ],
+    [
+      33,
+      12
+    ],
+    [
+      0,
+      13
+    ],
+    [
+      1,
+      13
+    ],
+    [
+      2,
+      13
+    ],
+    [
+      3,
+      13
+    ],
+    [
+      4,
+      13
+    ],
+    [
+      5,
+      13
+    ],
+    [
+      6,
+      13
+    ],
+    [
+      7,
+      13
+    ],
+    [
+      8,
+      13
+    ],
+    [
+      9,
+      13
+    ],
+    [
+      10,
+      13
+    ],
+    [
+      11,
+      13
+    ],
+    [
+      12,
+      13
+    ],
+    [
+      13,
+      13
+    ],
+    [
+      14,
+      13
+    ],
+    [
+      15,
+      13
+    ],
+    [
+      16,
+      13
+    ],
+    [
+      17,
+      13
+    ],
+    [
+      18,
+      13
+    ],
+    [
+      19,
+      13
+    ],
+    [
+      24,
+      13
+    ],
+    [
+      25,
+      13
+    ],
+    [
+      4,
+      14
+    ],
+    [
+      5,
+      14
+    ],
+    [
+      6,
+      14
+    ],
+    [
+      7,
+      14
+    ],
+    [
+      8,
+      14
+    ],
+    [
+      9,
+      14
+    ],
+    [
+      10,
+      14
+    ],
+    [
+      11,
+      14
+    ],
+    [
+      12,
+      14
+    ],
+    [
+      13,
+      14
+    ],
+    [
+      14,
+      14
+    ],
+    [
+      15,
+      14
+    ],
+    [
+      16,
+      14
+    ],
+    [
+      17,
+      14
+    ],
+    [
+      18,
+      14
+    ],
+    [
+      19,
+      14
+    ],
+    [
+      20,
+      14
+    ],
+    [
+      21,
+      14
+    ],
+    [
+      22,
+      14
+    ],
+    [
+      23,
+      14
+    ],
+    [
+      24,
+      14
+    ],
+    [
+      25,
+      14
+    ],
+    [
+      8,
+      15
+    ],
+    [
+      9,
+      15
+    ],
+    [
+      10,
+      15
+    ],
+    [
+      11,
+      15
+    ],
+    [
+      12,
+      15
+    ],
+    [
+      13,
+      15
+    ],
+    [
+      14,
+      15
+    ],
+    [
+      15,
+      15
+    ],
+    [
+      16,
+      15
+    ],
+    [
+      17,
+      15
+    ],
+    [
+      18,
+      15
+    ],
+    [
+      19,
+      15
+    ],
+    [
+      20,
+      15
+    ],
+    [
+      21,
+      15
+    ],
+    [
+      22,
+      15
+    ],
+    [
+      23,
+      15
+    ],
+    [
+      24,
+      15
+    ],
+    [
+      9,
+      16
+    ],
+    [
+      10,
+      16
+    ],
+    [
+      13,
+      16
+    ],
+    [
+      14,
+      16
+    ],
+    [
+      15,
+      16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      17,
+      16
+    ],
+    [
+      18,
+      16
+    ],
+    [
+      19,
+      16
+    ],
+    [
+      23,
+      16
+    ],
+    [
+      14,
+      17
+    ],
+    [
+      15,
+      17
+    ],
+    [
+      16,
+      17
+    ],
+    [
+      17,
+      17
+    ],
+    [
+      18,
+      17
+    ]
+  ],
+  "environment_risk_peak_sampled_at_uav": 0.6997398138046265,
+  "risk_prediction_score": null,
+  "risk_prediction_level": null,
+  "replan_count": 7,
+  "replan_events": [
+    {
+      "trigger": "risk_on_remaining_path",
+      "before": {
+        "time_s": 44.360927039780364,
+        "position": [
+          12,
+          3
+        ],
+        "battery_wh": 78.20028792604623,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.02573266619013581,
+        "covered_cells": 36,
+        "scanned_sha256": "6a5ab2bbe6c2fe4e21c04827d57bce11712c3ee440d40860837de15c4f26a9e5"
+      },
+      "after": {
+        "time_s": 45.360927039780364,
+        "position": [
+          12,
+          3
+        ],
+        "battery_wh": 78.16417681493512,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.02573266619013581,
+        "covered_cells": 36,
+        "scanned_sha256": "6a5ab2bbe6c2fe4e21c04827d57bce11712c3ee440d40860837de15c4f26a9e5"
+      },
+      "completed_at_s": 45.360927039780364,
+      "simulated_delay_s": 1.0,
+      "cpu_latency_s": 0.01751669999976002,
+      "cpu_exceeded_simulated_delay": false,
+      "goal": [
+        19,
+        0
+      ],
+      "route": [
+        [
+          12,
+          3
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          13,
+          6
+        ],
+        [
+          14,
+          5
+        ],
+        [
+          15,
+          4
+        ],
+        [
+          16,
+          3
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          19,
+          0
+        ]
+      ],
+      "remaining_waypoints": 162,
+      "action": "continue_search"
+    },
+    {
+      "trigger": "risk_on_remaining_path",
+      "before": {
+        "time_s": 58.24386721757483,
+        "position": [
+          13,
+          6
+        ],
+        "battery_wh": 77.61493641578627,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.030736240171551108,
+        "covered_cells": 43,
+        "scanned_sha256": "f9c8326faf1b9991d3297aa8f0934d79ef56adf5b5dcfa2bde8cb21d0b3c8c6c"
+      },
+      "after": {
+        "time_s": 59.24386721757483,
+        "position": [
+          13,
+          6
+        ],
+        "battery_wh": 77.57882530467516,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.030736240171551108,
+        "covered_cells": 43,
+        "scanned_sha256": "f9c8326faf1b9991d3297aa8f0934d79ef56adf5b5dcfa2bde8cb21d0b3c8c6c"
+      },
+      "completed_at_s": 59.24386721757483,
+      "simulated_delay_s": 1.0,
+      "cpu_latency_s": 0.022389200000361598,
+      "cpu_exceeded_simulated_delay": false,
+      "goal": [
+        19,
+        0
+      ],
+      "route": [
+        [
+          13,
+          6
+        ],
+        [
+          14,
+          5
+        ],
+        [
+          15,
+          4
+        ],
+        [
+          16,
+          3
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          19,
+          0
+        ]
+      ],
+      "remaining_waypoints": 162,
+      "action": "continue_search"
+    },
+    {
+      "trigger": "risk_on_remaining_path",
+      "before": {
+        "time_s": 69.67782780353257,
+        "position": [
+          16,
+          3
+        ],
+        "battery_wh": 77.1607436135936,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.03716940671908506,
+        "covered_cells": 52,
+        "scanned_sha256": "646f44f640dd485239bd3b7f6b61ffffe039c301fe6588b95ebf5df2f236089a"
+      },
+      "after": {
+        "time_s": 70.67782780353257,
+        "position": [
+          16,
+          3
+        ],
+        "battery_wh": 77.12463250248248,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.03716940671908506,
+        "covered_cells": 52,
+        "scanned_sha256": "646f44f640dd485239bd3b7f6b61ffffe039c301fe6588b95ebf5df2f236089a"
+      },
+      "completed_at_s": 70.67782780353257,
+      "simulated_delay_s": 1.0,
+      "cpu_latency_s": 0.0015539000005446724,
+      "cpu_exceeded_simulated_delay": false,
+      "goal": [
+        19,
+        0
+      ],
+      "route": [
+        [
+          16,
+          3
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          19,
+          0
+        ]
+      ],
+      "remaining_waypoints": 162,
+      "action": "continue_search"
+    },
+    {
+      "trigger": "risk_on_remaining_path",
+      "before": {
+        "time_s": 81.1117883894903,
+        "position": [
+          19,
+          0
+        ],
+        "battery_wh": 76.70655081140092,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.04217298070050036,
+        "covered_cells": 59,
+        "scanned_sha256": "8b62a241bcdac97e5a4d704c21935bd44f318a75669de0fd459e164e8a4f4f91"
+      },
+      "after": {
+        "time_s": 82.1117883894903,
+        "position": [
+          19,
+          0
+        ],
+        "battery_wh": 76.6704397002898,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.04217298070050036,
+        "covered_cells": 59,
+        "scanned_sha256": "8b62a241bcdac97e5a4d704c21935bd44f318a75669de0fd459e164e8a4f4f91"
+      },
+      "completed_at_s": 82.1117883894903,
+      "simulated_delay_s": 1.0,
+      "cpu_latency_s": 0.0019410000004427275,
+      "cpu_exceeded_simulated_delay": false,
+      "goal": [
+        24,
+        0
+      ],
+      "route": [
+        [
+          19,
+          0
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          20,
+          3
+        ],
+        [
+          21,
+          2
+        ],
+        [
+          22,
+          2
+        ],
+        [
+          23,
+          2
+        ],
+        [
+          24,
+          2
+        ],
+        [
+          25,
+          1
+        ],
+        [
+          24,
+          0
+        ]
+      ],
+      "remaining_waypoints": 160,
+      "action": "continue_search"
+    },
+    {
+      "trigger": "risk_on_remaining_path",
+      "before": {
+        "time_s": 921.170465239519,
+        "position": [
+          17,
+          13
+        ],
+        "battery_wh": 42.42489516388428,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.2537526804860615,
+        "covered_cells": 355,
+        "scanned_sha256": "d9af57d39219a2a2d285d2b625aa42bc1278b8ac75d3054c1ef1d2deeafffd2a"
+      },
+      "after": {
+        "time_s": 922.170465239519,
+        "position": [
+          17,
+          13
+        ],
+        "battery_wh": 42.38878405277317,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.2537526804860615,
+        "covered_cells": 355,
+        "scanned_sha256": "d9af57d39219a2a2d285d2b625aa42bc1278b8ac75d3054c1ef1d2deeafffd2a"
+      },
+      "completed_at_s": 922.170465239519,
+      "simulated_delay_s": 1.0,
+      "cpu_latency_s": 0.0016258999994533951,
+      "cpu_exceeded_simulated_delay": false,
+      "goal": [
+        39,
+        6
+      ],
+      "route": [
+        [
+          17,
+          13
+        ],
+        [
+          18,
+          13
+        ],
+        [
+          19,
+          14
+        ],
+        [
+          20,
+          14
+        ],
+        [
+          21,
+          14
+        ],
+        [
+          22,
+          14
+        ],
+        [
+          23,
+          14
+        ],
+        [
+          24,
+          14
+        ],
+        [
+          24,
+          13
+        ],
+        [
+          25,
+          12
+        ],
+        [
+          26,
+          12
+        ],
+        [
+          27,
+          11
+        ],
+        [
+          28,
+          11
+        ],
+        [
+          29,
+          10
+        ],
+        [
+          30,
+          10
+        ],
+        [
+          31,
+          9
+        ],
+        [
+          32,
+          8
+        ],
+        [
+          33,
+          8
+        ],
+        [
+          34,
+          7
+        ],
+        [
+          35,
+          7
+        ],
+        [
+          36,
+          6
+        ],
+        [
+          37,
+          6
+        ],
+        [
+          38,
+          6
+        ],
+        [
+          39,
+          6
+        ]
+      ],
+      "remaining_waypoints": 118,
+      "action": "continue_search"
+    },
+    {
+      "trigger": "risk_on_remaining_path",
+      "before": {
+        "time_s": 1104.854447844624,
+        "position": [
+          17,
+          9
+        ],
+        "battery_wh": 34.9549080633999,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.2809149392423159,
+        "covered_cells": 393,
+        "scanned_sha256": "b88534a2181c5b23980d70802ab083f13de53d45154bf84a6f60588bb39d8fd6"
+      },
+      "after": {
+        "time_s": 1105.854447844624,
+        "position": [
+          17,
+          9
+        ],
+        "battery_wh": 34.91879695228879,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.2809149392423159,
+        "covered_cells": 393,
+        "scanned_sha256": "b88534a2181c5b23980d70802ab083f13de53d45154bf84a6f60588bb39d8fd6"
+      },
+      "completed_at_s": 1105.854447844624,
+      "simulated_delay_s": 1.0,
+      "cpu_latency_s": 0.0057937999999921885,
+      "cpu_exceeded_simulated_delay": false,
+      "goal": [
+        10,
+        5
+      ],
+      "route": [
+        [
+          17,
+          9
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          15,
+          8
+        ],
+        [
+          14,
+          8
+        ],
+        [
+          13,
+          8
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          10,
+          5
+        ]
+      ],
+      "remaining_waypoints": 109,
+      "action": "continue_search"
+    },
+    {
+      "trigger": "risk_on_remaining_path",
+      "before": {
+        "time_s": 1118.33243470661,
+        "position": [
+          13,
+          8
+        ],
+        "battery_wh": 34.42110305526159,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.28448892065761255,
+        "covered_cells": 398,
+        "scanned_sha256": "74e3f6e8935a99094c17548f42cbd66eba83ceb3134ad9bb30b9b21de8866fbb"
+      },
+      "after": {
+        "time_s": 1119.33243470661,
+        "position": [
+          13,
+          8
+        ],
+        "battery_wh": 34.38499194415048,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.28448892065761255,
+        "covered_cells": 398,
+        "scanned_sha256": "74e3f6e8935a99094c17548f42cbd66eba83ceb3134ad9bb30b9b21de8866fbb"
+      },
+      "completed_at_s": 1119.33243470661,
+      "simulated_delay_s": 1.0,
+      "cpu_latency_s": 0.003351400000610738,
+      "cpu_exceeded_simulated_delay": false,
+      "goal": [
+        10,
+        6
+      ],
+      "route": [
+        [
+          13,
+          8
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          10,
+          6
+        ]
+      ],
+      "remaining_waypoints": 109,
+      "action": "continue_search"
+    }
+  ],
+  "replan_attempts": [
+    {
+      "trigger": "risk_on_remaining_path",
+      "before": {
+        "time_s": 44.360927039780364,
+        "position": [
+          12,
+          3
+        ],
+        "battery_wh": 78.20028792604623,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.02573266619013581,
+        "covered_cells": 36,
+        "scanned_sha256": "6a5ab2bbe6c2fe4e21c04827d57bce11712c3ee440d40860837de15c4f26a9e5"
+      },
+      "after": {
+        "time_s": 45.360927039780364,
+        "position": [
+          12,
+          3
+        ],
+        "battery_wh": 78.16417681493512,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.02573266619013581,
+        "covered_cells": 36,
+        "scanned_sha256": "6a5ab2bbe6c2fe4e21c04827d57bce11712c3ee440d40860837de15c4f26a9e5"
+      },
+      "completed_at_s": 45.360927039780364,
+      "simulated_delay_s": 1.0,
+      "cpu_latency_s": 0.01751669999976002,
+      "cpu_exceeded_simulated_delay": false,
+      "goal": [
+        19,
+        0
+      ],
+      "route": [
+        [
+          12,
+          3
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          13,
+          6
+        ],
+        [
+          14,
+          5
+        ],
+        [
+          15,
+          4
+        ],
+        [
+          16,
+          3
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          19,
+          0
+        ]
+      ],
+      "remaining_waypoints": 162,
+      "action": "continue_search",
+      "outcome": "planned"
+    },
+    {
+      "trigger": "risk_on_remaining_path",
+      "before": {
+        "time_s": 58.24386721757483,
+        "position": [
+          13,
+          6
+        ],
+        "battery_wh": 77.61493641578627,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.030736240171551108,
+        "covered_cells": 43,
+        "scanned_sha256": "f9c8326faf1b9991d3297aa8f0934d79ef56adf5b5dcfa2bde8cb21d0b3c8c6c"
+      },
+      "after": {
+        "time_s": 59.24386721757483,
+        "position": [
+          13,
+          6
+        ],
+        "battery_wh": 77.57882530467516,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.030736240171551108,
+        "covered_cells": 43,
+        "scanned_sha256": "f9c8326faf1b9991d3297aa8f0934d79ef56adf5b5dcfa2bde8cb21d0b3c8c6c"
+      },
+      "completed_at_s": 59.24386721757483,
+      "simulated_delay_s": 1.0,
+      "cpu_latency_s": 0.022389200000361598,
+      "cpu_exceeded_simulated_delay": false,
+      "goal": [
+        19,
+        0
+      ],
+      "route": [
+        [
+          13,
+          6
+        ],
+        [
+          14,
+          5
+        ],
+        [
+          15,
+          4
+        ],
+        [
+          16,
+          3
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          19,
+          0
+        ]
+      ],
+      "remaining_waypoints": 162,
+      "action": "continue_search",
+      "outcome": "planned"
+    },
+    {
+      "trigger": "risk_on_remaining_path",
+      "before": {
+        "time_s": 69.67782780353257,
+        "position": [
+          16,
+          3
+        ],
+        "battery_wh": 77.1607436135936,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.03716940671908506,
+        "covered_cells": 52,
+        "scanned_sha256": "646f44f640dd485239bd3b7f6b61ffffe039c301fe6588b95ebf5df2f236089a"
+      },
+      "after": {
+        "time_s": 70.67782780353257,
+        "position": [
+          16,
+          3
+        ],
+        "battery_wh": 77.12463250248248,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.03716940671908506,
+        "covered_cells": 52,
+        "scanned_sha256": "646f44f640dd485239bd3b7f6b61ffffe039c301fe6588b95ebf5df2f236089a"
+      },
+      "completed_at_s": 70.67782780353257,
+      "simulated_delay_s": 1.0,
+      "cpu_latency_s": 0.0015539000005446724,
+      "cpu_exceeded_simulated_delay": false,
+      "goal": [
+        19,
+        0
+      ],
+      "route": [
+        [
+          16,
+          3
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          19,
+          0
+        ]
+      ],
+      "remaining_waypoints": 162,
+      "action": "continue_search",
+      "outcome": "planned"
+    },
+    {
+      "trigger": "risk_on_remaining_path",
+      "before": {
+        "time_s": 81.1117883894903,
+        "position": [
+          19,
+          0
+        ],
+        "battery_wh": 76.70655081140092,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.04217298070050036,
+        "covered_cells": 59,
+        "scanned_sha256": "8b62a241bcdac97e5a4d704c21935bd44f318a75669de0fd459e164e8a4f4f91"
+      },
+      "after": {
+        "time_s": 82.1117883894903,
+        "position": [
+          19,
+          0
+        ],
+        "battery_wh": 76.6704397002898,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.04217298070050036,
+        "covered_cells": 59,
+        "scanned_sha256": "8b62a241bcdac97e5a4d704c21935bd44f318a75669de0fd459e164e8a4f4f91"
+      },
+      "completed_at_s": 82.1117883894903,
+      "simulated_delay_s": 1.0,
+      "cpu_latency_s": 0.0019410000004427275,
+      "cpu_exceeded_simulated_delay": false,
+      "goal": [
+        24,
+        0
+      ],
+      "route": [
+        [
+          19,
+          0
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          20,
+          3
+        ],
+        [
+          21,
+          2
+        ],
+        [
+          22,
+          2
+        ],
+        [
+          23,
+          2
+        ],
+        [
+          24,
+          2
+        ],
+        [
+          25,
+          1
+        ],
+        [
+          24,
+          0
+        ]
+      ],
+      "remaining_waypoints": 160,
+      "action": "continue_search",
+      "outcome": "planned"
+    },
+    {
+      "trigger": "risk_on_remaining_path",
+      "before": {
+        "time_s": 921.170465239519,
+        "position": [
+          17,
+          13
+        ],
+        "battery_wh": 42.42489516388428,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.2537526804860615,
+        "covered_cells": 355,
+        "scanned_sha256": "d9af57d39219a2a2d285d2b625aa42bc1278b8ac75d3054c1ef1d2deeafffd2a"
+      },
+      "after": {
+        "time_s": 922.170465239519,
+        "position": [
+          17,
+          13
+        ],
+        "battery_wh": 42.38878405277317,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.2537526804860615,
+        "covered_cells": 355,
+        "scanned_sha256": "d9af57d39219a2a2d285d2b625aa42bc1278b8ac75d3054c1ef1d2deeafffd2a"
+      },
+      "completed_at_s": 922.170465239519,
+      "simulated_delay_s": 1.0,
+      "cpu_latency_s": 0.0016258999994533951,
+      "cpu_exceeded_simulated_delay": false,
+      "goal": [
+        39,
+        6
+      ],
+      "route": [
+        [
+          17,
+          13
+        ],
+        [
+          18,
+          13
+        ],
+        [
+          19,
+          14
+        ],
+        [
+          20,
+          14
+        ],
+        [
+          21,
+          14
+        ],
+        [
+          22,
+          14
+        ],
+        [
+          23,
+          14
+        ],
+        [
+          24,
+          14
+        ],
+        [
+          24,
+          13
+        ],
+        [
+          25,
+          12
+        ],
+        [
+          26,
+          12
+        ],
+        [
+          27,
+          11
+        ],
+        [
+          28,
+          11
+        ],
+        [
+          29,
+          10
+        ],
+        [
+          30,
+          10
+        ],
+        [
+          31,
+          9
+        ],
+        [
+          32,
+          8
+        ],
+        [
+          33,
+          8
+        ],
+        [
+          34,
+          7
+        ],
+        [
+          35,
+          7
+        ],
+        [
+          36,
+          6
+        ],
+        [
+          37,
+          6
+        ],
+        [
+          38,
+          6
+        ],
+        [
+          39,
+          6
+        ]
+      ],
+      "remaining_waypoints": 118,
+      "action": "continue_search",
+      "outcome": "planned"
+    },
+    {
+      "trigger": "risk_on_remaining_path",
+      "before": {
+        "time_s": 1104.854447844624,
+        "position": [
+          17,
+          9
+        ],
+        "battery_wh": 34.9549080633999,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.2809149392423159,
+        "covered_cells": 393,
+        "scanned_sha256": "b88534a2181c5b23980d70802ab083f13de53d45154bf84a6f60588bb39d8fd6"
+      },
+      "after": {
+        "time_s": 1105.854447844624,
+        "position": [
+          17,
+          9
+        ],
+        "battery_wh": 34.91879695228879,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.2809149392423159,
+        "covered_cells": 393,
+        "scanned_sha256": "b88534a2181c5b23980d70802ab083f13de53d45154bf84a6f60588bb39d8fd6"
+      },
+      "completed_at_s": 1105.854447844624,
+      "simulated_delay_s": 1.0,
+      "cpu_latency_s": 0.0057937999999921885,
+      "cpu_exceeded_simulated_delay": false,
+      "goal": [
+        10,
+        5
+      ],
+      "route": [
+        [
+          17,
+          9
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          15,
+          8
+        ],
+        [
+          14,
+          8
+        ],
+        [
+          13,
+          8
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          10,
+          5
+        ]
+      ],
+      "remaining_waypoints": 109,
+      "action": "continue_search",
+      "outcome": "planned"
+    },
+    {
+      "trigger": "risk_on_remaining_path",
+      "before": {
+        "time_s": 1118.33243470661,
+        "position": [
+          13,
+          8
+        ],
+        "battery_wh": 34.42110305526159,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.28448892065761255,
+        "covered_cells": 398,
+        "scanned_sha256": "74e3f6e8935a99094c17548f42cbd66eba83ceb3134ad9bb30b9b21de8866fbb"
+      },
+      "after": {
+        "time_s": 1119.33243470661,
+        "position": [
+          13,
+          8
+        ],
+        "battery_wh": 34.38499194415048,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.28448892065761255,
+        "covered_cells": 398,
+        "scanned_sha256": "74e3f6e8935a99094c17548f42cbd66eba83ceb3134ad9bb30b9b21de8866fbb"
+      },
+      "completed_at_s": 1119.33243470661,
+      "simulated_delay_s": 1.0,
+      "cpu_latency_s": 0.003351400000610738,
+      "cpu_exceeded_simulated_delay": false,
+      "goal": [
+        10,
+        6
+      ],
+      "route": [
+        [
+          13,
+          8
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          10,
+          6
+        ]
+      ],
+      "remaining_waypoints": 109,
+      "action": "continue_search",
+      "outcome": "planned"
+    }
+  ],
+  "fault_events": [],
+  "final_internal_state": {
+    "motor_ok": true,
+    "gps_quality": 1.0,
+    "battery_drain_factor": 1.0
+  },
+  "decision_trace_file": "decision_trace.json",
+  "return_risk_fallback": true,
+  "planning_latency_s": 0.2400632000008045,
+  "initial_offline_planning_latency_s": 0.02686959999937244,
+  "online_repair_latency_s": 0.05417190000116534,
+  "online_repair_max_latency_s": 0.022389200000361598,
+  "planner_info": {
+    "waypoint_pool": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        0,
+        13
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        0,
+        15
+      ],
+      [
+        0,
+        16
+      ],
+      [
+        0,
+        17
+      ],
+      [
+        0,
+        18
+      ],
+      [
+        0,
+        19
+      ],
+      [
+        0,
+        20
+      ],
+      [
+        0,
+        21
+      ],
+      [
+        0,
+        22
+      ],
+      [
+        0,
+        23
+      ],
+      [
+        0,
+        24
+      ],
+      [
+        0,
+        25
+      ],
+      [
+        0,
+        26
+      ],
+      [
+        0,
+        27
+      ],
+      [
+        0,
+        28
+      ],
+      [
+        0,
+        29
+      ],
+      [
+        0,
+        30
+      ],
+      [
+        0,
+        31
+      ],
+      [
+        0,
+        32
+      ],
+      [
+        0,
+        33
+      ],
+      [
+        0,
+        34
+      ],
+      [
+        0,
+        35
+      ],
+      [
+        0,
+        36
+      ],
+      [
+        0,
+        37
+      ],
+      [
+        0,
+        38
+      ],
+      [
+        0,
+        39
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        10,
+        5
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        10,
+        16
+      ],
+      [
+        10,
+        17
+      ],
+      [
+        10,
+        18
+      ],
+      [
+        10,
+        19
+      ],
+      [
+        10,
+        20
+      ],
+      [
+        11,
+        27
+      ],
+      [
+        11,
+        28
+      ],
+      [
+        11,
+        29
+      ],
+      [
+        11,
+        30
+      ],
+      [
+        11,
+        31
+      ],
+      [
+        13,
+        16
+      ],
+      [
+        13,
+        17
+      ],
+      [
+        13,
+        18
+      ],
+      [
+        13,
+        19
+      ],
+      [
+        13,
+        20
+      ],
+      [
+        14,
+        27
+      ],
+      [
+        14,
+        28
+      ],
+      [
+        14,
+        29
+      ],
+      [
+        14,
+        30
+      ],
+      [
+        14,
+        31
+      ],
+      [
+        18,
+        27
+      ],
+      [
+        19,
+        0
+      ],
+      [
+        19,
+        1
+      ],
+      [
+        19,
+        9
+      ],
+      [
+        19,
+        10
+      ],
+      [
+        19,
+        11
+      ],
+      [
+        19,
+        12
+      ],
+      [
+        19,
+        13
+      ],
+      [
+        19,
+        16
+      ],
+      [
+        19,
+        17
+      ],
+      [
+        19,
+        18
+      ],
+      [
+        19,
+        19
+      ],
+      [
+        20,
+        5
+      ],
+      [
+        20,
+        6
+      ],
+      [
+        20,
+        7
+      ],
+      [
+        20,
+        8
+      ],
+      [
+        21,
+        3
+      ],
+      [
+        21,
+        4
+      ],
+      [
+        21,
+        27
+      ],
+      [
+        21,
+        28
+      ],
+      [
+        21,
+        29
+      ],
+      [
+        21,
+        30
+      ],
+      [
+        21,
+        31
+      ],
+      [
+        23,
+        16
+      ],
+      [
+        23,
+        17
+      ],
+      [
+        23,
+        18
+      ],
+      [
+        23,
+        19
+      ],
+      [
+        24,
+        0
+      ],
+      [
+        24,
+        1
+      ],
+      [
+        24,
+        10
+      ],
+      [
+        24,
+        11
+      ],
+      [
+        24,
+        12
+      ],
+      [
+        24,
+        13
+      ],
+      [
+        25,
+        3
+      ],
+      [
+        25,
+        4
+      ],
+      [
+        25,
+        5
+      ],
+      [
+        25,
+        6
+      ],
+      [
+        25,
+        7
+      ],
+      [
+        25,
+        8
+      ],
+      [
+        25,
+        9
+      ],
+      [
+        25,
+        13
+      ],
+      [
+        25,
+        14
+      ],
+      [
+        25,
+        15
+      ],
+      [
+        25,
+        16
+      ],
+      [
+        27,
+        12
+      ],
+      [
+        29,
+        17
+      ],
+      [
+        29,
+        18
+      ],
+      [
+        33,
+        12
+      ],
+      [
+        33,
+        13
+      ],
+      [
+        33,
+        14
+      ],
+      [
+        33,
+        15
+      ],
+      [
+        33,
+        22
+      ],
+      [
+        33,
+        23
+      ],
+      [
+        33,
+        24
+      ],
+      [
+        33,
+        25
+      ],
+      [
+        35,
+        16
+      ],
+      [
+        35,
+        17
+      ],
+      [
+        35,
+        18
+      ],
+      [
+        39,
+        0
+      ],
+      [
+        39,
+        1
+      ],
+      [
+        39,
+        2
+      ],
+      [
+        39,
+        3
+      ],
+      [
+        39,
+        4
+      ],
+      [
+        39,
+        5
+      ],
+      [
+        39,
+        6
+      ],
+      [
+        39,
+        7
+      ],
+      [
+        39,
+        8
+      ],
+      [
+        39,
+        9
+      ],
+      [
+        39,
+        10
+      ],
+      [
+        39,
+        11
+      ],
+      [
+        39,
+        12
+      ],
+      [
+        39,
+        13
+      ],
+      [
+        39,
+        14
+      ],
+      [
+        39,
+        15
+      ],
+      [
+        39,
+        16
+      ],
+      [
+        39,
+        17
+      ],
+      [
+        39,
+        18
+      ],
+      [
+        39,
+        19
+      ],
+      [
+        39,
+        20
+      ],
+      [
+        39,
+        21
+      ],
+      [
+        39,
+        22
+      ],
+      [
+        39,
+        23
+      ],
+      [
+        39,
+        24
+      ],
+      [
+        39,
+        25
+      ],
+      [
+        39,
+        26
+      ],
+      [
+        39,
+        27
+      ],
+      [
+        39,
+        28
+      ],
+      [
+        39,
+        29
+      ],
+      [
+        39,
+        30
+      ],
+      [
+        39,
+        31
+      ],
+      [
+        39,
+        32
+      ],
+      [
+        39,
+        33
+      ],
+      [
+        39,
+        34
+      ],
+      [
+        39,
+        35
+      ],
+      [
+        39,
+        36
+      ],
+      [
+        39,
+        37
+      ],
+      [
+        39,
+        38
+      ],
+      [
+        39,
+        39
+      ]
+    ],
+    "waypoint_pool_sha256": "a5832d372a652710e03a5691dd10d91444d74359ade4cbab48fca224200735c5",
+    "waypoints": [
+      [
+        0,
+        0
+      ],
+      [
+        19,
+        0
+      ],
+      [
+        24,
+        0
+      ],
+      [
+        39,
+        0
+      ],
+      [
+        39,
+        1
+      ],
+      [
+        24,
+        1
+      ],
+      [
+        19,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        39,
+        2
+      ],
+      [
+        39,
+        3
+      ],
+      [
+        25,
+        3
+      ],
+      [
+        21,
+        3
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        21,
+        4
+      ],
+      [
+        25,
+        4
+      ],
+      [
+        39,
+        4
+      ],
+      [
+        39,
+        5
+      ],
+      [
+        25,
+        5
+      ],
+      [
+        20,
+        5
+      ],
+      [
+        10,
+        5
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        20,
+        6
+      ],
+      [
+        25,
+        6
+      ],
+      [
+        39,
+        6
+      ],
+      [
+        39,
+        7
+      ],
+      [
+        25,
+        7
+      ],
+      [
+        20,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        20,
+        8
+      ],
+      [
+        25,
+        8
+      ],
+      [
+        39,
+        8
+      ],
+      [
+        39,
+        9
+      ],
+      [
+        25,
+        9
+      ],
+      [
+        19,
+        9
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        19,
+        10
+      ],
+      [
+        24,
+        10
+      ],
+      [
+        39,
+        10
+      ],
+      [
+        39,
+        11
+      ],
+      [
+        24,
+        11
+      ],
+      [
+        19,
+        11
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        19,
+        12
+      ],
+      [
+        24,
+        12
+      ],
+      [
+        27,
+        12
+      ],
+      [
+        33,
+        12
+      ],
+      [
+        39,
+        12
+      ],
+      [
+        39,
+        13
+      ],
+      [
+        33,
+        13
+      ],
+      [
+        25,
+        13
+      ],
+      [
+        24,
+        13
+      ],
+      [
+        19,
+        13
+      ],
+      [
+        0,
+        13
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        25,
+        14
+      ],
+      [
+        33,
+        14
+      ],
+      [
+        39,
+        14
+      ],
+      [
+        39,
+        15
+      ],
+      [
+        33,
+        15
+      ],
+      [
+        25,
+        15
+      ],
+      [
+        0,
+        15
+      ],
+      [
+        0,
+        16
+      ],
+      [
+        10,
+        16
+      ],
+      [
+        13,
+        16
+      ],
+      [
+        19,
+        16
+      ],
+      [
+        23,
+        16
+      ],
+      [
+        25,
+        16
+      ],
+      [
+        35,
+        16
+      ],
+      [
+        39,
+        16
+      ],
+      [
+        39,
+        17
+      ],
+      [
+        35,
+        17
+      ],
+      [
+        29,
+        17
+      ],
+      [
+        23,
+        17
+      ],
+      [
+        19,
+        17
+      ],
+      [
+        13,
+        17
+      ],
+      [
+        10,
+        17
+      ],
+      [
+        0,
+        17
+      ],
+      [
+        0,
+        18
+      ],
+      [
+        10,
+        18
+      ],
+      [
+        13,
+        18
+      ],
+      [
+        19,
+        18
+      ],
+      [
+        23,
+        18
+      ],
+      [
+        29,
+        18
+      ],
+      [
+        35,
+        18
+      ],
+      [
+        39,
+        18
+      ],
+      [
+        39,
+        19
+      ],
+      [
+        23,
+        19
+      ],
+      [
+        19,
+        19
+      ],
+      [
+        13,
+        19
+      ],
+      [
+        10,
+        19
+      ],
+      [
+        0,
+        19
+      ],
+      [
+        0,
+        20
+      ],
+      [
+        10,
+        20
+      ],
+      [
+        13,
+        20
+      ],
+      [
+        39,
+        20
+      ],
+      [
+        39,
+        21
+      ],
+      [
+        0,
+        21
+      ],
+      [
+        0,
+        22
+      ],
+      [
+        33,
+        22
+      ],
+      [
+        39,
+        22
+      ],
+      [
+        39,
+        23
+      ],
+      [
+        33,
+        23
+      ],
+      [
+        0,
+        23
+      ],
+      [
+        0,
+        24
+      ],
+      [
+        33,
+        24
+      ],
+      [
+        39,
+        24
+      ],
+      [
+        39,
+        25
+      ],
+      [
+        33,
+        25
+      ],
+      [
+        0,
+        25
+      ],
+      [
+        0,
+        26
+      ],
+      [
+        39,
+        26
+      ],
+      [
+        39,
+        27
+      ],
+      [
+        21,
+        27
+      ],
+      [
+        18,
+        27
+      ],
+      [
+        14,
+        27
+      ],
+      [
+        11,
+        27
+      ],
+      [
+        0,
+        27
+      ],
+      [
+        0,
+        28
+      ],
+      [
+        11,
+        28
+      ],
+      [
+        14,
+        28
+      ],
+      [
+        21,
+        28
+      ],
+      [
+        39,
+        28
+      ],
+      [
+        39,
+        29
+      ],
+      [
+        21,
+        29
+      ],
+      [
+        14,
+        29
+      ],
+      [
+        11,
+        29
+      ],
+      [
+        0,
+        29
+      ],
+      [
+        0,
+        30
+      ],
+      [
+        11,
+        30
+      ],
+      [
+        14,
+        30
+      ],
+      [
+        21,
+        30
+      ],
+      [
+        39,
+        30
+      ],
+      [
+        39,
+        31
+      ],
+      [
+        21,
+        31
+      ],
+      [
+        14,
+        31
+      ],
+      [
+        11,
+        31
+      ],
+      [
+        0,
+        31
+      ],
+      [
+        0,
+        32
+      ],
+      [
+        39,
+        32
+      ],
+      [
+        39,
+        33
+      ],
+      [
+        0,
+        33
+      ],
+      [
+        0,
+        34
+      ],
+      [
+        39,
+        34
+      ],
+      [
+        39,
+        35
+      ],
+      [
+        0,
+        35
+      ],
+      [
+        0,
+        36
+      ],
+      [
+        39,
+        36
+      ],
+      [
+        39,
+        37
+      ],
+      [
+        0,
+        37
+      ],
+      [
+        0,
+        38
+      ],
+      [
+        39,
+        38
+      ],
+      [
+        39,
+        39
+      ],
+      [
+        0,
+        39
+      ]
+    ],
+    "effective_waypoint_count": 164,
+    "waypoint_strategy": "row_endpoints"
+  },
+  "protocol": "current-state-internal-fault-rule-replan-v6",
+  "elapsed_wall_s": 1.8293808999997054,
+  "trajectory_image": "trajectory.png",
+  "objective_components": {
+    "distance_m": 5388.599564173219,
+    "time_s": 1573.2414076543985,
+    "energy_wh": 63.98316109298294,
+    "D_n": 0.5187031736940447,
+    "T_n": 0.5672933496925688,
+    "E_n": 0.9997368920778584,
+    "R_n": 0.04527469123969098,
+    "C_n": 0.32920925228617537,
+    "penalty": 0.0,
+    "fitness": 0.5690906990730265,
+    "version": "budget-executed-mean-v3"
+  },
+  "schema_version": 1,
+  "run_id": "20261102T024024_097743Z_b0300d9396744146992b214ceeb13430",
+  "telemetry_rows": 492
+}

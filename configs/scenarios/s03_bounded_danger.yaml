@@ -1,0 +1,21 @@
+scenario_id: S03_BOUND
+description: New danger zones with a bounded constant wind; current-snapshot rule repair
+weather:
+  wind_speed_profile: constant
+  wind_speed: 1.0
+  wind_dir_deg: 90.0
+  temperature: 28.0
+dynamic_events:
+  - type: danger_zone
+    start: 30.0
+    end: null
+    center: [20, 2]
+    radius: 5
+    risk: 0.9
+  - type: danger_zone
+    start: 150.0
+    end: 360.0
+    center: [10, 20]
+    radius: 4
+    risk: 0.7
+faults: {}

@@ -1,0 +1,409 @@
+{
+  "missions": 22,
+  "simulation_runs": 22,
+  "outcomes": {
+    "returned_incomplete": 9,
+    "preflight_rejected": 4,
+    "returned_after_incident": 5,
+    "aborted_in_place": 4
+  },
+  "runs": [
+    {
+      "mission_id": "SAR-MISSION-001",
+      "map_id": "SAR-0378",
+      "status": "returned_incomplete",
+      "detected": 2,
+      "targets": 8,
+      "elapsed_s": 986.146,
+      "events": [
+        "DIFFICULTY",
+        "LANDING",
+        "MISSION_END",
+        "MISSION_LOADED",
+        "NO_TARGET",
+        "RECOMMENDATION",
+        "RETURN_STARTED",
+        "TAKEOFF",
+        "TARGET_OBSERVED",
+        "TIME_BUDGET"
+      ]
+    },
+    {
+      "mission_id": "SAR-MISSION-002",
+      "map_id": "SAR-0378",
+      "status": "returned_incomplete",
+      "detected": 7,
+      "targets": 8,
+      "elapsed_s": 1134.924,
+      "events": [
+        "DIFFICULTY",
+        "LANDING",
+        "MISSION_END",
+        "MISSION_LOADED",
+        "NO_TARGET",
+        "RECOMMENDATION",
+        "RETURN_STARTED",
+        "TAKEOFF",
+        "TARGET_OBSERVED",
+        "TIME_BUDGET"
+      ]
+    },
+    {
+      "mission_id": "SAR-MISSION-003",
+      "map_id": "SAR-0378",
+      "status": "returned_incomplete",
+      "detected": 7,
+      "targets": 8,
+      "elapsed_s": 1138.697,
+      "events": [
+        "DIFFICULTY",
+        "LANDING",
+        "MISSION_END",
+        "MISSION_LOADED",
+        "NO_TARGET",
+        "RECOMMENDATION",
+        "RETURN_STARTED",
+        "TAKEOFF",
+        "TARGET_OBSERVED",
+        "TIME_BUDGET"
+      ]
+    },
+    {
+      "mission_id": "SAR-MISSION-104",
+      "map_id": "SAR-0378",
+      "status": "returned_incomplete",
+      "detected": 1,
+      "targets": 8,
+      "elapsed_s": 96.794,
+      "events": [
+        "DIFFICULTY",
+        "LANDING",
+        "MISSION_END",
+        "MISSION_LOADED",
+        "RECOMMENDATION",
+        "RETURN_STARTED",
+        "TAKEOFF",
+        "TARGET_OBSERVED",
+        "TIME_BUDGET"
+      ]
+    },
+    {
+      "mission_id": "SAR-MISSION-105",
+      "map_id": "SAR-0378",
+      "status": "returned_incomplete",
+      "detected": 1,
+      "targets": 8,
+      "elapsed_s": 290.522,
+      "events": [
+        "DIFFICULTY",
+        "LANDING",
+        "MISSION_END",
+        "MISSION_LOADED",
+        "RECOMMENDATION",
+        "RETURN_STARTED",
+        "TAKEOFF",
+        "TARGET_OBSERVED",
+        "TIME_BUDGET"
+      ]
+    },
+    {
+      "mission_id": "SAR-MISSION-021",
+      "map_id": "SAR-0378",
+      "status": "returned_incomplete",
+      "detected": 1,
+      "targets": 8,
+      "elapsed_s": 270.467,
+      "events": [
+        "DIFFICULTY",
+        "LANDING",
+        "LOW_BATTERY",
+        "MISSION_END",
+        "MISSION_LOADED",
+        "RECOMMENDATION",
+        "RETURN_STARTED",
+        "TAKEOFF",
+        "TARGET_OBSERVED"
+      ]
+    },
+    {
+      "mission_id": "SAR-MISSION-031",
+      "map_id": "SAR-0378",
+      "status": "preflight_rejected",
+      "detected": 0,
+      "targets": 8,
+      "elapsed_s": 0.0,
+      "events": [
+        "BATTERY_INSUFFICIENT",
+        "DIFFICULTY",
+        "MISSION_END",
+        "MISSION_LOADED"
+      ]
+    },
+    {
+      "mission_id": "SAR-MISSION-106",
+      "map_id": "SAR-0378",
+      "status": "returned_after_incident",
+      "detected": 1,
+      "targets": 8,
+      "elapsed_s": 124.855,
+      "events": [
+        "DIFFICULTY",
+        "LANDING",
+        "LOW_BATTERY",
+        "MISSION_END",
+        "MISSION_LOADED",
+        "RECOMMENDATION",
+        "RETURN_STARTED",
+        "TAKEOFF",
+        "TARGET_OBSERVED"
+      ]
+    },
+    {
+      "mission_id": "SAR-MISSION-107",
+      "map_id": "SAR-0378",
+      "status": "preflight_rejected",
+      "detected": 0,
+      "targets": 8,
+      "elapsed_s": 0.0,
+      "events": [
+        "BATTERY_OVERHEAT",
+        "DIFFICULTY",
+        "MISSION_END",
+        "MISSION_LOADED"
+      ]
+    },
+    {
+      "mission_id": "SAR-MISSION-108",
+      "map_id": "SAR-0378",
+      "status": "returned_after_incident",
+      "detected": 1,
+      "targets": 8,
+      "elapsed_s": 106.594,
+      "events": [
+        "BATTERY_OVERHEAT",
+        "DIFFICULTY",
+        "LANDING",
+        "MISSION_END",
+        "MISSION_LOADED",
+        "RECOMMENDATION",
+        "RETURN_STARTED",
+        "TAKEOFF",
+        "TARGET_OBSERVED"
+      ]
+    },
+    {
+      "mission_id": "SAR-MISSION-041",
+      "map_id": "SAR-0378",
+      "status": "returned_incomplete",
+      "detected": 7,
+      "targets": 8,
+      "elapsed_s": 1137.167,
+      "events": [
+        "DIFFICULTY",
+        "LANDING",
+        "MISSION_END",
+        "MISSION_LOADED",
+        "NO_TARGET",
+        "RECOMMENDATION",
+        "RETURN_STARTED",
+        "TAKEOFF",
+        "TARGET_OBSERVED",
+        "TIME_BUDGET",
+        "WIND_GUST"
+      ]
+    },
+    {
+      "mission_id": "SAR-MISSION-042",
+      "map_id": "SAR-0378",
+      "status": "aborted_in_place",
+      "detected": 1,
+      "targets": 8,
+      "elapsed_s": 47.363,
+      "events": [
+        "DIFFICULTY",
+        "MISSION_END",
+        "MISSION_LOADED",
+        "RECOMMENDATION",
+        "TAKEOFF",
+        "TARGET_OBSERVED",
+        "WIND_GUST",
+        "WIND_GUST_LIMIT"
+      ]
+    },
+    {
+      "mission_id": "SAR-MISSION-051",
+      "map_id": "SAR-0378",
+      "status": "preflight_rejected",
+      "detected": 0,
+      "targets": 8,
+      "elapsed_s": 0.0,
+      "events": [
+        "DIFFICULTY",
+        "MISSION_END",
+        "MISSION_LOADED",
+        "MOTOR_OVERHEAT"
+      ]
+    },
+    {
+      "mission_id": "SAR-MISSION-052",
+      "map_id": "SAR-0378",
+      "status": "returned_after_incident",
+      "detected": 1,
+      "targets": 8,
+      "elapsed_s": 86.741,
+      "events": [
+        "DIFFICULTY",
+        "LANDING",
+        "MISSION_END",
+        "MISSION_LOADED",
+        "MOTOR_OVERHEAT",
+        "RECOMMENDATION",
+        "RETURN_STARTED",
+        "TAKEOFF",
+        "TARGET_OBSERVED"
+      ]
+    },
+    {
+      "mission_id": "SAR-MISSION-109",
+      "map_id": "SAR-0378",
+      "status": "preflight_rejected",
+      "detected": 0,
+      "targets": 8,
+      "elapsed_s": 0.0,
+      "events": [
+        "DIFFICULTY",
+        "MISSION_END",
+        "MISSION_LOADED",
+        "SENSOR_FAULT"
+      ]
+    },
+    {
+      "mission_id": "SAR-MISSION-099",
+      "map_id": "SAR-0378",
+      "status": "returned_after_incident",
+      "detected": 1,
+      "targets": 8,
+      "elapsed_s": 104.953,
+      "events": [
+        "DIFFICULTY",
+        "LANDING",
+        "MISSION_END",
+        "MISSION_LOADED",
+        "RECOMMENDATION",
+        "RETURN_STARTED",
+        "SENSOR_FAULT",
+        "TAKEOFF",
+        "TARGET_OBSERVED"
+      ]
+    },
+    {
+      "mission_id": "SAR-MISSION-071",
+      "map_id": "SAR-0378",
+      "status": "returned_after_incident",
+      "detected": 1,
+      "targets": 8,
+      "elapsed_s": 106.594,
+      "events": [
+        "DIFFICULTY",
+        "LANDING",
+        "LINK_LOSS",
+        "MISSION_END",
+        "MISSION_LOADED",
+        "RECOMMENDATION",
+        "RETURN_STARTED",
+        "TAKEOFF",
+        "TARGET_OBSERVED"
+      ]
+    },
+    {
+      "mission_id": "SAR-MISSION-081",
+      "map_id": "SAR-0378",
+      "status": "aborted_in_place",
+      "detected": 1,
+      "targets": 8,
+      "elapsed_s": 79.217,
+      "events": [
+        "DIFFICULTY",
+        "GPS_LOSS",
+        "MISSION_END",
+        "MISSION_LOADED",
+        "RECOMMENDATION",
+        "TAKEOFF",
+        "TARGET_OBSERVED"
+      ]
+    },
+    {
+      "mission_id": "SAR-MISSION-110",
+      "map_id": "SAR-0378",
+      "status": "aborted_in_place",
+      "detected": 1,
+      "targets": 8,
+      "elapsed_s": 82.678,
+      "events": [
+        "DIFFICULTY",
+        "MISSION_END",
+        "MISSION_LOADED",
+        "MOTOR_FAULT",
+        "RECOMMENDATION",
+        "TAKEOFF",
+        "TARGET_OBSERVED"
+      ]
+    },
+    {
+      "mission_id": "SAR-MISSION-111",
+      "map_id": "SAR-0378",
+      "status": "aborted_in_place",
+      "detected": 1,
+      "targets": 8,
+      "elapsed_s": 82.678,
+      "events": [
+        "COLLISION",
+        "DIFFICULTY",
+        "MISSION_END",
+        "MISSION_LOADED",
+        "RECOMMENDATION",
+        "TAKEOFF",
+        "TARGET_OBSERVED"
+      ]
+    },
+    {
+      "mission_id": "SAR-MISSION-061",
+      "map_id": "SAR-0378",
+      "status": "returned_incomplete",
+      "detected": 3,
+      "targets": 8,
+      "elapsed_s": 1134.924,
+      "events": [
+        "DIFFICULTY",
+        "LANDING",
+        "MISSION_END",
+        "MISSION_LOADED",
+        "NO_TARGET",
+        "RECOMMENDATION",
+        "RETURN_STARTED",
+        "TAKEOFF",
+        "TARGET_OBSERVED",
+        "TIME_BUDGET"
+      ]
+    },
+    {
+      "mission_id": "SAR-MISSION-062",
+      "map_id": "SAR-0378",
+      "status": "returned_incomplete",
+      "detected": 0,
+      "targets": 8,
+      "elapsed_s": 1134.924,
+      "events": [
+        "DIFFICULTY",
+        "LANDING",
+        "MISSION_END",
+        "MISSION_LOADED",
+        "NO_TARGET",
+        "RECOMMENDATION",
+        "RETURN_STARTED",
+        "TAKEOFF",
+        "TIME_BUDGET"
+      ]
+    }
+  ]
+}

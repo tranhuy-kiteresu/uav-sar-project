@@ -1,0 +1,35 @@
+# Động cơ nóng dần khi chịu tải cao
+version: corpus-sar-autonomy-v1
+mission_id: SAR-MISSION-052
+search_area_xyxy:
+- 0
+- 0
+- 39
+- 39
+launch_xy: null
+waypoints_xy: []
+altitude_m: 50.0
+speed_m_s: 5.5
+max_duration_s: 1140
+reserve_percent: 20.0
+weather:
+  max_wind_m_s: 4.0
+  min_gps_quality: 0.2
+  min_link_quality: 0.2
+search_mode: priority
+uav_count: 1
+no_target_timeout_s: 240.0
+max_battery_temperature_c: 50.0
+sensor_ready: true
+faults: []
+conditions:
+  seed: 20261203
+  wind_scale: 1.0
+  gust_at_s: 90.0
+  gust_duration_s: 60.0
+  gust_m_s: 0.0
+  max_instability: 0.9
+  motor_start_c: 68.0
+  motor_limit_c: 80.0
+  motor_load: 2.0
+  detection_probability: 0.85

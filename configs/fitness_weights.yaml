@@ -1,0 +1,18 @@
+# Frozen SAR design weights, not weights fitted on evaluation seeds.
+fitness:
+  version: budget-executed-mean-v3
+weights:
+  w1_distance: 0.20
+  w2_time: 0.10
+  w3_energy: 0.10
+  w4_risk: 0.15
+  w5_coverage: 0.45
+normalization:
+  D_ref_m: 5000.0
+  T_ref_s: 1200.0
+penalty:
+  obstacle_hit: 1000.0
+  battery_exceeded: 500.0
+  no_return: 200.0
+path_planning:
+  risk_weight: 1.0

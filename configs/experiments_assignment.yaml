@@ -1,0 +1,109 @@
+experiments:
+  profile: assignment_p1p2_v1
+  methods:
+  - m2
+  - belief_search
+  time_budget_s: 900.0
+map:
+  generator_version: connected-quality-v2
+  quality_gate:
+    min_reachable_fraction: 0.5
+    max_attempts: 32
+    max_placement_draws: 10000
+flight_limits:
+  max_wind_m_s: 4.0
+  provenance: assumed_reference_simulation_not_hardware
+search_study:
+  version: victim-belief-search-s01-v1
+  sensor_seed_offset: 200000
+  minimum_expected_gain: 0.0001
+  max_decisions: 2000
+  discovery_fraction_targets:
+  - 0.25
+  - 0.5
+  - 0.75
+  - 1.0
+  belief_assumption: independent_Bernoulli_cells_not_count_or_separation_conditioned
+  sensor_contract: keyed_position_visit_v1_assumed_Pd
+  physics_contract:
+    wind: legacy_projection_v1_unused_in_zero_wind_study
+    turning: not_modeled
+    scan: legacy_atomic_move_plus_scan_including_return
+    initial_scan: legacy_free_initial_observation
+    clock: simulation_action_time_CPU_wall_separate_no_realtime_guarantee
+  connector_contract: geometric_shortest_then_priced_S01_no_wind_no_turn_cost
+research:
+  workers: 2
+  evaluation_start_seed: 6100
+  evaluation_count: 30
+  pilot_seeds:
+  - 96010
+  - 96011
+  pilot_methods:
+  - m2
+  - belief_search
+  methods:
+  - m2
+  - belief_search
+  candidate_method: belief_search
+  scenarios:
+  - scenarios/s01_static_clear.yaml
+  validation_seeds:
+  - 6200
+  - 6201
+  - 6202
+  - 6203
+  - 6204
+  - 6205
+  - 6206
+  - 6207
+  - 6208
+  - 6209
+  - 6210
+  - 6211
+  - 6212
+  - 6213
+  - 6214
+  - 6215
+  - 6216
+  - 6217
+  - 6218
+  - 6219
+  - 6220
+  - 6221
+  - 6222
+  - 6223
+  - 6224
+  - 6225
+  - 6226
+  - 6227
+  - 6228
+  - 6229
+  validation_methods:
+  - m2
+  - belief_search
+  validation_candidate: belief_search
+  validation_scenarios:
+  - scenarios/s01_static_clear.yaml
+  planner_seed_offset: 100000
+  bootstrap_repetitions: 2000
+  bootstrap_seed: 20261105
+assignment:
+  version: assignment-p1p2-v1
+  placement_attempts: 64
+  placement_draws: 5000
+  p1_guarantee: one_hidden_victim_per_connected_free_P1_region
+  target_zones:
+  - 1
+  - 2
+victims:
+  prior_by_zone:
+    P1: 0.7
+    P2: 0.3
+    P3: 0
+operational_sensors:
+  version: fixed-altitude-barometric-reference-v1
+  altitude_m: 50.0
+  sea_level_pressure_pa: 101325.0
+  scale_height_m: 8434.5
+  pressure_source: derived_reference_not_independent_real_sensor

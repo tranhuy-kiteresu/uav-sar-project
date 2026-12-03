@@ -1,0 +1,16 @@
+[theme]
+base = "light"
+primaryColor = "#0d6f68"
+backgroundColor = "#f4f7fb"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#152b41"
+font = "sans serif"
+dataframeHeaderBackgroundColor = "#eaf2f7"
+dataframeBorderColor = "#d8e3ed"
+
+[client]
+showErrorDetails = "none"
+toolbarMode = "minimal"
+
+[server]
+runOnSave = true

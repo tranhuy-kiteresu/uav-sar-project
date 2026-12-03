@@ -1,0 +1,82 @@
+{
+  "run_id": "20261102T023837_560678Z_9a75e98745e648ac8757f77ed9065e6c",
+  "trace_version": 1,
+  "events": [
+    {
+      "trace_index": 0,
+      "kind": "environment_event_observed",
+      "state": {
+        "time_s": 28.477986861985908,
+        "position": [
+          8,
+          0
+        ],
+        "battery_wh": 78.86897276963951,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.014347202295552367,
+        "covered_cells": 20,
+        "scanned_sha256": "f04a30282f131b5f609810f5c79d2ca69c6706cdc1d149722dc9ee76bd78c1a9"
+      },
+      "telemetry_step": 10,
+      "started_event_ids": [
+        0
+      ],
+      "ended_event_ids": [],
+      "active_event_ids": [
+        0
+      ]
+    },
+    {
+      "trace_index": 1,
+      "kind": "environment_event_observed",
+      "state": {
+        "time_s": 164.77230025458408,
+        "position": [
+          25,
+          1
+        ],
+        "battery_wh": 73.43033708103454,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.06814921090387374,
+        "covered_cells": 95,
+        "scanned_sha256": "ccb01dd39b4943530a8b8bfd47299421228a67828ce69b3c72ba353a8ed5bcee"
+      },
+      "telemetry_step": 55,
+      "started_event_ids": [],
+      "ended_event_ids": [
+        0
+      ],
+      "active_event_ids": []
+    },
+    {
+      "trace_index": 2,
+      "kind": "mission_outcome",
+      "state": {
+        "time_s": 1598.7951967614565,
+        "position": [
+          1,
+          1
+        ],
+        "battery_wh": 16.102527342902288,
+        "battery_capacity_wh": 80.0,
+        "drain_factor": 1.0,
+        "motor_ok": true,
+        "gps_quality": 1.0,
+        "coverage": 0.35581061692969873,
+        "covered_cells": 496,
+        "scanned_sha256": "647bb5b90e548cf34e6600dc1b3e57e55aa7518e0adfc4fcd94675693655fcd7"
+      },
+      "telemetry_step": 527,
+      "status": "returned_early",
+      "reason": "return_reserve_triggered",
+      "returned_to_base": true,
+      "replan_count": 0
+    }
+  ]
+}

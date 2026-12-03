@@ -1,0 +1,343 @@
+{
+  "map_id": "SAR-0091",
+  "version": "sar-corpus-v1",
+  "seed": 16743680273128185099,
+  "attempt": 1,
+  "split": "train",
+  "difficulty": "easy",
+  "width": 40,
+  "height": 40,
+  "cell_size_m": 10,
+  "coordinate_convention": "zero-based xy; arrays[y,x]; +x right / +y down",
+  "base_xy": [
+    12,
+    31
+  ],
+  "cruise_altitude_m_reference": 50,
+  "minimum_terrain_clearance_m": 36.0,
+  "obstacles": [
+    {
+      "id": 1,
+      "kind": "structure",
+      "bbox_xywh": [
+        26,
+        22,
+        2,
+        4
+      ],
+      "cells_xy": [
+        [
+          26,
+          22
+        ],
+        [
+          27,
+          22
+        ],
+        [
+          26,
+          23
+        ],
+        [
+          27,
+          23
+        ],
+        [
+          26,
+          24
+        ],
+        [
+          27,
+          24
+        ],
+        [
+          26,
+          25
+        ],
+        [
+          27,
+          25
+        ]
+      ]
+    },
+    {
+      "id": 2,
+      "kind": "debris",
+      "bbox_xywh": [
+        5,
+        37,
+        4,
+        2
+      ],
+      "cells_xy": [
+        [
+          5,
+          37
+        ],
+        [
+          6,
+          37
+        ],
+        [
+          7,
+          37
+        ],
+        [
+          6,
+          38
+        ],
+        [
+          8,
+          38
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "kind": "house",
+      "bbox_xywh": [
+        9,
+        8,
+        2,
+        2
+      ],
+      "cells_xy": [
+        [
+          9,
+          8
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          9
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "kind": "debris",
+      "bbox_xywh": [
+        4,
+        8,
+        3,
+        3
+      ],
+      "cells_xy": [
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          6,
+          10
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "kind": "boulder",
+      "bbox_xywh": [
+        12,
+        16,
+        2,
+        3
+      ],
+      "cells_xy": [
+        [
+          12,
+          16
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          12,
+          17
+        ],
+        [
+          13,
+          17
+        ],
+        [
+          12,
+          18
+        ],
+        [
+          13,
+          18
+        ]
+      ]
+    },
+    {
+      "id": 6,
+      "kind": "house",
+      "bbox_xywh": [
+        31,
+        3,
+        5,
+        2
+      ],
+      "cells_xy": [
+        [
+          31,
+          3
+        ],
+        [
+          32,
+          3
+        ],
+        [
+          33,
+          3
+        ],
+        [
+          34,
+          3
+        ],
+        [
+          35,
+          3
+        ],
+        [
+          31,
+          4
+        ],
+        [
+          32,
+          4
+        ],
+        [
+          33,
+          4
+        ],
+        [
+          34,
+          4
+        ],
+        [
+          35,
+          4
+        ]
+      ]
+    },
+    {
+      "id": 7,
+      "kind": "trees",
+      "bbox_xywh": [
+        16,
+        20,
+        4,
+        2
+      ],
+      "cells_xy": [
+        [
+          16,
+          20
+        ],
+        [
+          17,
+          20
+        ],
+        [
+          18,
+          20
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          16,
+          21
+        ],
+        [
+          17,
+          21
+        ],
+        [
+          18,
+          21
+        ],
+        [
+          19,
+          21
+        ]
+      ]
+    },
+    {
+      "id": 8,
+      "kind": "terrain_obstacle",
+      "bbox_xywh": [
+        28,
+        16,
+        2,
+        2
+      ],
+      "cells_xy": [
+        [
+          28,
+          16
+        ],
+        [
+          29,
+          16
+        ],
+        [
+          28,
+          17
+        ],
+        [
+          29,
+          17
+        ]
+      ]
+    }
+  ],
+  "priority_codes": {
+    "1": "confirmed",
+    "2": "suspected",
+    "3": "empty"
+  },
+  "obscurant_codes": {
+    "0": "clear",
+    "1": "fog",
+    "2": "smoke",
+    "3": "dust"
+  },
+  "wind_convention": "vectors point toward direction of flow in grid axes",
+  "units": {
+    "wind": "m/s",
+    "temperature": "°C",
+    "slope": "degrees",
+    "elevation": "m"
+  },
+  "raster_file": "layers.npz"
+}

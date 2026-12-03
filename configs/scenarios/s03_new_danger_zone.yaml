@@ -1,0 +1,28 @@
+scenario_id: S03
+description: "Vùng nguy hiểm mới xuất hiện trên đường bay — Dynamic Risk + re-plan"
+purpose: "Kiểm tra M4 phát hiện event và re-plan tránh vùng nguy hiểm"
+
+weather:
+  wind_speed_profile: "constant"
+  wind_speed: 5.0
+  wind_dir_deg: 90.0
+  temperature: 28.0
+
+# Vùng nguy hiểm xuất hiện sau 120s (UAV đã bay được khoảng 1/3 nhiệm vụ)
+dynamic_events:
+  - type: danger_zone
+    start: 120.0           # giây
+    end:   null            # tồn tại đến hết nhiệm vụ
+    center: [20, 20]       # tâm bản đồ 40x40
+    radius: 5              # ô
+    risk: 0.85             # → mức High/Critical
+
+  # Thêm 1 vùng nhỏ hơn sau 200s để test multiple events
+  - type: danger_zone
+    start: 200.0
+    end:   null
+    center: [10, 30]
+    radius: 3
+    risk: 0.65
+
+faults: {}

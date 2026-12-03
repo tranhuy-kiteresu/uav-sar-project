@@ -1,0 +1,896 @@
+count: 22
+missions:
+- mission_file: missions/001_co_ban.yaml
+  battery_file: battery/standard.yaml
+  example_map_id: SAR-0378
+  scenario: So sánh chiến lược trên toàn bản đồ
+  title: Quét zíc-zắc theo hàng
+  mission:
+    version: corpus-sar-autonomy-v1
+    mission_id: SAR-MISSION-001
+    search_area_xyxy:
+    - 0
+    - 0
+    - 39
+    - 39
+    launch_xy: null
+    waypoints_xy: []
+    altitude_m: 50.0
+    speed_m_s: 5.5
+    max_duration_s: 1140
+    reserve_percent: 20.0
+    weather:
+      max_wind_m_s: 4.0
+      min_gps_quality: 0.2
+      min_link_quality: 0.2
+    search_mode: sweep
+    uav_count: 1
+    no_target_timeout_s: 240.0
+    max_battery_temperature_c: 50.0
+    sensor_ready: true
+    faults: []
+    conditions:
+      seed: 20261203
+      wind_scale: 1.0
+      gust_at_s: 90.0
+      gust_duration_s: 60.0
+      gust_m_s: 0.0
+      max_instability: 0.9
+      motor_start_c: 32.0
+      motor_limit_c: 80.0
+      motor_load: 1.0
+      detection_probability: 0.85
+- mission_file: missions/002_co_ban.yaml
+  battery_file: battery/standard.yaml
+  example_map_id: SAR-0378
+  scenario: So sánh chiến lược trên toàn bản đồ
+  title: Quét vùng ưu tiên theo khoảng cách
+  mission:
+    version: corpus-sar-autonomy-v1
+    mission_id: SAR-MISSION-002
+    search_area_xyxy:
+    - 0
+    - 0
+    - 39
+    - 39
+    launch_xy: null
+    waypoints_xy: []
+    altitude_m: 50.0
+    speed_m_s: 5.5
+    max_duration_s: 1140
+    reserve_percent: 20.0
+    weather:
+      max_wind_m_s: 4.0
+      min_gps_quality: 0.2
+      min_link_quality: 0.2
+    search_mode: priority
+    uav_count: 1
+    no_target_timeout_s: 240.0
+    max_battery_temperature_c: 50.0
+    sensor_ready: true
+    faults: []
+    conditions:
+      seed: 20261203
+      wind_scale: 1.0
+      gust_at_s: 90.0
+      gust_duration_s: 60.0
+      gust_m_s: 0.0
+      max_instability: 0.9
+      motor_start_c: 32.0
+      motor_limit_c: 80.0
+      motor_load: 1.0
+      detection_probability: 0.85
+- mission_file: missions/003_co_ban.yaml
+  battery_file: battery/standard.yaml
+  example_map_id: SAR-0378
+  scenario: So sánh chiến lược trên toàn bản đồ
+  title: Quét vùng ưu tiên có xét rủi ro
+  mission:
+    version: corpus-sar-autonomy-v1
+    mission_id: SAR-MISSION-003
+    search_area_xyxy:
+    - 0
+    - 0
+    - 39
+    - 39
+    launch_xy: null
+    waypoints_xy: []
+    altitude_m: 50.0
+    speed_m_s: 5.5
+    max_duration_s: 1140
+    reserve_percent: 20.0
+    weather:
+      max_wind_m_s: 4.0
+      min_gps_quality: 0.2
+      min_link_quality: 0.2
+    search_mode: risk
+    uav_count: 1
+    no_target_timeout_s: 240.0
+    max_battery_temperature_c: 50.0
+    sensor_ready: true
+    faults: []
+    conditions:
+      seed: 20261203
+      wind_scale: 1.0
+      gust_at_s: 90.0
+      gust_duration_s: 60.0
+      gust_m_s: 0.0
+      max_instability: 0.9
+      motor_start_c: 32.0
+      motor_limit_c: 80.0
+      motor_load: 1.0
+      detection_probability: 0.85
+- mission_file: missions/104_time_budget.yaml
+  battery_file: battery/standard.yaml
+  example_map_id: SAR-0378
+  scenario: Ngân sách thời gian
+  title: Tìm kiếm với thời gian rất ngắn
+  mission:
+    version: corpus-sar-autonomy-v1
+    mission_id: SAR-MISSION-104
+    search_area_xyxy:
+    - 0
+    - 0
+    - 39
+    - 39
+    launch_xy: null
+    waypoints_xy: []
+    altitude_m: 50.0
+    speed_m_s: 5.5
+    max_duration_s: 120
+    reserve_percent: 20.0
+    weather:
+      max_wind_m_s: 4.0
+      min_gps_quality: 0.2
+      min_link_quality: 0.2
+    search_mode: priority
+    uav_count: 1
+    no_target_timeout_s: 240.0
+    max_battery_temperature_c: 50.0
+    sensor_ready: true
+    faults: []
+    conditions:
+      seed: 20261203
+      wind_scale: 1.0
+      gust_at_s: 90.0
+      gust_duration_s: 60.0
+      gust_m_s: 0.0
+      max_instability: 0.9
+      motor_start_c: 32.0
+      motor_limit_c: 80.0
+      motor_load: 1.0
+      detection_probability: 0.85
+- mission_file: missions/105_time_budget.yaml
+  battery_file: battery/standard.yaml
+  example_map_id: SAR-0378
+  scenario: Ngân sách thời gian
+  title: Tìm kiếm với thời gian giới hạn
+  mission:
+    version: corpus-sar-autonomy-v1
+    mission_id: SAR-MISSION-105
+    search_area_xyxy:
+    - 0
+    - 0
+    - 39
+    - 39
+    launch_xy: null
+    waypoints_xy: []
+    altitude_m: 50.0
+    speed_m_s: 5.5
+    max_duration_s: 300
+    reserve_percent: 20.0
+    weather:
+      max_wind_m_s: 4.0
+      min_gps_quality: 0.2
+      min_link_quality: 0.2
+    search_mode: priority
+    uav_count: 1
+    no_target_timeout_s: 240.0
+    max_battery_temperature_c: 50.0
+    sensor_ready: true
+    faults: []
+    conditions:
+      seed: 20261203
+      wind_scale: 1.0
+      gust_at_s: 90.0
+      gust_duration_s: 60.0
+      gust_m_s: 0.0
+      max_instability: 0.9
+      motor_start_c: 32.0
+      motor_limit_c: 80.0
+      motor_load: 1.0
+      detection_probability: 0.85
+- mission_file: missions/021_pin_han_che.yaml
+  battery_file: battery/limited.yaml
+  example_map_id: SAR-0378
+  scenario: Năng lượng khả dụng
+  title: Pin thấp khi bắt đầu nhiệm vụ
+  mission:
+    version: corpus-sar-autonomy-v1
+    mission_id: SAR-MISSION-021
+    search_area_xyxy:
+    - 0
+    - 0
+    - 39
+    - 39
+    launch_xy: null
+    waypoints_xy: []
+    altitude_m: 50.0
+    speed_m_s: 5.5
+    max_duration_s: 1140
+    reserve_percent: 20.0
+    weather:
+      max_wind_m_s: 4.0
+      min_gps_quality: 0.2
+      min_link_quality: 0.2
+    search_mode: priority
+    uav_count: 1
+    no_target_timeout_s: 240.0
+    max_battery_temperature_c: 50.0
+    sensor_ready: true
+    faults: []
+    conditions:
+      seed: 20261203
+      wind_scale: 1.0
+      gust_at_s: 90.0
+      gust_duration_s: 60.0
+      gust_m_s: 0.0
+      max_instability: 0.9
+      motor_start_c: 32.0
+      motor_limit_c: 80.0
+      motor_load: 1.0
+      detection_probability: 0.85
+- mission_file: missions/031_pin_khong_du.yaml
+  battery_file: battery/low.yaml
+  example_map_id: SAR-0378
+  scenario: Năng lượng khả dụng
+  title: Pin dưới mức dự trữ ngay tại trạm
+  mission:
+    version: corpus-sar-autonomy-v1
+    mission_id: SAR-MISSION-031
+    search_area_xyxy:
+    - 0
+    - 0
+    - 39
+    - 39
+    launch_xy: null
+    waypoints_xy: []
+    altitude_m: 50.0
+    speed_m_s: 5.5
+    max_duration_s: 1140
+    reserve_percent: 20.0
+    weather:
+      max_wind_m_s: 4.0
+      min_gps_quality: 0.2
+      min_link_quality: 0.2
+    search_mode: priority
+    uav_count: 1
+    no_target_timeout_s: 240.0
+    max_battery_temperature_c: 50.0
+    sensor_ready: true
+    faults: []
+    conditions:
+      seed: 20261203
+      wind_scale: 1.0
+      gust_at_s: 90.0
+      gust_duration_s: 60.0
+      gust_m_s: 0.0
+      max_instability: 0.9
+      motor_start_c: 32.0
+      motor_limit_c: 80.0
+      motor_load: 1.0
+      detection_probability: 0.85
+- mission_file: missions/106_low_battery.yaml
+  battery_file: battery/standard.yaml
+  example_map_id: SAR-0378
+  scenario: Năng lượng khả dụng
+  title: Pin sụt đột ngột khi đang bay
+  mission:
+    version: corpus-sar-autonomy-v1
+    mission_id: SAR-MISSION-106
+    search_area_xyxy:
+    - 0
+    - 0
+    - 39
+    - 39
+    launch_xy: null
+    waypoints_xy: []
+    altitude_m: 50.0
+    speed_m_s: 5.5
+    max_duration_s: 1140
+    reserve_percent: 20.0
+    weather:
+      max_wind_m_s: 4.0
+      min_gps_quality: 0.2
+      min_link_quality: 0.2
+    search_mode: priority
+    uav_count: 1
+    no_target_timeout_s: 240.0
+    max_battery_temperature_c: 50.0
+    sensor_ready: true
+    faults:
+    - code: LOW_BATTERY
+      at_s: 90
+    conditions:
+      seed: 20261203
+      wind_scale: 1.0
+      gust_at_s: 90.0
+      gust_duration_s: 60.0
+      gust_m_s: 0.0
+      max_instability: 0.9
+      motor_start_c: 32.0
+      motor_limit_c: 80.0
+      motor_load: 1.0
+      detection_probability: 0.85
+- mission_file: missions/107_battery_overheat.yaml
+  battery_file: battery/hot.yaml
+  example_map_id: SAR-0378
+  scenario: Nhiệt độ pin
+  title: Pin quá nóng trước khi cất cánh
+  mission:
+    version: corpus-sar-autonomy-v1
+    mission_id: SAR-MISSION-107
+    search_area_xyxy:
+    - 0
+    - 0
+    - 39
+    - 39
+    launch_xy: null
+    waypoints_xy: []
+    altitude_m: 50.0
+    speed_m_s: 5.5
+    max_duration_s: 1140
+    reserve_percent: 20.0
+    weather:
+      max_wind_m_s: 4.0
+      min_gps_quality: 0.2
+      min_link_quality: 0.2
+    search_mode: priority
+    uav_count: 1
+    no_target_timeout_s: 240.0
+    max_battery_temperature_c: 50.0
+    sensor_ready: true
+    faults: []
+    conditions:
+      seed: 20261203
+      wind_scale: 1.0
+      gust_at_s: 90.0
+      gust_duration_s: 60.0
+      gust_m_s: 0.0
+      max_instability: 0.9
+      motor_start_c: 32.0
+      motor_limit_c: 80.0
+      motor_load: 1.0
+      detection_probability: 0.85
+- mission_file: missions/108_battery_overheat.yaml
+  battery_file: battery/standard.yaml
+  example_map_id: SAR-0378
+  scenario: Nhiệt độ pin
+  title: Pin quá nóng trong lúc tìm kiếm
+  mission:
+    version: corpus-sar-autonomy-v1
+    mission_id: SAR-MISSION-108
+    search_area_xyxy:
+    - 0
+    - 0
+    - 39
+    - 39
+    launch_xy: null
+    waypoints_xy: []
+    altitude_m: 50.0
+    speed_m_s: 5.5
+    max_duration_s: 1140
+    reserve_percent: 20.0
+    weather:
+      max_wind_m_s: 4.0
+      min_gps_quality: 0.2
+      min_link_quality: 0.2
+    search_mode: priority
+    uav_count: 1
+    no_target_timeout_s: 240.0
+    max_battery_temperature_c: 50.0
+    sensor_ready: true
+    faults:
+    - code: BATTERY_OVERHEAT
+      at_s: 75
+    conditions:
+      seed: 20261203
+      wind_scale: 1.0
+      gust_at_s: 90.0
+      gust_duration_s: 60.0
+      gust_m_s: 0.0
+      max_instability: 0.9
+      motor_start_c: 32.0
+      motor_limit_c: 80.0
+      motor_load: 1.0
+      detection_probability: 0.85
+- mission_file: missions/041_gio_giat.yaml
+  battery_file: battery/standard.yaml
+  example_map_id: SAR-0378
+  scenario: Gió và nhiễu động
+  title: Gặp gió giật nhẹ trong lúc tìm kiếm
+  mission:
+    version: corpus-sar-autonomy-v1
+    mission_id: SAR-MISSION-041
+    search_area_xyxy:
+    - 0
+    - 0
+    - 39
+    - 39
+    launch_xy: null
+    waypoints_xy: []
+    altitude_m: 50.0
+    speed_m_s: 5.5
+    max_duration_s: 1140
+    reserve_percent: 20.0
+    weather:
+      max_wind_m_s: 4.0
+      min_gps_quality: 0.2
+      min_link_quality: 0.2
+    search_mode: priority
+    uav_count: 1
+    no_target_timeout_s: 240.0
+    max_battery_temperature_c: 50.0
+    sensor_ready: true
+    faults: []
+    conditions:
+      seed: 20261203
+      wind_scale: 1.0
+      gust_at_s: 45.0
+      gust_duration_s: 60.0
+      gust_m_s: 0.25
+      max_instability: 0.9
+      motor_start_c: 32.0
+      motor_limit_c: 80.0
+      motor_load: 1.0
+      detection_probability: 0.85
+- mission_file: missions/042_gio_giat.yaml
+  battery_file: battery/standard.yaml
+  example_map_id: SAR-0378
+  scenario: Gió và nhiễu động
+  title: Gặp gió giật mạnh trong lúc tìm kiếm
+  mission:
+    version: corpus-sar-autonomy-v1
+    mission_id: SAR-MISSION-042
+    search_area_xyxy:
+    - 0
+    - 0
+    - 39
+    - 39
+    launch_xy: null
+    waypoints_xy: []
+    altitude_m: 50.0
+    speed_m_s: 5.5
+    max_duration_s: 1140
+    reserve_percent: 20.0
+    weather:
+      max_wind_m_s: 4.0
+      min_gps_quality: 0.2
+      min_link_quality: 0.2
+    search_mode: priority
+    uav_count: 1
+    no_target_timeout_s: 240.0
+    max_battery_temperature_c: 50.0
+    sensor_ready: true
+    faults: []
+    conditions:
+      seed: 20261203
+      wind_scale: 1.0
+      gust_at_s: 45.0
+      gust_duration_s: 60.0
+      gust_m_s: 4.5
+      max_instability: 0.9
+      motor_start_c: 32.0
+      motor_limit_c: 80.0
+      motor_load: 1.0
+      detection_probability: 0.85
+- mission_file: missions/051_dong_co_nong.yaml
+  battery_file: battery/standard.yaml
+  example_map_id: SAR-0378
+  scenario: Nhiệt độ động cơ
+  title: Động cơ quá nóng ngay tại trạm
+  mission:
+    version: corpus-sar-autonomy-v1
+    mission_id: SAR-MISSION-051
+    search_area_xyxy:
+    - 0
+    - 0
+    - 39
+    - 39
+    launch_xy: null
+    waypoints_xy: []
+    altitude_m: 50.0
+    speed_m_s: 5.5
+    max_duration_s: 1140
+    reserve_percent: 20.0
+    weather:
+      max_wind_m_s: 4.0
+      min_gps_quality: 0.2
+      min_link_quality: 0.2
+    search_mode: priority
+    uav_count: 1
+    no_target_timeout_s: 240.0
+    max_battery_temperature_c: 50.0
+    sensor_ready: true
+    faults: []
+    conditions:
+      seed: 20261203
+      wind_scale: 1.0
+      gust_at_s: 90.0
+      gust_duration_s: 60.0
+      gust_m_s: 0.0
+      max_instability: 0.9
+      motor_start_c: 82.0
+      motor_limit_c: 80.0
+      motor_load: 1.0
+      detection_probability: 0.85
+- mission_file: missions/052_dong_co_nong.yaml
+  battery_file: battery/standard.yaml
+  example_map_id: SAR-0378
+  scenario: Nhiệt độ động cơ
+  title: Động cơ nóng dần khi chịu tải cao
+  mission:
+    version: corpus-sar-autonomy-v1
+    mission_id: SAR-MISSION-052
+    search_area_xyxy:
+    - 0
+    - 0
+    - 39
+    - 39
+    launch_xy: null
+    waypoints_xy: []
+    altitude_m: 50.0
+    speed_m_s: 5.5
+    max_duration_s: 1140
+    reserve_percent: 20.0
+    weather:
+      max_wind_m_s: 4.0
+      min_gps_quality: 0.2
+      min_link_quality: 0.2
+    search_mode: priority
+    uav_count: 1
+    no_target_timeout_s: 240.0
+    max_battery_temperature_c: 50.0
+    sensor_ready: true
+    faults: []
+    conditions:
+      seed: 20261203
+      wind_scale: 1.0
+      gust_at_s: 90.0
+      gust_duration_s: 60.0
+      gust_m_s: 0.0
+      max_instability: 0.9
+      motor_start_c: 68.0
+      motor_limit_c: 80.0
+      motor_load: 2.0
+      detection_probability: 0.85
+- mission_file: missions/109_sensor_fault.yaml
+  battery_file: battery/standard.yaml
+  example_map_id: SAR-0378
+  scenario: Camera và cảm biến tìm kiếm
+  title: Camera chưa sẵn sàng trước khi cất cánh
+  mission:
+    version: corpus-sar-autonomy-v1
+    mission_id: SAR-MISSION-109
+    search_area_xyxy:
+    - 0
+    - 0
+    - 39
+    - 39
+    launch_xy: null
+    waypoints_xy: []
+    altitude_m: 50.0
+    speed_m_s: 5.5
+    max_duration_s: 1140
+    reserve_percent: 20.0
+    weather:
+      max_wind_m_s: 4.0
+      min_gps_quality: 0.2
+      min_link_quality: 0.2
+    search_mode: priority
+    uav_count: 1
+    no_target_timeout_s: 240.0
+    max_battery_temperature_c: 50.0
+    sensor_ready: false
+    faults: []
+    conditions:
+      seed: 20261203
+      wind_scale: 1.0
+      gust_at_s: 90.0
+      gust_duration_s: 60.0
+      gust_m_s: 0.0
+      max_instability: 0.9
+      motor_start_c: 32.0
+      motor_limit_c: 80.0
+      motor_load: 1.0
+      detection_probability: 0.85
+- mission_file: missions/099_loi_cam_bien.yaml
+  battery_file: battery/standard.yaml
+  example_map_id: SAR-0378
+  scenario: Camera và cảm biến tìm kiếm
+  title: Lỗi cảm biến tìm kiếm giữa chuyến bay
+  mission:
+    version: corpus-sar-autonomy-v1
+    mission_id: SAR-MISSION-099
+    search_area_xyxy:
+    - 0
+    - 0
+    - 39
+    - 39
+    launch_xy: null
+    waypoints_xy: []
+    altitude_m: 55.0
+    speed_m_s: 5.5
+    max_duration_s: 1020
+    reserve_percent: 22.0
+    weather:
+      max_wind_m_s: 4.0
+      min_gps_quality: 0.2
+      min_link_quality: 0.2
+    search_mode: priority
+    uav_count: 1
+    no_target_timeout_s: 240.0
+    max_battery_temperature_c: 50.0
+    sensor_ready: true
+    faults:
+    - at_s: 70.0
+      code: SENSOR_FAULT
+    conditions:
+      seed: 20261300
+      wind_scale: 1.1
+      gust_at_s: 90.0
+      gust_duration_s: 60.0
+      gust_m_s: 0.0
+      max_instability: 0.9
+      motor_start_c: 32.0
+      motor_limit_c: 80.0
+      motor_load: 1.0
+      detection_probability: 0.9
+- mission_file: missions/071_mat_lien_lac.yaml
+  battery_file: battery/standard.yaml
+  example_map_id: SAR-0378
+  scenario: GPS và liên lạc
+  title: Mất liên lạc với trạm giữa chuyến bay
+  mission:
+    version: corpus-sar-autonomy-v1
+    mission_id: SAR-MISSION-071
+    search_area_xyxy:
+    - 0
+    - 0
+    - 39
+    - 39
+    launch_xy: null
+    waypoints_xy: []
+    altitude_m: 50.0
+    speed_m_s: 5.5
+    max_duration_s: 1140
+    reserve_percent: 20.0
+    weather:
+      max_wind_m_s: 4.0
+      min_gps_quality: 0.2
+      min_link_quality: 0.2
+    search_mode: priority
+    uav_count: 1
+    no_target_timeout_s: 240.0
+    max_battery_temperature_c: 50.0
+    sensor_ready: true
+    faults:
+    - code: LINK_LOSS
+      at_s: 75
+    conditions:
+      seed: 20261203
+      wind_scale: 1.0
+      gust_at_s: 90.0
+      gust_duration_s: 60.0
+      gust_m_s: 0.0
+      max_instability: 0.9
+      motor_start_c: 32.0
+      motor_limit_c: 80.0
+      motor_load: 1.0
+      detection_probability: 0.85
+- mission_file: missions/081_mat_gps.yaml
+  battery_file: battery/standard.yaml
+  example_map_id: SAR-0378
+  scenario: GPS và liên lạc
+  title: Mất định vị GPS giữa chuyến bay
+  mission:
+    version: corpus-sar-autonomy-v1
+    mission_id: SAR-MISSION-081
+    search_area_xyxy:
+    - 0
+    - 0
+    - 39
+    - 39
+    launch_xy: null
+    waypoints_xy: []
+    altitude_m: 50.0
+    speed_m_s: 5.5
+    max_duration_s: 1140
+    reserve_percent: 20.0
+    weather:
+      max_wind_m_s: 4.0
+      min_gps_quality: 0.2
+      min_link_quality: 0.2
+    search_mode: priority
+    uav_count: 1
+    no_target_timeout_s: 240.0
+    max_battery_temperature_c: 50.0
+    sensor_ready: true
+    faults:
+    - code: GPS_LOSS
+      at_s: 75
+    conditions:
+      seed: 20261203
+      wind_scale: 1.0
+      gust_at_s: 90.0
+      gust_duration_s: 60.0
+      gust_m_s: 0.0
+      max_instability: 0.9
+      motor_start_c: 32.0
+      motor_limit_c: 80.0
+      motor_load: 1.0
+      detection_probability: 0.85
+- mission_file: missions/110_motor_fault.yaml
+  battery_file: battery/standard.yaml
+  example_map_id: SAR-0378
+  scenario: Dừng khẩn cấp trong mô phỏng
+  title: Động cơ gặp lỗi đột ngột giữa chuyến bay
+  mission:
+    version: corpus-sar-autonomy-v1
+    mission_id: SAR-MISSION-110
+    search_area_xyxy:
+    - 0
+    - 0
+    - 39
+    - 39
+    launch_xy: null
+    waypoints_xy: []
+    altitude_m: 50.0
+    speed_m_s: 5.5
+    max_duration_s: 1140
+    reserve_percent: 20.0
+    weather:
+      max_wind_m_s: 4.0
+      min_gps_quality: 0.2
+      min_link_quality: 0.2
+    search_mode: priority
+    uav_count: 1
+    no_target_timeout_s: 240.0
+    max_battery_temperature_c: 50.0
+    sensor_ready: true
+    faults:
+    - code: MOTOR_FAULT
+      at_s: 80
+    conditions:
+      seed: 20261203
+      wind_scale: 1.0
+      gust_at_s: 90.0
+      gust_duration_s: 60.0
+      gust_m_s: 0.0
+      max_instability: 0.9
+      motor_start_c: 32.0
+      motor_limit_c: 80.0
+      motor_load: 1.0
+      detection_probability: 0.85
+- mission_file: missions/111_collision.yaml
+  battery_file: battery/standard.yaml
+  example_map_id: SAR-0378
+  scenario: Dừng khẩn cấp trong mô phỏng
+  title: Va chạm giả lập trong lúc tìm kiếm
+  mission:
+    version: corpus-sar-autonomy-v1
+    mission_id: SAR-MISSION-111
+    search_area_xyxy:
+    - 0
+    - 0
+    - 39
+    - 39
+    launch_xy: null
+    waypoints_xy: []
+    altitude_m: 50.0
+    speed_m_s: 5.5
+    max_duration_s: 1140
+    reserve_percent: 20.0
+    weather:
+      max_wind_m_s: 4.0
+      min_gps_quality: 0.2
+      min_link_quality: 0.2
+    search_mode: priority
+    uav_count: 1
+    no_target_timeout_s: 240.0
+    max_battery_temperature_c: 50.0
+    sensor_ready: true
+    faults:
+    - code: COLLISION
+      at_s: 80
+    conditions:
+      seed: 20261203
+      wind_scale: 1.0
+      gust_at_s: 90.0
+      gust_duration_s: 60.0
+      gust_m_s: 0.0
+      max_instability: 0.9
+      motor_start_c: 32.0
+      motor_limit_c: 80.0
+      motor_load: 1.0
+      detection_probability: 0.85
+- mission_file: missions/061_tam_nhin_kem.yaml
+  battery_file: battery/standard.yaml
+  example_map_id: SAR-0378
+  scenario: Khả năng phát hiện thấp
+  title: Cảm biến khó phát hiện nạn nhân
+  mission:
+    version: corpus-sar-autonomy-v1
+    mission_id: SAR-MISSION-061
+    search_area_xyxy:
+    - 0
+    - 0
+    - 39
+    - 39
+    launch_xy: null
+    waypoints_xy: []
+    altitude_m: 50.0
+    speed_m_s: 5.5
+    max_duration_s: 1140
+    reserve_percent: 20.0
+    weather:
+      max_wind_m_s: 4.0
+      min_gps_quality: 0.2
+      min_link_quality: 0.2
+    search_mode: priority
+    uav_count: 1
+    no_target_timeout_s: 90.0
+    max_battery_temperature_c: 50.0
+    sensor_ready: true
+    faults: []
+    conditions:
+      seed: 20261203
+      wind_scale: 1.0
+      gust_at_s: 90.0
+      gust_duration_s: 60.0
+      gust_m_s: 0.0
+      max_instability: 0.9
+      motor_start_c: 32.0
+      motor_limit_c: 80.0
+      motor_load: 1.0
+      detection_probability: 0.25
+- mission_file: missions/062_tam_nhin_kem.yaml
+  battery_file: battery/standard.yaml
+  example_map_id: SAR-0378
+  scenario: Khả năng phát hiện thấp
+  title: Cảm biến rất khó phát hiện nạn nhân
+  mission:
+    version: corpus-sar-autonomy-v1
+    mission_id: SAR-MISSION-062
+    search_area_xyxy:
+    - 0
+    - 0
+    - 39
+    - 39
+    launch_xy: null
+    waypoints_xy: []
+    altitude_m: 50.0
+    speed_m_s: 5.5
+    max_duration_s: 1140
+    reserve_percent: 20.0
+    weather:
+      max_wind_m_s: 4.0
+      min_gps_quality: 0.2
+      min_link_quality: 0.2
+    search_mode: priority
+    uav_count: 1
+    no_target_timeout_s: 90.0
+    max_battery_temperature_c: 50.0
+    sensor_ready: true
+    faults: []
+    conditions:
+      seed: 20261203
+      wind_scale: 1.0
+      gust_at_s: 90.0
+      gust_duration_s: 60.0
+      gust_m_s: 0.0
+      max_instability: 0.9
+      motor_start_c: 32.0
+      motor_limit_c: 80.0
+      motor_load: 1.0
+      detection_probability: 0.05

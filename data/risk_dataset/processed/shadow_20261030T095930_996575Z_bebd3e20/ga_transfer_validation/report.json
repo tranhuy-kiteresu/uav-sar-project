@@ -1,0 +1,1317 @@
+{
+  "protocol": "risk-shadow-executed-horizon-v1",
+  "frozen_model_sha256": "53afa1930e874ef311ac2a6f126d05033a55ff46018b4fb6bb36c9995ddff297",
+  "source": {
+    "kind": "source-sha256",
+    "sha256": "0c9832ece9f17db6e2b1e8e9f1aabf128e45885aa89b0828880893f5227950bf"
+  },
+  "missions": 120,
+  "independent_seed_groups": 30,
+  "rows": 48055,
+  "test": {
+    "reliability_bins": [
+      {
+        "lower": 0.0,
+        "upper": 0.1,
+        "n": 0,
+        "mean_confidence": null,
+        "accuracy": null
+      },
+      {
+        "lower": 0.1,
+        "upper": 0.2,
+        "n": 0,
+        "mean_confidence": null,
+        "accuracy": null
+      },
+      {
+        "lower": 0.2,
+        "upper": 0.30000000000000004,
+        "n": 31,
+        "mean_confidence": 0.2915583109733743,
+        "accuracy": 0.1935483870967742
+      },
+      {
+        "lower": 0.30000000000000004,
+        "upper": 0.4,
+        "n": 1318,
+        "mean_confidence": 0.3670991862624065,
+        "accuracy": 0.19347496206373294
+      },
+      {
+        "lower": 0.4,
+        "upper": 0.5,
+        "n": 2379,
+        "mean_confidence": 0.45211299240816144,
+        "accuracy": 0.3207229928541404
+      },
+      {
+        "lower": 0.5,
+        "upper": 0.6000000000000001,
+        "n": 2061,
+        "mean_confidence": 0.5450166180372926,
+        "accuracy": 0.492479378942261
+      },
+      {
+        "lower": 0.6000000000000001,
+        "upper": 0.7000000000000001,
+        "n": 2044,
+        "mean_confidence": 0.6626675563509439,
+        "accuracy": 0.9403131115459883
+      },
+      {
+        "lower": 0.7000000000000001,
+        "upper": 0.8,
+        "n": 3998,
+        "mean_confidence": 0.7497516254032202,
+        "accuracy": 0.9892446223111556
+      },
+      {
+        "lower": 0.8,
+        "upper": 0.9,
+        "n": 5929,
+        "mean_confidence": 0.8559033203391005,
+        "accuracy": 0.9908922246584584
+      },
+      {
+        "lower": 0.9,
+        "upper": 1.0,
+        "n": 30295,
+        "mean_confidence": 0.9812096371662141,
+        "accuracy": 0.9995048687902294
+      }
+    ],
+    "expected_calibration_error": 0.0735060839884198,
+    "n": 48055,
+    "accuracy": 0.917094995317865,
+    "macro_f1": 0.2930869543172332,
+    "classes": {
+      "Low": {
+        "support": 47400,
+        "precision": 0.9961375925841778,
+        "recall": 0.9249789029535865,
+        "f1": 0.9592403789353928
+      },
+      "Medium": {
+        "support": 288,
+        "precision": 0.03928432516530533,
+        "recall": 0.3506944444444444,
+        "f1": 0.07065407485134663
+      },
+      "High": {
+        "support": 350,
+        "precision": 0.08879492600422834,
+        "recall": 0.36,
+        "f1": 0.14245336348219334
+      },
+      "Critical": {
+        "support": 17,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "critical_recall": 0.0,
+    "critical_misses": 17,
+    "high_critical_false_alarm_rate": 0.027847676564334845,
+    "brier_multiclass": 0.1144446243921712,
+    "confusion_matrix": [
+      [
+        43844,
+        2334,
+        1190,
+        32
+      ],
+      [
+        81,
+        101,
+        96,
+        10
+      ],
+      [
+        89,
+        126,
+        126,
+        9
+      ],
+      [
+        0,
+        10,
+        7,
+        0
+      ]
+    ],
+    "group_bootstrap": {
+      "independent_groups": 30,
+      "repetitions": 200,
+      "macro_f1_percentile_95": [
+        0.28131995071164,
+        0.3065639109915812
+      ],
+      "critical_recall_percentile_95": [
+        0.0,
+        0.0
+      ],
+      "bootstrap_samples_with_critical": 196
+    }
+  },
+  "by_policy_scenario": {
+    "ga_rule/S02_BOUND": {
+      "reliability_bins": [
+        {
+          "lower": 0.0,
+          "upper": 0.1,
+          "n": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "n": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.30000000000000004,
+          "n": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lower": 0.30000000000000004,
+          "upper": 0.4,
+          "n": 1,
+          "mean_confidence": 0.3545120371432163,
+          "accuracy": 1.0
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "n": 3,
+          "mean_confidence": 0.4555297197396812,
+          "accuracy": 0.6666666666666666
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6000000000000001,
+          "n": 3,
+          "mean_confidence": 0.5748451854139139,
+          "accuracy": 1.0
+        },
+        {
+          "lower": 0.6000000000000001,
+          "upper": 0.7000000000000001,
+          "n": 24,
+          "mean_confidence": 0.6686826665376085,
+          "accuracy": 1.0
+        },
+        {
+          "lower": 0.7000000000000001,
+          "upper": 0.8,
+          "n": 92,
+          "mean_confidence": 0.7585935580170602,
+          "accuracy": 1.0
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "n": 303,
+          "mean_confidence": 0.8528194615866306,
+          "accuracy": 1.0
+        },
+        {
+          "lower": 0.9,
+          "upper": 1.0,
+          "n": 9858,
+          "mean_confidence": 0.9931305894502651,
+          "accuracy": 1.0
+        }
+      ],
+      "expected_calibration_error": 0.014102462490418254,
+      "n": 10284,
+      "accuracy": 0.999902761571373,
+      "macro_f1": 0.24998784460543588,
+      "classes": {
+        "Low": {
+          "support": 10284,
+          "precision": 1.0,
+          "recall": 0.999902761571373,
+          "f1": 0.9999513784217435
+        },
+        "Medium": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "High": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "Critical": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      },
+      "critical_recall": null,
+      "critical_misses": 0,
+      "high_critical_false_alarm_rate": 9.723842862699339e-05,
+      "brier_multiclass": 0.00289283381691142,
+      "confusion_matrix": [
+        [
+          10283,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "ga_rule/S03_BOUND": {
+      "reliability_bins": [
+        {
+          "lower": 0.0,
+          "upper": 0.1,
+          "n": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "n": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.30000000000000004,
+          "n": 14,
+          "mean_confidence": 0.2927682307305181,
+          "accuracy": 0.21428571428571427
+        },
+        {
+          "lower": 0.30000000000000004,
+          "upper": 0.4,
+          "n": 636,
+          "mean_confidence": 0.3675692356373378,
+          "accuracy": 0.18238993710691823
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "n": 1170,
+          "mean_confidence": 0.4523314572064672,
+          "accuracy": 0.33076923076923076
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6000000000000001,
+          "n": 989,
+          "mean_confidence": 0.5456565023413512,
+          "accuracy": 0.5005055611729019
+        },
+        {
+          "lower": 0.6000000000000001,
+          "upper": 0.7000000000000001,
+          "n": 977,
+          "mean_confidence": 0.6622002874673519,
+          "accuracy": 0.9457523029682702
+        },
+        {
+          "lower": 0.7000000000000001,
+          "upper": 0.8,
+          "n": 1937,
+          "mean_confidence": 0.7497354609545994,
+          "accuracy": 0.9932885906040269
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "n": 2707,
+          "mean_confidence": 0.856720848413659,
+          "accuracy": 0.9940893978574067
+        },
+        {
+          "lower": 0.9,
+          "upper": 1.0,
+          "n": 5293,
+          "mean_confidence": 0.9589845874509229,
+          "accuracy": 0.9998110712261478
+        }
+      ],
+      "expected_calibration_error": 0.11968948831046897,
+      "n": 13723,
+      "accuracy": 0.8622021423886905,
+      "macro_f1": 0.24399734349828814,
+      "classes": {
+        "Low": {
+          "support": 13608,
+          "precision": 0.9966236177935343,
+          "recall": 0.8676513815402704,
+          "f1": 0.9276762914947947
+        },
+        "Medium": {
+          "support": 62,
+          "precision": 0.014705882352941176,
+          "recall": 0.2903225806451613,
+          "f1": 0.027993779160186624
+        },
+        "High": {
+          "support": 53,
+          "precision": 0.0110062893081761,
+          "recall": 0.1320754716981132,
+          "f1": 0.020319303338171262
+        },
+        "Critical": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      },
+      "critical_recall": null,
+      "critical_misses": 0,
+      "high_critical_false_alarm_rate": 0.047183613752743235,
+      "brier_multiclass": 0.18981963803901364,
+      "confusion_matrix": [
+        [
+          11807,
+          1181,
+          607,
+          13
+        ],
+        [
+          19,
+          18,
+          22,
+          3
+        ],
+        [
+          21,
+          25,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "m3/S02_BOUND": {
+      "reliability_bins": [
+        {
+          "lower": 0.0,
+          "upper": 0.1,
+          "n": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "n": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.30000000000000004,
+          "n": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lower": 0.30000000000000004,
+          "upper": 0.4,
+          "n": 1,
+          "mean_confidence": 0.3545120371432163,
+          "accuracy": 1.0
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "n": 3,
+          "mean_confidence": 0.4555297197396812,
+          "accuracy": 0.6666666666666666
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6000000000000001,
+          "n": 3,
+          "mean_confidence": 0.5748451854139139,
+          "accuracy": 1.0
+        },
+        {
+          "lower": 0.6000000000000001,
+          "upper": 0.7000000000000001,
+          "n": 24,
+          "mean_confidence": 0.6686826665376085,
+          "accuracy": 1.0
+        },
+        {
+          "lower": 0.7000000000000001,
+          "upper": 0.8,
+          "n": 92,
+          "mean_confidence": 0.7585935580170602,
+          "accuracy": 1.0
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "n": 303,
+          "mean_confidence": 0.8528194615866306,
+          "accuracy": 1.0
+        },
+        {
+          "lower": 0.9,
+          "upper": 1.0,
+          "n": 9858,
+          "mean_confidence": 0.9931305894502649,
+          "accuracy": 1.0
+        }
+      ],
+      "expected_calibration_error": 0.014102462490418466,
+      "n": 10284,
+      "accuracy": 0.999902761571373,
+      "macro_f1": 0.24998784460543588,
+      "classes": {
+        "Low": {
+          "support": 10284,
+          "precision": 1.0,
+          "recall": 0.999902761571373,
+          "f1": 0.9999513784217435
+        },
+        "Medium": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "High": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "Critical": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      },
+      "critical_recall": null,
+      "critical_misses": 0,
+      "high_critical_false_alarm_rate": 9.723842862699339e-05,
+      "brier_multiclass": 0.00289283381691142,
+      "confusion_matrix": [
+        [
+          10283,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "m3/S03_BOUND": {
+      "reliability_bins": [
+        {
+          "lower": 0.0,
+          "upper": 0.1,
+          "n": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "n": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.30000000000000004,
+          "n": 17,
+          "mean_confidence": 0.29056190646749114,
+          "accuracy": 0.17647058823529413
+        },
+        {
+          "lower": 0.30000000000000004,
+          "upper": 0.4,
+          "n": 680,
+          "mean_confidence": 0.36669657287385066,
+          "accuracy": 0.20147058823529412
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "n": 1203,
+          "mean_confidence": 0.4518834793757367,
+          "accuracy": 0.3092269326683292
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6000000000000001,
+          "n": 1066,
+          "mean_confidence": 0.5442550636461352,
+          "accuracy": 0.4821763602251407
+        },
+        {
+          "lower": 0.6000000000000001,
+          "upper": 0.7000000000000001,
+          "n": 1019,
+          "mean_confidence": 0.6628322240745057,
+          "accuracy": 0.9322865554465162
+        },
+        {
+          "lower": 0.7000000000000001,
+          "upper": 0.8,
+          "n": 1877,
+          "mean_confidence": 0.7489015427905573,
+          "accuracy": 0.9840170484816196
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "n": 2616,
+          "mean_confidence": 0.8557717339117943,
+          "accuracy": 0.985474006116208
+        },
+        {
+          "lower": 0.9,
+          "upper": 1.0,
+          "n": 5286,
+          "mean_confidence": 0.9590007254958953,
+          "accuracy": 0.9973514945138101
+        }
+      ],
+      "expected_calibration_error": 0.11697137623260705,
+      "n": 13764,
+      "accuracy": 0.8480819529206626,
+      "macro_f1": 0.31261477422147566,
+      "classes": {
+        "Low": {
+          "support": 13224,
+          "precision": 0.9887940694767693,
+          "recall": 0.8674379915305506,
+          "f1": 0.9241490433031219
+        },
+        "Medium": {
+          "support": 226,
+          "precision": 0.06161841128433556,
+          "recall": 0.3672566371681416,
+          "f1": 0.10553083280356007
+        },
+        "High": {
+          "support": 297,
+          "precision": 0.1523687580025608,
+          "recall": 0.4006734006734007,
+          "f1": 0.22077922077922077
+        },
+        "Critical": {
+          "support": 17,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "critical_recall": 0.0,
+      "critical_misses": 17,
+      "high_critical_false_alarm_rate": 0.05063197026022305,
+      "brier_multiclass": 0.20598966335441504,
+      "confusion_matrix": [
+        [
+          11471,
+          1153,
+          581,
+          19
+        ],
+        [
+          62,
+          83,
+          74,
+          7
+        ],
+        [
+          68,
+          101,
+          119,
+          9
+        ],
+        [
+          0,
+          10,
+          7,
+          0
+        ]
+      ]
+    }
+  },
+  "persistence": {
+    "reliability_bins": [
+      {
+        "lower": 0.0,
+        "upper": 0.1,
+        "n": 0,
+        "mean_confidence": null,
+        "accuracy": null
+      },
+      {
+        "lower": 0.1,
+        "upper": 0.2,
+        "n": 0,
+        "mean_confidence": null,
+        "accuracy": null
+      },
+      {
+        "lower": 0.2,
+        "upper": 0.30000000000000004,
+        "n": 0,
+        "mean_confidence": null,
+        "accuracy": null
+      },
+      {
+        "lower": 0.30000000000000004,
+        "upper": 0.4,
+        "n": 0,
+        "mean_confidence": null,
+        "accuracy": null
+      },
+      {
+        "lower": 0.4,
+        "upper": 0.5,
+        "n": 0,
+        "mean_confidence": null,
+        "accuracy": null
+      },
+      {
+        "lower": 0.5,
+        "upper": 0.6000000000000001,
+        "n": 0,
+        "mean_confidence": null,
+        "accuracy": null
+      },
+      {
+        "lower": 0.6000000000000001,
+        "upper": 0.7000000000000001,
+        "n": 0,
+        "mean_confidence": null,
+        "accuracy": null
+      },
+      {
+        "lower": 0.7000000000000001,
+        "upper": 0.8,
+        "n": 0,
+        "mean_confidence": null,
+        "accuracy": null
+      },
+      {
+        "lower": 0.8,
+        "upper": 0.9,
+        "n": 0,
+        "mean_confidence": null,
+        "accuracy": null
+      },
+      {
+        "lower": 0.9,
+        "upper": 1.0,
+        "n": 48055,
+        "mean_confidence": 1.0,
+        "accuracy": 0.9862241181978982
+      }
+    ],
+    "expected_calibration_error": 0.013775881802101764,
+    "n": 48055,
+    "accuracy": 0.9862241181978982,
+    "macro_f1": 0.3698376066429612,
+    "classes": {
+      "Low": {
+        "support": 47400,
+        "precision": 0.9921287939213299,
+        "recall": 0.9971940928270042,
+        "f1": 0.9946549946339514
+      },
+      "Medium": {
+        "support": 288,
+        "precision": 0.18672199170124482,
+        "recall": 0.15625,
+        "f1": 0.17013232514177692
+      },
+      "High": {
+        "support": 350,
+        "precision": 0.4909090909090909,
+        "recall": 0.23142857142857143,
+        "f1": 0.3145631067961165
+      },
+      "Critical": {
+        "support": 17,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "critical_recall": 0.0,
+    "critical_misses": 17,
+    "high_critical_false_alarm_rate": 0.0016985405133366884,
+    "brier_multiclass": 0.027551763604203517,
+    "confusion_matrix": [
+      [
+        47267,
+        111,
+        22,
+        0
+      ],
+      [
+        184,
+        45,
+        59,
+        0
+      ],
+      [
+        184,
+        78,
+        81,
+        7
+      ],
+      [
+        7,
+        7,
+        3,
+        0
+      ]
+    ]
+  },
+  "archives": [
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0002\\20261030T101552_929250Z_969c6c35d1db45eba65c77621bca407c",
+      "sha256": "88bf7bd200b3d0ac311abe7256905a54bf5d1aafac2a0101d01b57d49bb1de58"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0000\\20261030T101552_896660Z_81307e6069024213b7f7160c3ffd0e75",
+      "sha256": "fc57562cb619cf3db2f5ede501462e92b5fa2de5f56e67633fae154fa1314cc0"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0003\\20261030T101552_998157Z_8d6a205adf014e92bfedcc3d375ec721",
+      "sha256": "f83dcff2895944183b1ef0169964cf11dd6d11fdf262385fa72bbc796097643d"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0001\\20261030T101552_912178Z_69188430be6740798291d0384c589138",
+      "sha256": "beaa568254fceda3899450b880380ab2565fc45ffeaca9106d559fc981686faf"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0006\\20261030T101651_027020Z_96161f43aa8b4d6f98ad71c7c018241a",
+      "sha256": "0b604ded79951fee1c3e345c7d851919f868857940e6fd1157c68295981d61b1"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0005\\20261030T101650_921809Z_e14949b549264e6e832cccb0e2391243",
+      "sha256": "150aeaca99f4393fc805d7fe92c3a9c5770031f1aedf931e1e906a6391ac9a06"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0007\\20261030T101651_531457Z_3a0b4ea7d6944aa6a63570d1d6add92a",
+      "sha256": "4c2fd2cf40c66d5d2fb07700c0a137d9ce285ac712c28a1df206beabf4ce88e8"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0004\\20261030T101650_514199Z_cab9bf19351c448cba7361d6e03c2ec2",
+      "sha256": "65c6f63973a97b93f08d934cb7935207352211e78f792eba9169e57d2388de54"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0011\\20261030T101743_937359Z_36839acd03c746a096410de74c74ffcb",
+      "sha256": "80e3a14a6f8c51ea4a038543b6c67f11e82e69462c2b805f17541b05e7fb953b"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0010\\20261030T101743_788823Z_4c74a7ce24ab4e3283f39a575af9da0a",
+      "sha256": "c1f8343aac2a58f17073e7c2501d8d160bbfd16d1951feca5b3cf547ab627bf7"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0009\\20261030T101743_617663Z_fffd8af6f6744c35a14bcde73aa407dc",
+      "sha256": "76b7e2413608691bea0b4f1249bc62f193412627f7a39229112409679edbe1a3"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0008\\20261030T101743_314780Z_08f0237fa4ac47f48bdb8d5ea4e70543",
+      "sha256": "2f4a4ac934c1785eba55a4382342e5c78c5a18844ce23f90d35db1b1d8ffeaeb"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0014\\20261030T101840_307010Z_1375c95ce6014db9b3d01647ddc1f884",
+      "sha256": "c10df9aa4e41db1d0680528124a45d86f79c377f2f4bcc166dea6bff113f1dda"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0015\\20261030T101840_626455Z_9bbdd19d399f4940bcaa7b6f451b0dfe",
+      "sha256": "4b268c6bf7ecdbca237a36e5c09275cb176a225e5730ce76e9a27e35b8bc7293"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0012\\20261030T101838_803987Z_f11199a92a7342e69bc5f8acfac8c64c",
+      "sha256": "45cb9cd742b2fb916604ba4f2eade4f95f739f7483c52269f5f043a40e11425a"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0013\\20261030T101839_666049Z_68c419732ed94aaba7e4e9d6a468b404",
+      "sha256": "47dd47f87c1295827365122a34917eeb38e287144948f1e9d81b89c6681fd8c5"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0018\\20261030T101931_133886Z_721137f6f7494592b6c4bb9cd3a0f30f",
+      "sha256": "9c4cf7754d6c5a84e0dcf1abe2f11673c6657fbbd1450cbcfd2ed53fd78fe3b7"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0019\\20261030T101932_179085Z_c9e39d69ef254b8ca43f1eae8eaf41e6",
+      "sha256": "b3b50c15a4cefd6fc4a629bacfe1594f4a28139a0393956471bb41c52a9d074d"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0016\\20261030T101928_217152Z_d3ce62a9d0b04ab1b96bf217fd2ab6fd",
+      "sha256": "ee52421536f3e39bcd7eb6ba11350076f7d738093c0d47bec1c54130c42764f1"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0017\\20261030T101928_875907Z_9ca75d1be178405ca1a566c778b09ec7",
+      "sha256": "c604e01f440eedff2376b19da63a577ba9e6e1660b460eaae01785d46c0e56cf"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0020\\20261030T102023_567859Z_edda341ff3644dbbb3d41b5fe0264816",
+      "sha256": "754a08040097d67c04bd52d89156226618d4a12548753ae1b576a4e520f4eb97"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0021\\20261030T102024_851466Z_8cba50704568483ea22a52f5baa0ddfd",
+      "sha256": "a8b7dde72fc9057b4a77043d6da1fb6f86e96246634cdad1ba9d461a7eae5c33"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0022\\20261030T102026_594945Z_acc05ae665674be2a702df03181eec0f",
+      "sha256": "cca9077d5eea7e24df9543b4caf51e2e0c3abd093b782cca6da311e5da65bbc3"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0023\\20261030T102027_806289Z_c1d4277aa8d04d3f9f840846f88414ba",
+      "sha256": "89f91f70daacb927606d13c5b9624425146027af98e18d602f82ee57a499e8e3"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0026\\20261030T102144_608906Z_2f2505731eca44d4b63e7252e1e7dffc",
+      "sha256": "fd03aa767e5290674564b2241bd33a72fdf61a464139bc696e4fb7644ced9682"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0027\\20261030T102145_978957Z_16cc32f2220a4ca69671e336290f6ea7",
+      "sha256": "228e432de81be5182f06342a628120b72129bd6ac557247e48ae8555ba73e629"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0024\\20261030T102132_181175Z_4a6bcb31f6f84de28d641edff39597ef",
+      "sha256": "189ddc0d460c890489a2618de0e51221e269ccaa5057e98d743c69cccff9c907"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0025\\20261030T102133_953493Z_6fb0890ac10c4690be44aa092247d851",
+      "sha256": "91162dc17943cacf24c4baa285a64ea7b3fb6c219ab9c39508225996796a77db"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0030\\20261030T102239_012364Z_40e42f3fbbdd40b28b92efb9fba92c01",
+      "sha256": "f2000910505906f1d5f5e8876fc4cd2c6009037edaca8646963124ec948c0070"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0028\\20261030T102236_939578Z_fe0780c85ce7451b98ec1de82b25da2c",
+      "sha256": "cd7b891b201b90793794e8e50a28e1228d7085b903d87f1eb5c4e23195a5da13"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0029\\20261030T102238_393776Z_086b2040baf24d13ba2d80decba22025",
+      "sha256": "a0cc9918d1307d023e701d213daadd90286adb8e4f47ba7247f5e149db2d788f"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0031\\20261030T102240_961800Z_ea2038809c3c464db084ab2e4cfd016c",
+      "sha256": "c0f474a4805fbfc021606603100adbaa3a615520bd1beb968b17cae833cfc13c"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0033\\20261030T102337_033125Z_ffb369011dff456faf41c9f703fe59bc",
+      "sha256": "153925d9c373b727b163e324451b3054249a5b8ecae9ee686253538b99008aa0"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0032\\20261030T102336_374359Z_69bc7025fe7c47ceb8ebb0037eef6913",
+      "sha256": "3764313b6d1b51007bd79d3bdc58389958299caeb090c971b533844f18f04827"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0034\\20261030T102338_780612Z_86730ba7d81f4fd7ab80e37d82bd9d85",
+      "sha256": "e075784917c4ac6f7ef55f613c726e1a5ff6e4f0ef585b7890ae284cc94bea21"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0035\\20261030T102339_191180Z_d1df7651d2514f3388f3599596111438",
+      "sha256": "b9d2e4f1b5e67b819efcdd20eb011c812f54459ed2755a05981ea1fbc0d1b1f8"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0036\\20261030T102432_790366Z_1973b032c90249bdafbbf929be42ebbf",
+      "sha256": "5ebf1a14048d334021cf580a9118c9b5e8152c7511b8934682130e19ba247461"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0037\\20261030T102433_042031Z_2936ff29b3c6476a951c4e4b0860d83a",
+      "sha256": "9ba7b1eddc843a2a2d7daa4569dc7cd800f2af8dc88f32956c7e101758295256"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0038\\20261030T102454_062786Z_f1ac7b4c8338403aaa8e98b66565abb7",
+      "sha256": "163d736e5960f8fe8de16f158a3cdae6a1288c031876584028f86d738b3f8a4d"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0039\\20261030T102455_026283Z_c396c4ab3d754c6eae641347b05bb82c",
+      "sha256": "2b608d5e970197eee905ab4e52d54ed6afba7e9ddc0b63926379f70d91474c73"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0040\\20261030T102528_006270Z_5b571c2c644946a7ba290970907676c7",
+      "sha256": "a82971ebb712d467c0b2a1cd99aef236435b6a4d0f2e1ef5dd9f835d16787919"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0041\\20261030T102528_292328Z_718521370b0e42a6b970d6422a664ffc",
+      "sha256": "f6a2ee3184d86c48648cc087571eab7c8d70f5f51ef99919b97584d1d38a1880"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0042\\20261030T102546_860132Z_6e0ff251fcba41a08ed2029f9dc7039e",
+      "sha256": "5806ad08c07030a473f959dbde7f4291f8493c1d16d222faa28a84cdc69bf766"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0043\\20261030T102548_225241Z_6b257f1cd642470881cce315d9b14425",
+      "sha256": "69873d10f7e786ed596ae0c036759e1c8bca9262d8cbabbdc6a4df02e115e41c"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0044\\20261030T102623_188545Z_1000f620a2ef4b53ba14c19acd7b5f2d",
+      "sha256": "c21c102a807bca0ffbd8731703d2b31eb32a34a6158aaad7dafed99a8667e0fa"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0045\\20261030T102623_950057Z_c71928891a05427b9c7e3730d2bec632",
+      "sha256": "c992f43569ab423ac5c77c70d4eb762601b4d618ac3fb6720f60994b0984135a"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0046\\20261030T102647_489935Z_e348d1201497491e805bd9caf2ced191",
+      "sha256": "31abee5262edc2fcf6f76f6bf22f4443758e54dc92cb62faa6272d5ac9df3a1f"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0047\\20261030T102649_379446Z_2d04cfc6cfa145d08219af2997e8417d",
+      "sha256": "c62a651bc29a393a9905714b4ce494d9fd1cb70e2576cc6d495453abd4a9ecf4"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0048\\20261030T102723_828586Z_4de2e8ed80234dffae693c9879571410",
+      "sha256": "573972796ae55e957464f4708ad38d1e7854c5b9e3500a45bc58cf99b980a696"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0049\\20261030T102725_124994Z_11f83a237216449a86a6f746554c9508",
+      "sha256": "ab93eb6d3af1dff5e60a8c29598739de8d5a0650b98de4aed0cc73000b736c14"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0050\\20261030T102743_728085Z_c9bf2e3b8370495ab8118c9814bf78b5",
+      "sha256": "dbc80cd2391ad8852480b8aa7a0aa98c2dc05ff659ef359c5d56b25ad320e7d3"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0051\\20261030T102746_432348Z_c60b118f328a4ad8b9ac6862f1c05256",
+      "sha256": "be6541f47122b88ee2edee4e895227fd7854af44eb34323dc4549b482ca555c0"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0052\\20261030T102818_704519Z_b5dec81505924b829809770954101679",
+      "sha256": "0154e1dceff935be980b3fa6a5c9cd2a321439165f2329df927e91a2ed630634"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0056\\20261030T102929_517917Z_1909176a15844e679e9b3f1dc51dd411",
+      "sha256": "1384b3669e242a8f7098987f2770c05dd591a3081b6e4baf936e56d6ed117db3"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0053\\20261030T102819_583814Z_efdc7d2e0ae040d8a40cd901d5ddd446",
+      "sha256": "795cb4df7ce3bb405f9348879b7abbe84feac525a79c3a24aa07851ed6537168"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0057\\20261030T102930_587478Z_e1003565f249430c96a7a0d283b6e8d4",
+      "sha256": "7f7e6bd19c0226a69d1c792206f859f8b9c7ff95344e77d921437b0afd309270"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0054\\20261030T102832_244759Z_d54fe09e1f744a43a7c6713c6fbb73ef",
+      "sha256": "9175c782be56c8fa8184a644dd352fb7a4ee62952f99914b96edba296f6d7aa9"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0055\\20261030T102835_220781Z_fc65f7f48718457a90c3483633be046b",
+      "sha256": "2e32c47233a3349f2393ba421baf26458b694c9de100abdd5eb9ba33777e81aa"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0058\\20261030T102930_728631Z_b2476f70b1e7441aa64fd98ad0d3792a",
+      "sha256": "e0ed77746d492c7eb99d11278cb7101f239a3ed67df4e97e9db42a55fcde4dfb"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0059\\20261030T102931_408923Z_4ca4eb2c85734f848821051e59a32bc2",
+      "sha256": "faf2dda3b57aecb3486af1c6801cd3b159b2129a88dfde16799b29af2c431447"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0060\\20261030T102934_767082Z_2a58a50c01104ef9a6c4dce36c78a341",
+      "sha256": "d2d68d3d12e99d7f02b71b463a9e147a5a8cf6b8cd2f3997c4afc6af7a1590c3"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0061\\20261030T102938_197045Z_0c81015e2a454d768ae794a4a20e39a6",
+      "sha256": "cb1310d966df670e9dce85b99139e5e5f15d4ffe1a798ddde6edd379ac1d2945"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0062\\20261030T103028_856300Z_ad4ee10dae2a437793f1b512762c8f48",
+      "sha256": "d7ac8cc150807cd3897d9a61187738afceb05bf9bf4a2f6727a237d3af9d4bc3"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0063\\20261030T103029_711193Z_e96aa9dcd6b8420cb1284a470aa300bd",
+      "sha256": "da62e3b3f83990d8bba79e5b7fe206b187ab3a40af83223215b94b2d7581b033"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0064\\20261030T103029_842425Z_85f5ec8f884e48cea2c2254cf7637ef7",
+      "sha256": "c112a5343429facadd86f0130c963262e25ddbd13999fc436d5807796238dd0d"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0065\\20261030T103033_768815Z_e607b7bf4f8f44f59a4b5b8f9c7cd1ed",
+      "sha256": "a2ce6900c9244d91cd55ef07d4134f84a5a0ece7d16630a5535db319c4d4df0f"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0066\\20261030T103125_196974Z_16928b0b0e02477caf70445e4e31c854",
+      "sha256": "5c7b55d39a25f3f6311905640c625d9cf07f5d87194c51eedc99025589b675b6"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0067\\20261030T103126_084750Z_827447e700cf4012bf46621b14ba79a2",
+      "sha256": "d6bfa15b3e055ea2f5987938c8ff5b33aac73e58622fecfa701349dc3ecb805d"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0068\\20261030T103133_253119Z_bd2bf715a70849ac9a494d13b015651a",
+      "sha256": "2e13954a2faeaf31d1a4bd3a4d446ef1e9a5ac8e0284b98c8560929053909acc"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0069\\20261030T103137_666547Z_fae52bc78a924378b62d3258ec2d0dfe",
+      "sha256": "329bf0c3450f0a024e0cfa5485c9e8c73b19e1300218ba071fac809fa4c599f7"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0072\\20261030T103228_427848Z_f0e3cf4216bc450a9233303f9084310d",
+      "sha256": "68f619ead175e5a4a5a1fb652db53ec6949cde89b19a77f6c6fda5c8911cf69a"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0070\\20261030T103223_150565Z_1c5ad459dc004cd49e76aa44d3212d7f",
+      "sha256": "4ac54cc1709beb13fe127c91c300c7e69f10f25e62fe41333f0ddc0e0e7c3325"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0071\\20261030T103224_312987Z_af60a9412368464f8e3ca35ff42309b6",
+      "sha256": "a69e6b5df80005097e2e8066ee9a1211cf7a4cb7ac6b93f99253aa8ac2c7aa8e"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0073\\20261030T103232_670094Z_60914ded23d842b2a92ee90cc711ad02",
+      "sha256": "6c938ab625ff13cf3771b498e25b467a0a86bd6bd83572979b6f6d31f28fe99b"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0074\\20261030T103344_720258Z_88b7f16feb544117adb3250fe5519c88",
+      "sha256": "2d604254c88f701f5a8d1a94ac4fa093cfb1e215bb3e1c0764371894dc35f0a8"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0075\\20261030T103347_735046Z_1cbc9191b74145ac9321e7446568ee15",
+      "sha256": "a9e7a1d45e53cce4a92b123d196fff692a7ddd5bd6030c0f328a0a507c944776"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0076\\20261030T103349_314852Z_cc016de439a0411aaa513dc899e7e4d1",
+      "sha256": "8bc1016557d41f3facd3eee9448699ec0bd99e60943b3a1fff65859a2e3e8965"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0077\\20261030T103349_449409Z_6945312957a44559a8db6908ac437692",
+      "sha256": "deebf02cd58fb47c7d1333513b6e2b7dcbd5b2c6b6f25d5e5b12b639eeb046ef"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0078\\20261030T103453_217073Z_1da136a28aaf4f3d8494c2017bb6ebb2",
+      "sha256": "ca1c7bb85f6311206520e8b857555b6e11303f9bfbc11537e5f0d250ddd90c00"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0079\\20261030T103455_885904Z_9bfbb0a2b7684958bcef89363c08c07c",
+      "sha256": "1705c5d69f80bb5be1e5a67dc31f67ff33e48ae60ffd3c53052027b2435136c1"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0080\\20261030T103522_430304Z_dd04f57219e84d139b77b3388160ae1f",
+      "sha256": "85b93fcbef246a14d027417bbbe851aa19b97e25b4f0619a955d59f606c5f579"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0081\\20261030T103523_383594Z_170a613c56a6401aa2d501330d30d9a7",
+      "sha256": "5471ec3fd88bb16c4ea4c131d8e3e06765b644f4910df57a399a6a7673962f89"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0084\\20261030T103627_753510Z_541bf0ec3b944625843fae608fb3aa60",
+      "sha256": "2a546468cc7d74aa161477257b7a29c9219f06600676931d03cf4ddfa5bc342f"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0085\\20261030T103629_360725Z_35990b63e4404477a4b89fd80408f4d2",
+      "sha256": "25e219d0198542e6efcd1ecad5a9594da1b6fa8f25ad7e21f4e4bd0223d1b209"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0082\\20261030T103616_611267Z_128edf33c4284550918e4177b6376ea0",
+      "sha256": "f9a3a5886a33f8cf3a808fbca06711b219646d8f978b78a7323dbf99a7d2580b"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0083\\20261030T103618_786771Z_5036124db1c74ce192c09b6a051257f5",
+      "sha256": "56cea3397389405a9d9ff4efa454dea5f2a2189f584421bb025fa4bdd672ed12"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0086\\20261030T103730_513407Z_653615f841ea4917823d835de00a62e1",
+      "sha256": "3b0d3dca013baf525752f8f94c20e3fdcd0fc9637527719b356100dafcd5577e"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0087\\20261030T103732_509106Z_18534cb1458b4b8b88e3994f57db6154",
+      "sha256": "9fe4de6cef4b617af7c81018b2c827588404f15bad5ca3c14730c6ab153e4a8a"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0088\\20261030T103734_106548Z_caf5bbbcde094c48aa75569cdaede098",
+      "sha256": "8b17caa89beecb8761faf98c5d64391e833ffcad73501213e706e2c668f4a895"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0089\\20261030T103736_153293Z_b35788cd1eeb4891bb90f5d8208b09bf",
+      "sha256": "e42c595b09fb3052cadd70989b4363460844378d8c582edc03b279a14aba7732"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0090\\20261030T103833_234521Z_260957e898c042d4ac05e90499270590",
+      "sha256": "0d25277ddea5f571040eedf4d6e8ad94ec0f216949ec1b642f2cb52e5f93548e"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0091\\20261030T103835_518787Z_b93516d68b65404bac0c807e495e48a4",
+      "sha256": "02ab528082210c6dfec8fabd5c8d2aae151f72b817d3844f78c07d2c89eadc53"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0092\\20261030T103843_651410Z_eea44f2855b84324b77d3e4ed3e2f1ba",
+      "sha256": "e2a5436db6d7066dad191ce97716db93e1cd8dea9a3db3140674b58ad4c28d23"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0093\\20261030T103845_368559Z_fa8993cc33034464af690d2a80ca77b1",
+      "sha256": "6907f48077241d6828bbb9f1d14130673c244dfd2603707dc08a73860f2966fe"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0096\\20261030T103948_234381Z_65a543590cbe4b2d8dd255adbc131d8b",
+      "sha256": "10ed1377c666ad1e3aa36d0374eaffe3a85d15f10a3fcbc8b43465ae5b820a0c"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0097\\20261030T103949_911225Z_467f7c4180c749d9bcfaa4e9fb31f15a",
+      "sha256": "c27d4e0edbb995f58dc8504d460e44cbf4e2533f7efd2554c18ab58cd30b6b40"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0094\\20261030T103939_903910Z_c018699008fc4024a11bed55e9712ec0",
+      "sha256": "117e3369f3ad95112c1654c1195f0466169a1c8553c90d2b8c1fd2faa5ee0519"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0095\\20261030T103943_242933Z_65a3d8b8b86d43a1a0bd7ed734aa2b1a",
+      "sha256": "d52e2ae82afba1d68d246e58e7711737040115c26feacfef657df0c71d124cda"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0098\\20261030T104046_158336Z_654a094c403f4b67b3da8a87bd55218d",
+      "sha256": "85f8cbe505db6d77cc23e5e90d14b806efa248fc05503699eff11a10355fe6bd"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0099\\20261030T104047_644959Z_7eb86c86294b4bca8e1b41ee971f20c6",
+      "sha256": "fb0b17c6136ed53dc071ac7c28e45e27f1560f1e0ef8b56e58243de7fbe7c4f5"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0100\\20261030T104055_723565Z_26d52a7935ca44e9971b10ce46e2bbdc",
+      "sha256": "0ea2ea2513abc0f36bea0d8fac5441f998c4f772ae837bac38165229715b6eb1"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0101\\20261030T104059_252956Z_c5a6efd4f56c42aa907c056e57322152",
+      "sha256": "2859bbe406b5cddbafa2ae679dc0fabbc925054bbbe71778a99d7ee2170b88ae"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0102\\20261030T104146_001680Z_9289669373234f1db27210879a185af5",
+      "sha256": "cd5f56f01607b1efa6649f68e04963a1029f27ddb2000fa122e65e0f6a5bc9e1"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0103\\20261030T104147_344069Z_c30cfcc6aa5e4e34b12bd5c54f79a18b",
+      "sha256": "46d05b18e24f4d4d992ba9d20987a368f4a1145cf010313811075f7c9a5328a8"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0104\\20261030T104153_854561Z_b69ed7501b8041a194cc4e651e5b272e",
+      "sha256": "2cebe6fff5d0c8501bf7742afdfb679d9bc40f0a36f4cc96ca2733c575eab2ec"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0105\\20261030T104158_319389Z_46a9580dc69a4d689635aa93b384a7eb",
+      "sha256": "7610617cf5dc1443ac141beac9741d4d9b13f8ad398571badfa7159b5d925843"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0106\\20261030T104243_160847Z_44c6ecd7553a4374951113bdf07473e7",
+      "sha256": "92905c351de014f67abd4e1fd73005d5badb45c3a4d329105f13d0ce0cc74c89"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0107\\20261030T104244_106749Z_765f9e3bac654a4d9869d91c3e737083",
+      "sha256": "d7d4219cfd91c2ef7886a9f796c030a657d0f207c7bb1afffb2f4382aed26657"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0108\\20261030T104307_938952Z_d89a18969b104832bb5b85a0c3ddeb5f",
+      "sha256": "c0dbe25606f9b26a996876d6f38fb2a0a6ccab6a748430e4f9fca5d2e1a855c5"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0109\\20261030T104312_401943Z_4dc0c5da4ecd401fbb84bf7513f38973",
+      "sha256": "796192a2adfe0204e7800a4f806cecb43ef5d51a3d1d550496b742706ce135d1"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0110\\20261030T104355_937458Z_aae602a43285418885502a6816a5509f",
+      "sha256": "436192270997f366cbb531689df040d500a4b856b4bab418d42575df306cb507"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0111\\20261030T104356_693560Z_33ceca6a639d403490ee1400f47cabea",
+      "sha256": "077acf37d516c9ba845965344b6a86d4c566d1730a200f4d39fe880a3574cf80"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0112\\20261030T104404_415727Z_7041088e6d4d40e4814d6f741e77f8c8",
+      "sha256": "ad0312b45ae4afd2e2866c1ebfc50219d3de33092f59a5504667874e2e9d3a51"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0116\\20261030T104524_797413Z_3c891847ecd04f8eb710991b98c7fa19",
+      "sha256": "960563da767ac6e7751a93ea26b0a027894a5ba62b0b56b57a048e5ef5bb6cd1"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0117\\20261030T104525_694592Z_bb07f0a3948e4f34bf56e11f6f917909",
+      "sha256": "0d89382c2e16a9c479cad8a1100fd6fb32ea7aa3f9f63a57dc2ce52c1146666b"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0113\\20261030T104409_624122Z_bebcfc5f5da0478c993b7ed0b14d9369",
+      "sha256": "64f29599747d1f0f6cca6c10324a54d8b4fe4d58d60b748e014af15ca640ddc3"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0114\\20261030T104456_054925Z_9351d8f462fd4d9d83ae6df7e275aadd",
+      "sha256": "e777933703b6dc3c57d28bb3f9d5e36fbc288948c8376252dd7985d1156c2a4a"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0115\\20261030T104456_388606Z_e6fa1d06f0d849ea9eba162421a28a58",
+      "sha256": "f74d88404bc9c48f81fdd22d38f4f7f5389de00811105e6835d6032bcd90fd78"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0118\\20261030T104526_486371Z_aa8a27e598bd4b7f8d056fc0c4c037bb",
+      "sha256": "28c56b2d6cbf0c322438ac408b1b263f4b39d678672624fb363ebb6af60a46be"
+    },
+    {
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261030T101549_302773Z_3d67997f\\runs\\case_0119\\20261030T104530_766401Z_2537095df04d427ab1e8402b28832626",
+      "sha256": "83712a709bc5e6230381ea22925b43485dda18181f88dd52330b642e88cb2869"
+    }
+  ],
+  "archives_unchanged": true,
+  "model_unchanged": true,
+  "source_unchanged": true,
+  "m4_enabled": false,
+  "scope": "new seeds and GA policies, same two scenario families; offline shadow only; no tuning"
+}

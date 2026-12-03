@@ -1,0 +1,3 @@
+﻿method,attempted_missions,detection_mean_percent,detection_sd_pp,all_victims_found_missions,completed_coverage_and_return_missions,returned_with_reserve_missions,total_energy_wh_mean,total_time_s_mean,time_to_50_percent_s_mean,energy_to_50_percent_wh_mean
+m2,30,77.5,18.68523296709149,8,2,30,35.6783399398353,894.2846030004954,450.49696961967004,17.968670030449154
+belief_search,30,99.58333333333333,2.2821773229381916,29,15,30,35.810355927840654,898.3996533792904,206.7994371664932,8.250161733789064

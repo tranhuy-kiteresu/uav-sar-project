@@ -1,0 +1,10 @@
+{
+  "metric": "macroF1 selected minus observed-route rule",
+  "independent_seed_groups": 30,
+  "mean_observed_delta": 0.1642200526496771,
+  "paired_group_bootstrap_95": [
+    0.14562989149291514,
+    0.1875627679354795
+  ],
+  "model_reselected": false
+}

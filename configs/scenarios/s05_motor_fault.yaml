@@ -1,0 +1,17 @@
+scenario_id: S05
+description: "Lỗi động cơ giữa nhiệm vụ — Internal Risk Critical"
+purpose: "Dừng dẫn đường khi motor_ok=False; không giả lập bảo đảm về trạm"
+
+weather:
+  wind_speed_profile: "constant"
+  wind_speed: 4.0
+  wind_dir_deg: 180.0
+  temperature: 28.0
+
+dynamic_events: []
+
+# No redundant motor/controller or emergency-landing dynamics modeled.
+faults:
+  motor:
+    trigger_time_s: 150.0
+    motor_ok: false

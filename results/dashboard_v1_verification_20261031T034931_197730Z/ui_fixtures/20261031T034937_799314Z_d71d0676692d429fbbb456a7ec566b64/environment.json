@@ -1,0 +1,35 @@
+{
+  "grid": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "priority": [
+    [
+      1,
+      2,
+      3
+    ],
+    [
+      1,
+      2,
+      3
+    ]
+  ],
+  "base_station": [
+    0,
+    0
+  ],
+  "cell_size_m": 10,
+  "dynamic_events": [],
+  "victims": [],
+  "schema_version": 1,
+  "run_id": "20261031T034937_799314Z_d71d0676692d429fbbb456a7ec566b64"
+}

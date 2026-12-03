@@ -1,0 +1,36 @@
+version: corpus-sar-autonomy-v1
+mission_id: SAR-MISSION-080
+search_area_xyxy:
+- 0
+- 0
+- 39
+- 39
+launch_xy: null
+waypoints_xy: []
+altitude_m: 50.0
+speed_m_s: 6.0
+max_duration_s: 1140
+reserve_percent: 24.0
+weather:
+  max_wind_m_s: 4.0
+  min_gps_quality: 0.2
+  min_link_quality: 0.2
+search_mode: risk
+uav_count: 1
+no_target_timeout_s: 240.0
+max_battery_temperature_c: 50.0
+sensor_ready: true
+faults:
+- at_s: 80.0
+  code: LINK_LOSS
+conditions:
+  seed: 20261281
+  wind_scale: 1.0
+  gust_at_s: 90.0
+  gust_duration_s: 60.0
+  gust_m_s: 0.0
+  max_instability: 0.9
+  motor_start_c: 32.0
+  motor_limit_c: 80.0
+  motor_load: 1.0
+  detection_probability: 0.85

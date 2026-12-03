@@ -1,0 +1,19 @@
+scenario_id: S04
+description: "Pin tụt nhanh bất thường — Internal Risk"
+purpose: "Kiểm tra luật phát hiện battery_drain_factor cao và quay về trạm sớm"
+
+weather:
+  wind_speed_profile: "constant"
+  wind_speed: 3.0
+  wind_dir_deg: 0.0
+  temperature: 35.0        # temperature is recorded; no temperature-energy coupling modeled
+
+dynamic_events: []
+
+# Lỗi nội tại: pin tụt nhanh sau 90s
+faults:
+  battery:
+    trigger_time_s: 90.0          # giây sau khi bắt đầu nhiệm vụ
+    drain_factor: 2.5             # pin tụt nhanh gấp 2.5 lần bình thường
+    # Cách inject: sensors.py đặt uav.state.battery_drain_factor = 2.5
+    # EnergyModel nhân thêm factor này vào energy_wh mỗi bước

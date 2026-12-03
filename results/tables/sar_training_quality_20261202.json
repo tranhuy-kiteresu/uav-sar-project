@@ -1,0 +1,90 @@
+{
+  "dataset": "dataset.csv",
+  "sha256": "5dc48f69e60a855dec7c561f367f5c7ff8a1a7148f9599874ff1e6625e6a780d",
+  "rows": 12600,
+  "missions": 210,
+  "splits": {
+    "test": {
+      "rows": 3600,
+      "missions": 60,
+      "families": 9,
+      "labels": {
+        "Low": 1108,
+        "Medium": 724,
+        "High": 962,
+        "Critical": 806
+      }
+    },
+    "train": {
+      "rows": 7200,
+      "missions": 120,
+      "families": 9,
+      "labels": {
+        "Low": 2166,
+        "Medium": 1442,
+        "High": 1925,
+        "Critical": 1667
+      }
+    },
+    "validation": {
+      "rows": 1800,
+      "missions": 30,
+      "families": 9,
+      "labels": {
+        "Low": 570,
+        "Medium": 368,
+        "High": 487,
+        "Critical": 375
+      }
+    }
+  },
+  "normal": 3844,
+  "abnormal": 8756,
+  "max_min_class_ratio": 1.5169692186266772,
+  "duplicate_observations": 227,
+  "checklist": [
+    {
+      "item": "required_values",
+      "status": "pass",
+      "issues": 0
+    },
+    {
+      "item": "observable_ranges",
+      "status": "pass",
+      "issues": 0
+    },
+    {
+      "item": "duplicate_mission_step",
+      "status": "pass",
+      "issues": 0
+    },
+    {
+      "item": "mission_isolation",
+      "status": "pass"
+    },
+    {
+      "item": "label_rule_agreement",
+      "status": "pass",
+      "issues": 0
+    },
+    {
+      "item": "class_and_scenario_coverage",
+      "status": "pass"
+    },
+    {
+      "item": "class_balance",
+      "status": "pass",
+      "note": "Review per-class metrics and weighting on train only if counts differ."
+    },
+    {
+      "item": "registered_file_hash",
+      "status": "pass"
+    },
+    {
+      "item": "independent_real_world_labels",
+      "status": "review",
+      "note": "Labels originate from assumed rules. GPS/link/collision runtime incidents are separate simulation cases."
+    }
+  ],
+  "provenance": "synthetic operational telemetry; rule-defined severity; no deployment validation"
+}

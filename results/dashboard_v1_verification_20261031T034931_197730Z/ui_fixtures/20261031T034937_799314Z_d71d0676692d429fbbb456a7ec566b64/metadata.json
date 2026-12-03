@@ -1,0 +1,28 @@
+{
+  "method": "m2",
+  "scenario_id": "S01",
+  "profile": "ui_fixture",
+  "protocol": "fixture-v1",
+  "seeds": {
+    "environment": 42,
+    "planner": 42
+  },
+  "pair_key": "same_pair",
+  "study_group": "same_study",
+  "planner_signature": "m2",
+  "config": {
+    "uav": {
+      "scan_radius": 1
+    },
+    "battery": {
+      "capacity_wh": 80,
+      "reserve_ratio": 0.2
+    }
+  },
+  "schema_version": 1,
+  "run_id": "20261031T034937_799314Z_d71d0676692d429fbbb456a7ec566b64",
+  "created_at_utc": "2026-10-31T03:49:37.799314+00:00",
+  "finished_at_utc": "2026-10-31T03:49:37.804334+00:00",
+  "status": "error",
+  "termination_reason": "RuntimeError: UI-only saved error fixture; not a physical mission"
+}

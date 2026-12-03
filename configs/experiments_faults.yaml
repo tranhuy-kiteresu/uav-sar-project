@@ -1,0 +1,60 @@
+# Standalone Step 8 reference-simulation profile; not a real UAV model.
+experiments:
+  profile: internal_fault_rules_v6
+  repetitions: 30
+  time_budget_s: null
+flight_limits:
+  max_wind_m_s: 4.0
+  provenance: assumed_reference_simulation_not_hardware
+rule_replan:
+  risk_threshold: 0.55
+  critical_threshold: 0.8
+  cooldown_s: 10.0
+  max_replans: 10
+  risk_weight: 20.0
+  planning_delay_s: 1.0
+chromosome:
+  waypoint_strategy: row_endpoints
+  permutation_mutation_weights:
+  - 0.35
+  - 0.3
+  - 0.35
+ga:
+  population_size: 80
+  generations: 150
+  elitism_count: 5
+  tournament_size: 3
+  crossover_prob: 0.85
+  mutation_prob: 0.15
+early_stop:
+  no_improve_generations: 30
+  target_fitness: 0.0
+research:
+  workers: 4
+  evaluation_start_seed: 1600
+  evaluation_count: 30
+  pilot_seeds:
+  - 9700
+  - 9701
+  methods:
+  - row_order
+  - row_rule
+  candidate_method: row_rule
+  scenarios:
+  - scenarios/s03_bounded_danger.yaml
+  - scenarios/s04_battery_drop.yaml
+  validation_seeds:
+  - 9600
+  - 9601
+  validation_methods:
+  - row_rule
+  validation_candidate: row_rule
+  validation_scenarios:
+  - scenarios/s03_bounded_danger.yaml
+  - scenarios/s04_battery_drop.yaml
+  - scenarios/s05_motor_fault.yaml
+  - scenarios/s06_gps_loss.yaml
+  planner_seed_offset: 100000
+  pilot_methods:
+  - row_order
+  - row_rule

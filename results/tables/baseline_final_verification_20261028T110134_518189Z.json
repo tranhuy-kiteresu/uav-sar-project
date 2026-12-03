@@ -1,0 +1,206 @@
+{
+  "purpose": "integration verification, not a 30-seed research benchmark",
+  "test_result": "132 passed",
+  "dashboard_http_health": 200,
+  "source_version": {
+    "kind": "source-sha256",
+    "sha256": "f017c5e2e2b3586dfbfc05039174b065c93f80123bf4a1b79af59f0d9206c32d"
+  },
+  "runs_dir": "D:\\Dự Án CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\baseline_final_20261028T110134_518189Z",
+  "runs": [
+    {
+      "run_id": "20261028T110135_922553Z_60ac1f5f952b442a8e34312f09f5690c",
+      "path": "D:\\Dự Án CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\baseline_final_20261028T110134_518189Z\\20261028T110135_922553Z_60ac1f5f952b442a8e34312f09f5690c",
+      "method": "m1",
+      "seed": 42,
+      "status": "completed",
+      "termination_reason": "coverage_complete_and_returned",
+      "distance_m": 1291.5432893255079,
+      "coverage": 1.0,
+      "battery_wh": 65.15658370006531,
+      "planning_latency_s": 0.004993199989257846
+    },
+    {
+      "run_id": "20261028T110136_274860Z_99b5812b5bbf4944a69a0ee982412811",
+      "path": "D:\\Dự Án CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\baseline_final_20261028T110134_518189Z\\20261028T110136_274860Z_99b5812b5bbf4944a69a0ee982412811",
+      "method": "m2",
+      "seed": 42,
+      "status": "completed",
+      "termination_reason": "coverage_complete_and_returned",
+      "distance_m": 1096.98484809835,
+      "coverage": 1.0,
+      "battery_wh": 67.21123737695842,
+      "planning_latency_s": 0.0038020000138203613
+    },
+    {
+      "run_id": "20261028T110136_580255Z_6c44a9ba43a54e67bfcb31287c659075",
+      "path": "D:\\Dự Án CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\baseline_final_20261028T110134_518189Z\\20261028T110136_580255Z_6c44a9ba43a54e67bfcb31287c659075",
+      "method": "m3",
+      "seed": 42,
+      "status": "returned_early",
+      "termination_reason": "plan_exhausted",
+      "distance_m": 427.27922061357856,
+      "coverage": 0.8555555555555555,
+      "battery_wh": 75.03100649488692,
+      "planning_latency_s": 0.09949570000753738
+    },
+    {
+      "run_id": "20261028T110136_966413Z_42dd4bcd221140659593337b6bf679ea",
+      "path": "D:\\Dự Án CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\baseline_final_20261028T110134_518189Z\\20261028T110136_966413Z_42dd4bcd221140659593337b6bf679ea",
+      "method": "m1",
+      "seed": 43,
+      "status": "completed",
+      "termination_reason": "coverage_complete_and_returned",
+      "distance_m": 1086.6904755831215,
+      "coverage": 1.0,
+      "battery_wh": 67.51369048125184,
+      "planning_latency_s": 0.003997099986008834
+    },
+    {
+      "run_id": "20261028T110137_258744Z_e4c61671b3534144bcb00eee4ef7dcc8",
+      "path": "D:\\Dự Án CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\baseline_final_20261028T110134_518189Z\\20261028T110137_258744Z_e4c61671b3534144bcb00eee4ef7dcc8",
+      "method": "m2",
+      "seed": 43,
+      "status": "completed",
+      "termination_reason": "coverage_complete_and_returned",
+      "distance_m": 809.7056274847714,
+      "coverage": 1.0,
+      "battery_wh": 70.50800865984934,
+      "planning_latency_s": 0.0033485000021755695
+    },
+    {
+      "run_id": "20261028T110137_541756Z_2f2645a6e47942f983cce4a8e640fbfc",
+      "path": "D:\\Dự Án CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\baseline_final_20261028T110134_518189Z\\20261028T110137_541756Z_2f2645a6e47942f983cce4a8e640fbfc",
+      "method": "m3",
+      "seed": 43,
+      "status": "returned_early",
+      "termination_reason": "plan_exhausted",
+      "distance_m": 341.4213562373095,
+      "coverage": 0.6896551724137931,
+      "battery_wh": 76.07148869802245,
+      "planning_latency_s": 0.07140169999183854
+    }
+  ],
+  "paired_diagnostics": {
+    "legacy_or_unfinalized": 0,
+    "missing_or_duplicate": 0,
+    "metric_missing": 0,
+    "pairs": 2
+  },
+  "dynamic_m2_s03": {
+    "run_id": "20261028T110139_768030Z_6068e0533e2549b4847fe18eacf24c1d",
+    "directory": "D:\\Dự Án CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\20261028T110139_768030Z_6068e0533e2549b4847fe18eacf24c1d",
+    "status": "returned_early",
+    "reason": "return_reserve_triggered",
+    "distance_m": 4175.979797464469,
+    "coverage": 0.3025089605734767,
+    "returned_to_base": true,
+    "battery_wh": 17.713083222899083,
+    "events": [
+      {
+        "time_s": 127.31370849898477,
+        "started": [
+          0
+        ]
+      },
+      {
+        "time_s": 201.97056274847714,
+        "started": [
+          1
+        ]
+      }
+    ]
+  },
+  "statistics": [
+    {
+      "study_group": "c15ad2232d087a0690947dfd67e904c7dbfd412413fa3687be066ba985028e8d",
+      "scenario_id": "S01",
+      "variant": "m1/a4ed1d61",
+      "n_runs": 2,
+      "n_finalized": 2,
+      "n_environment_seeds": 2,
+      "n_errors": 0,
+      "n_running": 0,
+      "n_target_reached": 2,
+      "completion_rate": 1.0,
+      "return_rate": 1.0,
+      "target_rate": 1.0,
+      "distance_m_mean": 1189.1168824543,
+      "distance_m_std": 144.8528137424,
+      "time_s_mean": 341.8233764909,
+      "time_s_std": 41.6984848098,
+      "energy_used_wh_mean": 13.6648629093,
+      "energy_used_wh_std": 1.666726189,
+      "coverage_mean": 1.0,
+      "coverage_std": 0.0,
+      "weighted_coverage_mean": 1.0,
+      "weighted_coverage_std": 0.0,
+      "victims_found_mean": 4.0,
+      "victims_found_std": 0.0,
+      "planning_latency_s_mean": 0.00449515,
+      "planning_latency_s_std": 0.0007043491,
+      "distance_at_target_m_mean": 787.3401871577,
+      "distance_at_target_m_std": 93.6396103068
+    },
+    {
+      "study_group": "c15ad2232d087a0690947dfd67e904c7dbfd412413fa3687be066ba985028e8d",
+      "scenario_id": "S01",
+      "variant": "m2/8f4ec9c9",
+      "n_runs": 2,
+      "n_finalized": 2,
+      "n_environment_seeds": 2,
+      "n_errors": 0,
+      "n_running": 0,
+      "n_target_reached": 2,
+      "completion_rate": 1.0,
+      "return_rate": 1.0,
+      "target_rate": 1.0,
+      "distance_m_mean": 953.3452377916,
+      "distance_m_std": 203.1370849898,
+      "time_s_mean": 279.1690475583,
+      "time_s_std": 58.3050865276,
+      "energy_used_wh_mean": 11.1403769816,
+      "energy_used_wh_std": 2.3311693302,
+      "coverage_mean": 1.0,
+      "coverage_std": 0.0,
+      "weighted_coverage_mean": 1.0,
+      "weighted_coverage_std": 0.0,
+      "victims_found_mean": 4.0,
+      "victims_found_std": 0.0,
+      "planning_latency_s_mean": 0.00357525,
+      "planning_latency_s_std": 0.0003206729,
+      "distance_at_target_m_mean": 748.8477631085,
+      "distance_at_target_m_std": 174.3502884254
+    },
+    {
+      "study_group": "c15ad2232d087a0690947dfd67e904c7dbfd412413fa3687be066ba985028e8d",
+      "scenario_id": "S01",
+      "variant": "m3/5a2a68a7",
+      "n_runs": 2,
+      "n_finalized": 2,
+      "n_environment_seeds": 2,
+      "n_errors": 0,
+      "n_running": 0,
+      "n_target_reached": 0,
+      "completion_rate": 0.0,
+      "return_rate": 1.0,
+      "target_rate": 0.0,
+      "distance_m_mean": 384.3502884254,
+      "distance_m_std": 60.7106781187,
+      "time_s_mean": 111.3700576851,
+      "time_s_std": 18.5060966544,
+      "energy_used_wh_mean": 4.4487524035,
+      "energy_used_wh_std": 0.7357320215,
+      "coverage_mean": 0.772605364,
+      "coverage_std": 0.1173092859,
+      "weighted_coverage_mean": 0.8214285714,
+      "weighted_coverage_std": 0.1111167799,
+      "victims_found_mean": 4.0,
+      "victims_found_std": 0.0,
+      "planning_latency_s_mean": 0.0854487,
+      "planning_latency_s_std": 0.0198654579,
+      "distance_at_target_m_mean": null,
+      "distance_at_target_m_std": null
+    }
+  ]
+}

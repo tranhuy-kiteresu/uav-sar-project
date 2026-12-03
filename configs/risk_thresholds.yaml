@@ -1,0 +1,35 @@
+# Ngưỡng phân loại rủi ro và điều kiện kích hoạt re-planning
+# Đọc bởi risk/risk_levels.py và integration/trigger.py
+
+# Ánh xạ risk_score [0..1] → mức độ
+levels:
+  Low:
+    range: [0.00, 0.30]
+    color: "green"
+  Medium:
+    range: [0.30, 0.55]
+    color: "yellow"
+  High:
+    range: [0.55, 0.80]
+    color: "orange"
+  Critical:
+    range: [0.80, 1.00]
+    color: "red"
+
+# Điều kiện kích hoạt re-plan (trigger.py)
+trigger:
+  # Mức rủi ro tối thiểu để trigger re-plan
+  replan_level: "High"
+
+  # Số bước liên tiếp ở mức replan_level trước khi thực sự re-plan
+  # (tránh re-plan quá thường xuyên do nhiễu)
+  consecutive_steps: 3
+
+  # Critical → về trạm ngay lập tức (ưu tiên an toàn)
+  critical_action: "emergency_return"
+
+  # Nếu event mới xuất hiện trên đường bay hiện tại → re-plan ngay
+  replan_on_path_blocked: true
+
+  # Cooldown: không re-plan lại trong vòng N giây sau lần re-plan trước
+  replan_cooldown_s: 30.0

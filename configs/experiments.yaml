@@ -1,0 +1,23 @@
+# One directory per run; relative paths are resolved against the project root.
+experiments:
+  output_dir: data/scenarios_output
+  map_corpus: data/maps/sar_corpus_1000_20261129
+  mission_catalog: results/sar_mission_yaml_100_portable/catalog.yaml
+  overview_benchmark:
+    output: results/sar_corpus_overview_unknown_count
+    mission_id: SAR-MISSION-002
+    extended:
+      output: results/sar_corpus_overview_extended_unknown_count
+      max_duration_s: 2400
+      design_capacity_wh: 160
+  target_benchmark:
+    output: results/sar_paired_target5
+    target: 5
+    split: test
+    profile: extended
+    bootstrap_samples: 3000
+  repetitions: 30
+  time_budget_s: null
+  profile: research
+analysis:
+  coverage_target: 0.9

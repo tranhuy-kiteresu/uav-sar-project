@@ -1,0 +1,27 @@
+{
+  "real_archive_runs_available": 8,
+  "filtered_run_ids": {
+    "m2": "20261031T022508_757429Z_5466f1e845c74e979be46f4a08bf3314",
+    "m3": "20261031T022509_197608Z_272b90388e3b4380a15f814b9fd81d49"
+  },
+  "filtered_history_rows": 2,
+  "download_csvs_verified": 4,
+  "partial_error_visible": true,
+  "error_fixture_is_not_real_flight": true,
+  "simulator_imports": false,
+  "source_archives_unchanged": true,
+  "research_entrypoint_byte_identical_to_previous_app": true,
+  "http_health": 200,
+  "AppTest_exceptions": 0,
+  "full_tests_passed": 220,
+  "full_tests_wall_s": 101.2,
+  "focused_tests_passed": 19,
+  "overlay_tests_after_legend_adjustment": 6,
+  "overlay_image_visually_checked": true,
+  "code_files_sha256": {
+    "dashboard\\app.py": "1ec18a4d64bb7fffd66d2cbc5e32993c1283a6d8e65f677f4d2d19153fca479f",
+    "dashboard\\research_app.py": "df6194497940f9c054e6a1cf76792b044b43bd671847b70e81aaf1737654b269",
+    "src\\uav_sar\\experiments\\compare.py": "c0acb5e5a30ac98020128d053296ae344ec441b067c189255617fb2cc258fc4b",
+    "src\\uav_sar\\visualization\\replay.py": "990f50ac5516607f8dd51e1d070afe6b0a56458057d13c4d16d3a9777e2a30b2"
+  }
+}

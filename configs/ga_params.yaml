@@ -1,0 +1,22 @@
+# Siêu tham số Genetic Algorithm (M3 và M4)
+# Đọc bởi planning/ga/ga_planner.py qua utils/config.py
+
+ga:
+  population_size: 80         # số cá thể mỗi thế hệ
+  generations: 150            # số thế hệ tối đa
+  crossover_prob: 0.85        # pc — xác suất lai ghép
+  mutation_prob: 0.15         # pm — xác suất đột biến
+  elitism_count: 5            # giữ top-k không qua đột biến/lai ghép
+  tournament_size: 3          # k cá thể trong tournament selection
+
+chromosome:
+  waypoint_strategy: random   # research override uses row_endpoints
+  permutation_mutation_weights: [0.35, 0.30, 0.35]  # swap/insert/reverse
+  n_waypoints: 12             # số waypoint trung gian (không kể start/end)
+  repair_attempts: 3          # số lần thử repair A* trước khi loại chromosome
+  allow_duplicate_waypoints: false  # false = mỗi ô chỉ xuất hiện 1 lần
+
+# Điều kiện dừng sớm
+early_stop:
+  no_improve_generations: 30  # dừng nếu best fitness không cải thiện sau N thế hệ
+  target_fitness: 0.05        # dừng nếu đạt fitness này (hiếm khi dùng)

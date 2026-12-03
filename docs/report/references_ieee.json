@@ -1,0 +1,93 @@
+[
+  {
+    "number": 1,
+    "authors": "P. E. Hart, N. J. Nilsson, and B. Raphael",
+    "title": "A Formal Basis for the Heuristic Determination of Minimum Cost Paths",
+    "publication": "IEEE Transactions on Systems Science and Cybernetics, vol.4, no.2, pp.100–107, 1968",
+    "url": "https://doi.org/10.1109/TSSC.1968.300136"
+  },
+  {
+    "number": 2,
+    "authors": "E. W. Dijkstra",
+    "title": "A note on two problems in connexion with graphs",
+    "publication": "Numerische Mathematik, vol.1, pp.269–271, 1959",
+    "url": "https://doi.org/10.1007/BF01386390"
+  },
+  {
+    "number": 3,
+    "authors": "H. Choset",
+    "title": "Coverage for robotics – A survey of recent results",
+    "publication": "Annals of Mathematics and Artificial Intelligence, vol.31, pp.113–126, 2001",
+    "url": "https://doi.org/10.1023/A:1016639210559"
+  },
+  {
+    "number": 4,
+    "authors": "J. H. Holland",
+    "title": "Adaptation in Natural and Artificial Systems",
+    "publication": "Cambridge, MA, USA: MIT Press, 1992 edition",
+    "url": "https://doi.org/10.7551/mitpress/1090.001.0001"
+  },
+  {
+    "number": 5,
+    "authors": "B. O. Koopman",
+    "title": "The Theory of Search. I. Kinematic Bases",
+    "publication": "Operations Research, vol.4, no.3, pp.324–346, 1956",
+    "url": "https://doi.org/10.1287/opre.4.3.324"
+  },
+  {
+    "number": 6,
+    "authors": "L. Breiman, J. H. Friedman, R. A. Olshen, and C. J. Stone",
+    "title": "Classification and Regression Trees",
+    "publication": "Belmont, CA, USA: Wadsworth, 1984",
+    "url": "https://doi.org/10.1201/9781315139470"
+  },
+  {
+    "number": 7,
+    "authors": "L. Breiman",
+    "title": "Random Forests",
+    "publication": "Machine Learning, vol.45, pp.5–32, 2001",
+    "url": "https://doi.org/10.1023/A:1010933404324"
+  },
+  {
+    "number": 8,
+    "authors": "T. Chen and C. Guestrin",
+    "title": "XGBoost: A Scalable Tree Boosting System",
+    "publication": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, pp.785–794, 2016",
+    "url": "https://doi.org/10.1145/2939672.2939785"
+  },
+  {
+    "number": 9,
+    "authors": "B. Efron",
+    "title": "Bootstrap Methods: Another Look at the Jackknife",
+    "publication": "The Annals of Statistics, vol.7, no.1, pp.1–26, 1979",
+    "url": "https://doi.org/10.1214/aos/1176344552"
+  },
+  {
+    "number": 10,
+    "authors": "scikit-learn developers",
+    "title": "f1_score",
+    "publication": "Official API documentation, accessed Nov.7, 2026",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.f1_score.html"
+  },
+  {
+    "number": 11,
+    "authors": "scikit-learn developers",
+    "title": "Cross-validation: evaluating estimator performance",
+    "publication": "Official user guide, grouped-data evaluation, accessed Nov.7, 2026",
+    "url": "https://scikit-learn.org/stable/modules/cross_validation.html"
+  },
+  {
+    "number": 12,
+    "authors": "UAV SAR project team",
+    "title": "SAR P12 EVAL frozen paired search archive",
+    "publication": "Unpublished simulation artifacts, 60 runs and 30 environment pairs, 2026. Exact location and hashes are recorded in Appendix A",
+    "url": null
+  },
+  {
+    "number": 13,
+    "authors": "UAV SAR project team",
+    "title": "Operational current state v1 frozen learning archive",
+    "publication": "Unpublished synthetic dataset, model selection, test predictions and mission audit, 2026. Exact location and hashes are recorded in Appendix A",
+    "url": null
+  }
+]

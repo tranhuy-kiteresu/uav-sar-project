@@ -1,0 +1,90 @@
+{
+  "target": 5,
+  "maps": 102,
+  "runs": 306,
+  "by_strategy": {
+    "sweep": {
+      "maps": 102,
+      "reached": 52,
+      "returned": 102,
+      "mean_detected": 4.5,
+      "mean_time_at_target_s": 1977.1405192307693,
+      "all_found_and_returned": 1,
+      "mean_full_return_s": 2398.657
+    },
+    "priority": {
+      "maps": 102,
+      "reached": 95,
+      "returned": 102,
+      "mean_detected": 6.362745098039215,
+      "mean_time_at_target_s": 1096.3798842105264,
+      "all_found_and_returned": 22,
+      "mean_full_return_s": 2204.747272727273
+    },
+    "risk": {
+      "maps": 102,
+      "reached": 93,
+      "returned": 102,
+      "mean_detected": 6.519607843137255,
+      "mean_time_at_target_s": 978.101376344086,
+      "all_found_and_returned": 29,
+      "mean_full_return_s": 2226.9983103448276
+    }
+  },
+  "paired": [
+    {
+      "baseline": "sweep",
+      "challenger": "priority",
+      "pairs": 102,
+      "both": 52,
+      "only_baseline": 0,
+      "only_challenger": 43,
+      "neither": 7,
+      "mean_delta_s": -927.4785192307693,
+      "median_delta_s": -984.2175,
+      "challenger_faster": 50,
+      "baseline_faster": 2,
+      "ties": 0,
+      "interval_95_s": [
+        -1051.925576923077,
+        -797.5752115384615
+      ]
+    },
+    {
+      "baseline": "sweep",
+      "challenger": "risk",
+      "pairs": 102,
+      "both": 52,
+      "only_baseline": 0,
+      "only_challenger": 41,
+      "neither": 9,
+      "mean_delta_s": -1096.5450576923076,
+      "median_delta_s": -1183.9450000000002,
+      "challenger_faster": 52,
+      "baseline_faster": 0,
+      "ties": 0,
+      "interval_95_s": [
+        -1205.362153846154,
+        -979.291576923077
+      ]
+    },
+    {
+      "baseline": "priority",
+      "challenger": "risk",
+      "pairs": 102,
+      "both": 92,
+      "only_baseline": 3,
+      "only_challenger": 1,
+      "neither": 6,
+      "mean_delta_s": -118.34784782608696,
+      "median_delta_s": -88.99000000000001,
+      "challenger_faster": 54,
+      "baseline_faster": 38,
+      "ties": 0,
+      "interval_95_s": [
+        -219.16808695652173,
+        -19.589043478260866
+      ]
+    }
+  ]
+}

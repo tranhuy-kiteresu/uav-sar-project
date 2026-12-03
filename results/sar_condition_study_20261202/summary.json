@@ -1,0 +1,56 @@
+{
+  "maps": 12,
+  "runs": 96,
+  "outcomes": {
+    "returned_incomplete": 50,
+    "completed": 10,
+    "preflight_rejected": 12,
+    "returned_after_incident": 11,
+    "aborted_in_place": 13
+  },
+  "by_case": {
+    "baseline": {
+      "returned_incomplete": 12
+    },
+    "favorable": {
+      "completed": 2,
+      "returned_incomplete": 10
+    },
+    "sector_search": {
+      "completed": 8,
+      "returned_incomplete": 4
+    },
+    "battery_blocked": {
+      "preflight_rejected": 12
+    },
+    "battery_limited": {
+      "returned_incomplete": 12
+    },
+    "motor_heating": {
+      "returned_after_incident": 11,
+      "aborted_in_place": 1
+    },
+    "midflight_gust": {
+      "aborted_in_place": 12
+    },
+    "poor_detection": {
+      "returned_incomplete": 12
+    }
+  },
+  "corpus_verified_files": 4000,
+  "map_ids": [
+    "SAR-0001",
+    "SAR-0004",
+    "SAR-0007",
+    "SAR-0010",
+    "SAR-0002",
+    "SAR-0005",
+    "SAR-0008",
+    "SAR-0011",
+    "SAR-0003",
+    "SAR-0006",
+    "SAR-0009",
+    "SAR-0012"
+  ],
+  "purpose": "curated stress-test set, not a field prevalence estimate"
+}

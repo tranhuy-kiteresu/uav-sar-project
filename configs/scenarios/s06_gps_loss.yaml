@@ -1,0 +1,21 @@
+scenario_id: S06
+description: "Mất GPS giữa nhiệm vụ — Internal Risk"
+purpose: "GPS quality giảm tuyến tính; dừng khi dưới ngưỡng dẫn đường, chưa có INS"
+
+weather:
+  wind_speed_profile: "constant"
+  wind_speed: 2.0
+  wind_dir_deg: 270.0
+  temperature: 28.0
+
+dynamic_events: []
+
+# Mất GPS dần dần từ 100s
+faults:
+  gps:
+    trigger_time_s: 100.0         # giây
+    # Giảm dần gps_quality từ 1.0 xuống 0.1 trong 60 giây
+    gps_quality_start: 0.8
+    gps_quality_end: 0.1
+    degradation_duration_s: 60.0
+    # Khi gps_quality < 0.2 và xa trạm → High/Critical risk

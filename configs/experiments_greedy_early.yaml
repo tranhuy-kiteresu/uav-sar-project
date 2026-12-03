@@ -1,0 +1,4 @@
+# Development diagnostic, not a research cohort.
+experiments:
+  profile: greedy_development_early
+  time_budget_s: 20.0

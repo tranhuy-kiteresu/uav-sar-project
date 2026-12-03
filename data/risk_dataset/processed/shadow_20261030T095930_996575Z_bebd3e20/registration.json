@@ -1,0 +1,62 @@
+{
+  "config": {
+    "protocol": "risk-shadow-executed-horizon-v1",
+    "archive_roots": [
+      "data/scenarios_output/research_evaluation_20261028T144702_801498Z_fb57ebc2/runs"
+    ],
+    "output_dir": "data/risk_dataset/processed",
+    "horizon_s": 15.0,
+    "split_seed": 20261030,
+    "train_fraction": 0.6,
+    "validation_fraction": 0.2,
+    "thresholds": [
+      0.3,
+      0.55,
+      0.8
+    ],
+    "observation": {
+      "seed": 20261030,
+      "latency_s": 1.0,
+      "dropout_probability": 0.02,
+      "risk_noise_std": 0.04,
+      "wind_noise_std": 0.1,
+      "temperature_noise_std": 0.25,
+      "battery_noise_std": 0.002
+    },
+    "models": {
+      "random_state": 20261030,
+      "decision_tree": {
+        "max_depth": 6,
+        "min_samples_leaf": 20,
+        "class_weight": "balanced"
+      },
+      "random_forest": {
+        "n_estimators": 200,
+        "max_depth": 10,
+        "min_samples_leaf": 10,
+        "class_weight": "balanced_subsample",
+        "n_jobs": 2
+      }
+    },
+    "bootstrap_repetitions": 200,
+    "promotion": {
+      "critical_recall_min": 0.95,
+      "high_critical_false_alarm_max": 0.05,
+      "p95_batch_amortized_latency_ms_max": 10.0,
+      "external_scenario_required": true
+    }
+  },
+  "source": {
+    "kind": "source-sha256",
+    "sha256": "0c9832ece9f17db6e2b1e8e9f1aabf128e45885aa89b0828880893f5227950bf"
+  },
+  "snapshot": {
+    "file": "source_snapshot.zip",
+    "sha256": "b450b71a30e8fe179aef1f8b41b67b0c079991a388593f7c1f8305e86541338c",
+    "source_version": {
+      "kind": "source-sha256",
+      "sha256": "0c9832ece9f17db6e2b1e8e9f1aabf128e45885aa89b0828880893f5227950bf"
+    },
+    "files": 99
+  }
+}

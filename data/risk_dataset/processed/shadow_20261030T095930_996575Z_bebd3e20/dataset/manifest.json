@@ -1,0 +1,835 @@
+{
+  "protocol": "risk-shadow-executed-horizon-v1",
+  "config": {
+    "protocol": "risk-shadow-executed-horizon-v1",
+    "archive_roots": [
+      "data/scenarios_output/research_evaluation_20261028T144702_801498Z_fb57ebc2/runs"
+    ],
+    "output_dir": "data/risk_dataset/processed",
+    "horizon_s": 15.0,
+    "split_seed": 20261030,
+    "train_fraction": 0.6,
+    "validation_fraction": 0.2,
+    "thresholds": [
+      0.3,
+      0.55,
+      0.8
+    ],
+    "observation": {
+      "seed": 20261030,
+      "latency_s": 1.0,
+      "dropout_probability": 0.02,
+      "risk_noise_std": 0.04,
+      "wind_noise_std": 0.1,
+      "temperature_noise_std": 0.25,
+      "battery_noise_std": 0.002
+    },
+    "models": {
+      "random_state": 20261030,
+      "decision_tree": {
+        "max_depth": 6,
+        "min_samples_leaf": 20,
+        "class_weight": "balanced"
+      },
+      "random_forest": {
+        "n_estimators": 200,
+        "max_depth": 10,
+        "min_samples_leaf": 10,
+        "class_weight": "balanced_subsample",
+        "n_jobs": 2
+      }
+    },
+    "bootstrap_repetitions": 200,
+    "promotion": {
+      "critical_recall_min": 0.95,
+      "high_critical_false_alarm_max": 0.05,
+      "p95_batch_amortized_latency_ms_max": 10.0,
+      "external_scenario_required": true
+    }
+  },
+  "source_archives": [
+    {
+      "run_id": "20261028T144705_757440Z_1be05c11d8ca4d96bc2aa006b11395f8",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0000\\20261028T144705_757440Z_1be05c11d8ca4d96bc2aa006b11395f8",
+      "sha256": "6c7fe2ce18ef199dfab09c0d133dab47df2af399661e7c836affa1ef39003d01",
+      "rows": 391
+    },
+    {
+      "run_id": "20261028T144705_757440Z_fe4f8294db3b49d28cdcf6cbe45a6a35",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0001\\20261028T144705_757440Z_fe4f8294db3b49d28cdcf6cbe45a6a35",
+      "sha256": "0683d239d93d09cd4a707415d1fb1530f62367e78cf70ee6f1ecfc39a56e9baa",
+      "rows": 391
+    },
+    {
+      "run_id": "20261028T144705_761989Z_a9802ea0ad804e26bed936cb457fa264",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0002\\20261028T144705_761989Z_a9802ea0ad804e26bed936cb457fa264",
+      "sha256": "1d9ff5e1cda8fb4ba634522fd45ff33da6a5fc3bf61c730933f2e7ef867a41e0",
+      "rows": 387
+    },
+    {
+      "run_id": "20261028T144705_774057Z_8eb0591e210b464e81b45b510c341509",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0003\\20261028T144705_774057Z_8eb0591e210b464e81b45b510c341509",
+      "sha256": "f181ee329717cdcfa8daf62628952022327b3979338ace3df37acbbbf2b2cf0b",
+      "rows": 387
+    },
+    {
+      "run_id": "20261028T144706_497608Z_64cb73d986d744c7bfbd792cc798e89f",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0004\\20261028T144706_497608Z_64cb73d986d744c7bfbd792cc798e89f",
+      "sha256": "46bf127cb2cbe48c5b881468d9abee852db5ae409ea5e410f1eb28fd1d1b29d4",
+      "rows": 387
+    },
+    {
+      "run_id": "20261028T144706_513608Z_5514de8fb8e34a56947522fef2613c35",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0005\\20261028T144706_513608Z_5514de8fb8e34a56947522fef2613c35",
+      "sha256": "dcd2a4becdd4d71e08e5e885a9f7b7f1a4963f19575c4f9e9dceb84999a7695f",
+      "rows": 387
+    },
+    {
+      "run_id": "20261028T144706_514610Z_8ac046fdc4754ed489cab1f9ca9da23b",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0006\\20261028T144706_514610Z_8ac046fdc4754ed489cab1f9ca9da23b",
+      "sha256": "aeb2cc7a49ee5300406d8d23ef69efb1250fdd97d992e17c17e4d391af6156c0",
+      "rows": 385
+    },
+    {
+      "run_id": "20261028T144706_517619Z_d9f9ff3e38914669b128725ccb06ca6d",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0007\\20261028T144706_517619Z_d9f9ff3e38914669b128725ccb06ca6d",
+      "sha256": "e6bc83b9753b8b91c6be0a3948abe96ed148bbad621fbed5cb7d902b15f09d48",
+      "rows": 385
+    },
+    {
+      "run_id": "20261028T144707_234087Z_f0c6be96d08646908ab419d82968e84f",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0008\\20261028T144707_234087Z_f0c6be96d08646908ab419d82968e84f",
+      "sha256": "27df83437a309b8abec76edb639cf410119065d1fa9ef104baba4209b54a826c",
+      "rows": 386
+    },
+    {
+      "run_id": "20261028T144707_256085Z_1483c13952c34ca181424e2eb9a91df9",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0009\\20261028T144707_256085Z_1483c13952c34ca181424e2eb9a91df9",
+      "sha256": "0332f418f79b744031abd755ff6566993a0f02af4c882ef61315722130608120",
+      "rows": 386
+    },
+    {
+      "run_id": "20261028T144707_282085Z_19575c8f482248e59c81271672196305",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0010\\20261028T144707_282085Z_19575c8f482248e59c81271672196305",
+      "sha256": "cb67395e20466990416af81590c0680510eeeb884c6035db7e49d20a9df4b599",
+      "rows": 377
+    },
+    {
+      "run_id": "20261028T144707_278089Z_0ca7b7725def4680b16984459fad12bb",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0011\\20261028T144707_278089Z_0ca7b7725def4680b16984459fad12bb",
+      "sha256": "b7dacb040ddd9d4455b77c0f93775d9032e3c081c165c35cfca6cc0f5f53bb89",
+      "rows": 377
+    },
+    {
+      "run_id": "20261028T144707_939515Z_e61192e177d7495dbc9dfec24ddfcbb3",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0012\\20261028T144707_939515Z_e61192e177d7495dbc9dfec24ddfcbb3",
+      "sha256": "c4c1d90ceed426b57276044d14169833f29b5f05f60eef599e00d4432eb84b5d",
+      "rows": 383
+    },
+    {
+      "run_id": "20261028T144707_972257Z_0488cbd7ffc14904b35347e75d058b2a",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0013\\20261028T144707_972257Z_0488cbd7ffc14904b35347e75d058b2a",
+      "sha256": "440de684105cc4b3fca75140d8df5f2792c2c780c19c914d18b20973c460b708",
+      "rows": 383
+    },
+    {
+      "run_id": "20261028T144707_998184Z_f3e779bde5c94610867fb02d5cf45546",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0014\\20261028T144707_998184Z_f3e779bde5c94610867fb02d5cf45546",
+      "sha256": "1b8ee888270f0f9d6bf4fb7813d85732a986ce4eaa4cbb44e1dde925ffb14307",
+      "rows": 354
+    },
+    {
+      "run_id": "20261028T144708_008043Z_c3f78d1e615a45d882ac271ab0887c51",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0015\\20261028T144708_008043Z_c3f78d1e615a45d882ac271ab0887c51",
+      "sha256": "ab5fcfa69ae071e3aa06db7ebf71d76e216241e7a1a7569db95bd910cfbcba9a",
+      "rows": 354
+    },
+    {
+      "run_id": "20261028T144708_696940Z_5940ff1894ea44269157221572dea177",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0016\\20261028T144708_696940Z_5940ff1894ea44269157221572dea177",
+      "sha256": "474f5520afb8b6901af8c341acce87b7751f13f5ea4e580bb175671e7b0504ae",
+      "rows": 384
+    },
+    {
+      "run_id": "20261028T144708_738474Z_06f1b08026cc430e9643f8e61968c9f9",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0017\\20261028T144708_738474Z_06f1b08026cc430e9643f8e61968c9f9",
+      "sha256": "3d509a6860ff363d4cfd04a7bdb2b2a85c749b430775d2e890bac8beff35cbf7",
+      "rows": 384
+    },
+    {
+      "run_id": "20261028T144708_737471Z_6d796ea2e1474612965df5fbdcc656c2",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0018\\20261028T144708_737471Z_6d796ea2e1474612965df5fbdcc656c2",
+      "sha256": "e6547f59a7b5b443a481c6b601102356250b960e024d7e07a6b51bd20166611a",
+      "rows": 388
+    },
+    {
+      "run_id": "20261028T144708_762471Z_60a2f283cc6840e4b92a68731b3c8872",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0019\\20261028T144708_762471Z_60a2f283cc6840e4b92a68731b3c8872",
+      "sha256": "154feaf2abe24914b0bfa68befa2d63595582c48e439736e91fa59d921b9a2cc",
+      "rows": 388
+    },
+    {
+      "run_id": "20261028T144709_372254Z_265131bb4eed4412b985b3143e6758a8",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0020\\20261028T144709_372254Z_265131bb4eed4412b985b3143e6758a8",
+      "sha256": "b8e6071081c8f689d2acee8f8fcf49f21cfb1e3654ed883878322bb3803c85be",
+      "rows": 382
+    },
+    {
+      "run_id": "20261028T144709_404781Z_aeff445c55f34a5c8d380340237b1dfa",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0021\\20261028T144709_404781Z_aeff445c55f34a5c8d380340237b1dfa",
+      "sha256": "07c350be521ccd2f9456faeb9c658cdda38fed0dd3523101e0dbe24240a27752",
+      "rows": 382
+    },
+    {
+      "run_id": "20261028T144709_421790Z_960f8d46e8e3474e9d888eaff16a1562",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0022\\20261028T144709_421790Z_960f8d46e8e3474e9d888eaff16a1562",
+      "sha256": "14e81e09a90f9c935c578037849d568cd37522e3a4bfa497d6d2b597c2a42687",
+      "rows": 400
+    },
+    {
+      "run_id": "20261028T144709_446314Z_7702ea456269450fbc983a71ebaa16ab",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0023\\20261028T144709_446314Z_7702ea456269450fbc983a71ebaa16ab",
+      "sha256": "7ab840d0532a9ef2c9d1bd3c82a99e26e7d0bf372adf4aa37222d8773480e620",
+      "rows": 400
+    },
+    {
+      "run_id": "20261028T144710_080078Z_b7d2e46e959c4e6f8934b760087b51d6",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0024\\20261028T144710_080078Z_b7d2e46e959c4e6f8934b760087b51d6",
+      "sha256": "904cd7810344393c0d071d66546f04c3422f695f309f10de9f883e1cfa620ce1",
+      "rows": 382
+    },
+    {
+      "run_id": "20261028T144710_133089Z_76bd01143fd4492fb8140c255b5b8c36",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0025\\20261028T144710_133089Z_76bd01143fd4492fb8140c255b5b8c36",
+      "sha256": "4e7b31207fa8bb1fe8f3feb68ded980bb2b5b6bf68be43fa344d3bedd70b4449",
+      "rows": 382
+    },
+    {
+      "run_id": "20261028T144710_151609Z_b35e7304bc9a409baa1bf37bcecbe2bb",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0026\\20261028T144710_151609Z_b35e7304bc9a409baa1bf37bcecbe2bb",
+      "sha256": "f363f95fd4e0d039a94eb759cbce01a40a136daba2380ec237863d51829437b7",
+      "rows": 377
+    },
+    {
+      "run_id": "20261028T144710_205377Z_2ab3186f62fb4bf99aa55eebc8681eaf",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0027\\20261028T144710_205377Z_2ab3186f62fb4bf99aa55eebc8681eaf",
+      "sha256": "b694f496a9f35a09ade7b317038c2893f0e4fd9e6cd759daadc471ee534de24d",
+      "rows": 377
+    },
+    {
+      "run_id": "20261028T144710_764249Z_e4a19645e7184e40948fb26248207813",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0028\\20261028T144710_764249Z_e4a19645e7184e40948fb26248207813",
+      "sha256": "77fdf4b1560ec1f5bafacf72625939d1127c05ddb25cd44f84271fa38ff3e94b",
+      "rows": 380
+    },
+    {
+      "run_id": "20261028T144710_771245Z_f7f1c5ab28a54bd08fa916553ec704aa",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0029\\20261028T144710_771245Z_f7f1c5ab28a54bd08fa916553ec704aa",
+      "sha256": "02fd1c6864bb8ed2589908e1961ebbbb266bf125ebcb38ed255d00084edf9d8e",
+      "rows": 380
+    },
+    {
+      "run_id": "20261028T144710_788243Z_5e0cb3db64d846d595cf315b364b41fa",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0030\\20261028T144710_788243Z_5e0cb3db64d846d595cf315b364b41fa",
+      "sha256": "00f6c8f75bced0078318a6b4b551401999f8100c3af3fc643248679b775e97e0",
+      "rows": 380
+    },
+    {
+      "run_id": "20261028T144710_871324Z_5764c49428784c2988934eedb0a7f05e",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0031\\20261028T144710_871324Z_5764c49428784c2988934eedb0a7f05e",
+      "sha256": "5859daaa153df42f03460ba9138c5d667c2d44abbd5b747919861d5d7232313d",
+      "rows": 380
+    },
+    {
+      "run_id": "20261028T144711_443851Z_209a640271ae4a80b6bdcd4f711cf0fa",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0032\\20261028T144711_443851Z_209a640271ae4a80b6bdcd4f711cf0fa",
+      "sha256": "349d290639e75a7669082974cc5a8eccb022a616dfe9fe2026e73905fb6424cc",
+      "rows": 383
+    },
+    {
+      "run_id": "20261028T144711_449855Z_02dadb07ab1143eaa0f46c8be81d0238",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0033\\20261028T144711_449855Z_02dadb07ab1143eaa0f46c8be81d0238",
+      "sha256": "2a634f7ec77605586218e2ef5ce948feb48082cf4534fdbe6bb73cc36b4cdb95",
+      "rows": 383
+    },
+    {
+      "run_id": "20261028T144711_461853Z_8c73c8746acf40ea95efa5a74619106a",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0034\\20261028T144711_461853Z_8c73c8746acf40ea95efa5a74619106a",
+      "sha256": "043119c44f86707d827e900c9f8079285c31f5c4f6ae43566201e9ce6f8b112d",
+      "rows": 386
+    },
+    {
+      "run_id": "20261028T144711_544385Z_f8258b5136c8488ca61f4b97d01c7e1a",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0035\\20261028T144711_544385Z_f8258b5136c8488ca61f4b97d01c7e1a",
+      "sha256": "89de521d7c51173fad8ba286fee9b2134fba2e22b4e5fcc7dfc98991f086bcc5",
+      "rows": 386
+    },
+    {
+      "run_id": "20261028T144712_124614Z_7946e53d36fc41dba8ac214f7801bfc7",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0036\\20261028T144712_124614Z_7946e53d36fc41dba8ac214f7801bfc7",
+      "sha256": "69e4498524bae9065d2e6085af5fd9366c07db538a12363fca47f4ff3a0e1fe5",
+      "rows": 386
+    },
+    {
+      "run_id": "20261028T144712_123618Z_c07aa72442ec4cb088db51c818bff06f",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0037\\20261028T144712_123618Z_c07aa72442ec4cb088db51c818bff06f",
+      "sha256": "d5f1fe5c42bc047ca21ffbf4f410591c146d0d0d80d07a76422e0b7e7f92b206",
+      "rows": 386
+    },
+    {
+      "run_id": "20261028T144712_166135Z_57c4ecfd1b0349fb8bf75badf838ed0a",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0038\\20261028T144712_166135Z_57c4ecfd1b0349fb8bf75badf838ed0a",
+      "sha256": "aee1b958c5ce0977e6c18499d7f587e1e42a635579a8aed45d7405bc6eec5d40",
+      "rows": 388
+    },
+    {
+      "run_id": "20261028T144712_254665Z_93d9020d66184294ba32ed8eafe8087a",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0039\\20261028T144712_254665Z_93d9020d66184294ba32ed8eafe8087a",
+      "sha256": "e03a964e8e42d95696e2613086170558c6661593e4eb6e19831185df04cd8018",
+      "rows": 388
+    },
+    {
+      "run_id": "20261028T144712_836485Z_138570d1d50c4e5cadd590b025f32704",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0040\\20261028T144712_836485Z_138570d1d50c4e5cadd590b025f32704",
+      "sha256": "08525b59b3142fd559bbf124bb0f0be1818b0f4ad79ae4a8292bdf80da4fb4d8",
+      "rows": 383
+    },
+    {
+      "run_id": "20261028T144712_833976Z_4679b55d2b524f3ab83bda1bb7724a65",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0041\\20261028T144712_833976Z_4679b55d2b524f3ab83bda1bb7724a65",
+      "sha256": "5ddca11d8de405ba32f8958754ff39f8361cb61d8878a8a1c7b7ea57da8feede",
+      "rows": 383
+    },
+    {
+      "run_id": "20261028T144712_897495Z_2bb0de5e9c124d138a26137e6cc560a0",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0042\\20261028T144712_897495Z_2bb0de5e9c124d138a26137e6cc560a0",
+      "sha256": "ec34491463917127ee2c63b50e69d2f5cc7caec9e9d6897f2243417d4dfbe453",
+      "rows": 379
+    },
+    {
+      "run_id": "20261028T144712_968018Z_29740d583a074774a0b32ba9a34ca651",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0043\\20261028T144712_968018Z_29740d583a074774a0b32ba9a34ca651",
+      "sha256": "5ffaad2067ddb5ff164aacba2f003c00cefbc53b81030a3efe7fab3bf6568e4e",
+      "rows": 379
+    },
+    {
+      "run_id": "20261028T144713_548278Z_d7e5c32efd3d43aa95eb0b6947ddedbc",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0044\\20261028T144713_548278Z_d7e5c32efd3d43aa95eb0b6947ddedbc",
+      "sha256": "db74a203f2518922ef390ea83e27242765e9da55d0affa3aeb9052f1f78edf53",
+      "rows": 385
+    },
+    {
+      "run_id": "20261028T144713_563279Z_79069095aa734887ac126ef75829fcab",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0045\\20261028T144713_563279Z_79069095aa734887ac126ef75829fcab",
+      "sha256": "be1521406c2b6a7d06395b71c232d0bc15480c20406ff9dc9c3690eaa0f5af6a",
+      "rows": 385
+    },
+    {
+      "run_id": "20261028T144713_581279Z_247210d6a1174a638d8d656ec5c09ea7",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0046\\20261028T144713_581279Z_247210d6a1174a638d8d656ec5c09ea7",
+      "sha256": "09f79cd1ae829beed4b5936b47646729f276541ee05cb4337c76510536752995",
+      "rows": 381
+    },
+    {
+      "run_id": "20261028T144713_675805Z_97ff9dc71b89436b984ccfc06a0e184e",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0047\\20261028T144713_675805Z_97ff9dc71b89436b984ccfc06a0e184e",
+      "sha256": "cdce96b5a72e39e1ebcb91f85b75f10baf0b2178957ae561f247243ae4165e27",
+      "rows": 381
+    },
+    {
+      "run_id": "20261028T144714_186894Z_082fb0a9cc9a4703a57e8ba3080ec6cf",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0048\\20261028T144714_186894Z_082fb0a9cc9a4703a57e8ba3080ec6cf",
+      "sha256": "8581debb7c7d0a392d6be8c29908e5f0253ca0f006dbcd5ab75b4973fb33f123",
+      "rows": 382
+    },
+    {
+      "run_id": "20261028T144714_203894Z_49ac4bab5ad64f4799614c7ab54648a4",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0049\\20261028T144714_203894Z_49ac4bab5ad64f4799614c7ab54648a4",
+      "sha256": "2fd09947779436ed36d34b260f51c1f562ddb15bc6d9f0805f2052823c3b8da1",
+      "rows": 382
+    },
+    {
+      "run_id": "20261028T144714_206894Z_5674ad71853546b0b4ce20a33570d12a",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0050\\20261028T144714_206894Z_5674ad71853546b0b4ce20a33570d12a",
+      "sha256": "5606c4983d8cd5e3fd69166c32ac4538c3ae6699f5447d5c9c03232a2ce65729",
+      "rows": 381
+    },
+    {
+      "run_id": "20261028T144714_298419Z_e530792da4fb41e5b82e55f043970066",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0051\\20261028T144714_298419Z_e530792da4fb41e5b82e55f043970066",
+      "sha256": "caf88d2a24af7326dfeb2a1f3ac5e938a937b185d68f531d10d51b414c392f0b",
+      "rows": 381
+    },
+    {
+      "run_id": "20261028T144714_812050Z_2ac2c3c55bc841d0a2d276622678425d",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0052\\20261028T144714_812050Z_2ac2c3c55bc841d0a2d276622678425d",
+      "sha256": "d3d5201c460c6749da91d91afe98b80c50fa32888b614fa16d23f6eb6c1678c0",
+      "rows": 383
+    },
+    {
+      "run_id": "20261028T144714_827091Z_fb63d15434784f9db1dea1b97bbf04fd",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0053\\20261028T144714_827091Z_fb63d15434784f9db1dea1b97bbf04fd",
+      "sha256": "eb8006c1eb9acf531f1f1d29d590fa05c5074d6232314d530ddfebc10200e3ac",
+      "rows": 383
+    },
+    {
+      "run_id": "20261028T144714_827091Z_ab666237930041a59a2753ae3cd6751e",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0054\\20261028T144714_827091Z_ab666237930041a59a2753ae3cd6751e",
+      "sha256": "ad42d56daa4519b14c7a92bba4025689978e41f28558eadb72bba1113271225a",
+      "rows": 380
+    },
+    {
+      "run_id": "20261028T144714_942141Z_9d4ca9eaedd74bd1a0efa5de847d443b",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0055\\20261028T144714_942141Z_9d4ca9eaedd74bd1a0efa5de847d443b",
+      "sha256": "c2e47e3b24cb899401e9b3e0e23f17e55cbe7099c2740efd49a6f2ac5e7c8cac",
+      "rows": 380
+    },
+    {
+      "run_id": "20261028T144715_434643Z_f8fbefc7b64e4964a7fdd897f097af8a",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0056\\20261028T144715_434643Z_f8fbefc7b64e4964a7fdd897f097af8a",
+      "sha256": "d00809c702b50ca0c95b90a1d944b299a2325a920e157550311942cb4195bda7",
+      "rows": 391
+    },
+    {
+      "run_id": "20261028T144715_486165Z_66214aaf34944e23ba69a7350f02c4cc",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0057\\20261028T144715_486165Z_66214aaf34944e23ba69a7350f02c4cc",
+      "sha256": "487a845433256aa722a1a543138d19986775443c506a1cfe5c203e4d6f3b1c63",
+      "rows": 391
+    },
+    {
+      "run_id": "20261028T144715_510162Z_397554a5808b48b9b45f3e8d3ea937bc",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0058\\20261028T144715_510162Z_397554a5808b48b9b45f3e8d3ea937bc",
+      "sha256": "cdf7e1dc538e3a6f4b74d7acebd3db5087f3ec46f9949c00541f7d08e0462bc8",
+      "rows": 383
+    },
+    {
+      "run_id": "20261028T144715_610689Z_4d94010308714971915b6972d45bc1ff",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0059\\20261028T144715_610689Z_4d94010308714971915b6972d45bc1ff",
+      "sha256": "1aaf25459b74a502f53148390c59dff80f2516e1c0fe86ec0366addb552c99c5",
+      "rows": 383
+    },
+    {
+      "run_id": "20261028T144716_122502Z_09cc460926c841bdbf60cb9c44537124",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0060\\20261028T144716_122502Z_09cc460926c841bdbf60cb9c44537124",
+      "sha256": "3f03569076b1b770b3c1d0de7c29c7d48699f826abe9f72262a5122f95dfa870",
+      "rows": 504
+    },
+    {
+      "run_id": "20261028T144716_168029Z_e5d82106b69640dcaebbd6064c28ea55",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0061\\20261028T144716_168029Z_e5d82106b69640dcaebbd6064c28ea55",
+      "sha256": "4b937a7394d3e0692e8bdf189dc6dc9dc52347ad7bd19d77d534859f8b9c57ec",
+      "rows": 473
+    },
+    {
+      "run_id": "20261028T144716_189025Z_c89bbb379af441869eac90f448475ee4",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0062\\20261028T144716_189025Z_c89bbb379af441869eac90f448475ee4",
+      "sha256": "68d30a39a0c551f918f65921c80d0ab26754e2d480b409c59f608566d20bedca",
+      "rows": 513
+    },
+    {
+      "run_id": "20261028T144716_331104Z_53831fa9c98643a599f87a0d5e81bc5e",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0063\\20261028T144716_331104Z_53831fa9c98643a599f87a0d5e81bc5e",
+      "sha256": "a3ff215affbbc3e4bff43d8f58942700beb801f1a6fb3b0921c74f4ac49a3bfa",
+      "rows": 491
+    },
+    {
+      "run_id": "20261028T144717_007419Z_3c6e67016c434006b4e4078c481e6798",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0064\\20261028T144717_007419Z_3c6e67016c434006b4e4078c481e6798",
+      "sha256": "79d66542407b489b9639a0f0c02839270a0f107fd56e3be87622e1496f2f0437",
+      "rows": 513
+    },
+    {
+      "run_id": "20261028T144717_045080Z_40babbe9ed6f468199be0d7b5631e60d",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0065\\20261028T144717_045080Z_40babbe9ed6f468199be0d7b5631e60d",
+      "sha256": "977e3c161298cd896a3a5c34aa3e3e436106a6ed3d12c3af440bd889dedc5d91",
+      "rows": 493
+    },
+    {
+      "run_id": "20261028T144717_048086Z_1466158368cc4d28bebfcc581c670630",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0066\\20261028T144717_048086Z_1466158368cc4d28bebfcc581c670630",
+      "sha256": "379619bf98c2a10aa3ad170da7627479dd57ae26d56786cffe5022a5d8bd161b",
+      "rows": 516
+    },
+    {
+      "run_id": "20261028T144717_226133Z_3094bff6f5f149889059d5dfa15648e4",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0067\\20261028T144717_226133Z_3094bff6f5f149889059d5dfa15648e4",
+      "sha256": "3ded8662e353c61ddbc06f11e6ec88d9d8f85cd234bb0b7423c945f5445d2c6d",
+      "rows": 497
+    },
+    {
+      "run_id": "20261028T144717_865464Z_2cc31179460d42919f639577f98e34e4",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0068\\20261028T144717_865464Z_2cc31179460d42919f639577f98e34e4",
+      "sha256": "3e6bfbf3e21a0ac9afece086a9d7d4e911cbe89ddd841d104c2dbbda0d65db81",
+      "rows": 512
+    },
+    {
+      "run_id": "20261028T144717_888463Z_4856d38fa26441459c6bfc2505abd61d",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0069\\20261028T144717_888463Z_4856d38fa26441459c6bfc2505abd61d",
+      "sha256": "2fd7ce7d0c902f78a3ef59cc9424de9a17d34813497cee6d6db4589c7baefde1",
+      "rows": 490
+    },
+    {
+      "run_id": "20261028T144717_896463Z_35b092c994624cd99b90f55da3abcf43",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0070\\20261028T144717_896463Z_35b092c994624cd99b90f55da3abcf43",
+      "sha256": "f86e59a7c07d9bcbae5ee5cae27eb536660ba687f8709cc374b3636191492585",
+      "rows": 508
+    },
+    {
+      "run_id": "20261028T144718_102521Z_1bf456771015473db1d5d021e57953af",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0071\\20261028T144718_102521Z_1bf456771015473db1d5d021e57953af",
+      "sha256": "0a1f0c96b8389317c84e69819cdb14381b96da07b76c1af4b220b46d4017aa87",
+      "rows": 495
+    },
+    {
+      "run_id": "20261028T144718_719473Z_4e1ffccbf406461b89cebdd62061ad73",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0072\\20261028T144718_719473Z_4e1ffccbf406461b89cebdd62061ad73",
+      "sha256": "e75ec327ff3e92e8cb93580a3fc85742f114efed62378b5ea5943e71be7c6a78",
+      "rows": 518
+    },
+    {
+      "run_id": "20261028T144718_801004Z_fb4c9a2586134f3b9aa910c9b8270de4",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0073\\20261028T144718_801004Z_fb4c9a2586134f3b9aa910c9b8270de4",
+      "sha256": "a129fd172ccdc17f3c506da58b51b0a08e00267d37f851d8676a7af99586be08",
+      "rows": 498
+    },
+    {
+      "run_id": "20261028T144718_820533Z_79c56a125bc540fc9245716fcf444b8b",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0074\\20261028T144718_820533Z_79c56a125bc540fc9245716fcf444b8b",
+      "sha256": "752c361553ddf06ac8c183ff54ba83dd81a6af6b51664be42d01b474f8ad9e5d",
+      "rows": 491
+    },
+    {
+      "run_id": "20261028T144719_053120Z_323c625537b949b9aec134ed3255dcac",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0075\\20261028T144719_053120Z_323c625537b949b9aec134ed3255dcac",
+      "sha256": "7351703500449d4ce86ad6b425aa815dc0e66e283523449daf2dd16143cd4e7b",
+      "rows": 482
+    },
+    {
+      "run_id": "20261028T144719_670383Z_19106c52a5214169b55343058610b83d",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0076\\20261028T144719_670383Z_19106c52a5214169b55343058610b83d",
+      "sha256": "2accafb6f6eba4ba96d3cbd6e77c5547366a319b2eb1d3de5aa64fa5def8d9d4",
+      "rows": 508
+    },
+    {
+      "run_id": "20261028T144719_677383Z_febfeb0e848f4a4bb3c5200a45874fcf",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0077\\20261028T144719_677383Z_febfeb0e848f4a4bb3c5200a45874fcf",
+      "sha256": "49774de702ecb6a62292f6b3851954a9c02c2a3ebee7c16c6e21e92dfffdcbf3",
+      "rows": 503
+    },
+    {
+      "run_id": "20261028T144719_729392Z_33af17b641484e9eb5840851daf2f595",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0078\\20261028T144719_729392Z_33af17b641484e9eb5840851daf2f595",
+      "sha256": "66b651dfbed5fabb9d0e5eb2935d0483595d43f672608a18d420dbfd4d94be4a",
+      "rows": 510
+    },
+    {
+      "run_id": "20261028T144719_958502Z_9acc7189e2f1408d8082b84ef8a6e91c",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0079\\20261028T144719_958502Z_9acc7189e2f1408d8082b84ef8a6e91c",
+      "sha256": "76f90e8cd01ca3831456bd31d3e7a65a417d3f887772032cbfde277e6f6757fb",
+      "rows": 497
+    },
+    {
+      "run_id": "20261028T144720_583658Z_afb347334c624c00be3c81da77aa6c86",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0080\\20261028T144720_583658Z_afb347334c624c00be3c81da77aa6c86",
+      "sha256": "e33c93bb34f08ac6f4e88f58fcf32a50a1216030255f429c15bc585759b0ded2",
+      "rows": 513
+    },
+    {
+      "run_id": "20261028T144720_604659Z_e95c6b29f438484ea2399744c34f6b36",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0081\\20261028T144720_604659Z_e95c6b29f438484ea2399744c34f6b36",
+      "sha256": "83ef2d72e50eb1b8cfa972462e5431a0fe480a84c74bb0156086a6283d21de2c",
+      "rows": 505
+    },
+    {
+      "run_id": "20261028T144720_616668Z_c4d178d03688495388917670a4449451",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0082\\20261028T144720_616668Z_c4d178d03688495388917670a4449451",
+      "sha256": "0b431b3ffd8a7dbe5557a444d66a1c2917c8db831d475ff6a512051557e7bbac",
+      "rows": 512
+    },
+    {
+      "run_id": "20261028T144720_811727Z_0f44bdab54d1419096c44968c7497d29",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0083\\20261028T144720_811727Z_0f44bdab54d1419096c44968c7497d29",
+      "sha256": "d3f5dcceea427fedf6d3ea61681969dedb06c4475212f164b30f1c633de3e022",
+      "rows": 477
+    },
+    {
+      "run_id": "20261028T144721_539767Z_f1063fc6a34c45f6b428f616d90b9525",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0084\\20261028T144721_539767Z_f1063fc6a34c45f6b428f616d90b9525",
+      "sha256": "0dda3f5a87032f0eb3a68ba180a1cdac85e79739039142c5e3f9dc8837466171",
+      "rows": 513
+    },
+    {
+      "run_id": "20261028T144721_581059Z_26132082534a4413bdb5f0c5b0f73895",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0085\\20261028T144721_581059Z_26132082534a4413bdb5f0c5b0f73895",
+      "sha256": "47baa7fe910dffdcd412c6a79ed2373e6b85addb866b4fc16f9f129a5d62a53f",
+      "rows": 499
+    },
+    {
+      "run_id": "20261028T144721_630074Z_1fc790d339e6411a83f096a27d854382",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0086\\20261028T144721_630074Z_1fc790d339e6411a83f096a27d854382",
+      "sha256": "e44bf69164bc26c56cd145f8a3fc032aad168a4b228fec4e565925f28b6b58fe",
+      "rows": 514
+    },
+    {
+      "run_id": "20261028T144721_852161Z_6d7f41b0e3274206a1f73ecb77509802",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0087\\20261028T144721_852161Z_6d7f41b0e3274206a1f73ecb77509802",
+      "sha256": "4def0be056a21b36ba843bd73206e3faf1a545cddf962cc745ec3bdb0e71657b",
+      "rows": 490
+    },
+    {
+      "run_id": "20261028T144722_518952Z_4e876cd1ffee42679e7954a49ef7ead1",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0088\\20261028T144722_518952Z_4e876cd1ffee42679e7954a49ef7ead1",
+      "sha256": "150cc5e93a52e90f2957207b03260249c4677395cf82dac7b01ca5811b7039f0",
+      "rows": 511
+    },
+    {
+      "run_id": "20261028T144722_527971Z_1d82ec37b7c24304b1212699436384cf",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0089\\20261028T144722_527971Z_1d82ec37b7c24304b1212699436384cf",
+      "sha256": "af17e49cc2459c43a8f4fe07810e2ea94307a346923deaa295dfe977c792a262",
+      "rows": 492
+    },
+    {
+      "run_id": "20261028T144722_548475Z_55b1fca5cfe14ddb883e60c8394c91ce",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0090\\20261028T144722_548475Z_55b1fca5cfe14ddb883e60c8394c91ce",
+      "sha256": "ab6e1f592788a30e98a804c05a6852f402d67e11226c340d997c6cd5e6569535",
+      "rows": 519
+    },
+    {
+      "run_id": "20261028T144722_773523Z_880152d0b5a54a8bb66f81774d7b3b46",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0091\\20261028T144722_773523Z_880152d0b5a54a8bb66f81774d7b3b46",
+      "sha256": "835ca6c9a4ff3a6f57b99871e393326f31b1b7860e2b326d1f778fffc442545c",
+      "rows": 499
+    },
+    {
+      "run_id": "20261028T144723_382733Z_c5129aa953ee4a82a3ab1642e67eff01",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0092\\20261028T144723_382733Z_c5129aa953ee4a82a3ab1642e67eff01",
+      "sha256": "c21467b784cea614aeb7a15fc12c5ee35373c4bf07a080c30321080b4a3334b5",
+      "rows": 514
+    },
+    {
+      "run_id": "20261028T144723_375736Z_be5d89bd06214167b5b4e4593e99973b",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0093\\20261028T144723_375736Z_be5d89bd06214167b5b4e4593e99973b",
+      "sha256": "4770727a0dcbe6f8e98f0cd86bab281e3eeb00dfafac6dc6180732fb34b23ca0",
+      "rows": 491
+    },
+    {
+      "run_id": "20261028T144723_430267Z_835669e8a96e427087e4ba06a0665b6e",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0094\\20261028T144723_430267Z_835669e8a96e427087e4ba06a0665b6e",
+      "sha256": "496c9a85be171c6e1855b4b34e4fae439be0cf043fbdcd2ab69f15854ddbd597",
+      "rows": 515
+    },
+    {
+      "run_id": "20261028T144723_648124Z_fc87c6f76b9f4e919753fc22e1d79079",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0095\\20261028T144723_648124Z_fc87c6f76b9f4e919753fc22e1d79079",
+      "sha256": "53415cd1bd54a341ba58cda0096b3203d34fc23185e674d2298993ea19a3de3f",
+      "rows": 497
+    },
+    {
+      "run_id": "20261028T144724_262137Z_a4652cd48e864938a613a54f947c51b7",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0096\\20261028T144724_262137Z_a4652cd48e864938a613a54f947c51b7",
+      "sha256": "4cf3a908aa25fe439a4bbbc4d9bb1ff0be83daf8fcd9d2952f420427c8b0deb4",
+      "rows": 511
+    },
+    {
+      "run_id": "20261028T144724_285134Z_efcdf8ca493e443da998ed2f5da315b5",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0097\\20261028T144724_285134Z_efcdf8ca493e443da998ed2f5da315b5",
+      "sha256": "d97f7953eb5d70509d77dc7c3166ddfa97a61c005149e4a092a6f6322d4ebc84",
+      "rows": 491
+    },
+    {
+      "run_id": "20261028T144724_286140Z_2114547011b34eb4a29a5748de76c9b8",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0098\\20261028T144724_286140Z_2114547011b34eb4a29a5748de76c9b8",
+      "sha256": "1d837ae98bc92ad256f8bc54bb4e5bec2b797bb108ee601b792b4b87c7676b96",
+      "rows": 516
+    },
+    {
+      "run_id": "20261028T144724_520263Z_05ac7187177c483092c19b7074dd3224",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0099\\20261028T144724_520263Z_05ac7187177c483092c19b7074dd3224",
+      "sha256": "acf505a53423684ef8d8f1ff878c06aa1bddf1cd91b02c8e5c519dd79b5a6d22",
+      "rows": 498
+    },
+    {
+      "run_id": "20261028T144725_112078Z_f953e4ad3ef74967b7495524d9563d3a",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0100\\20261028T144725_112078Z_f953e4ad3ef74967b7495524d9563d3a",
+      "sha256": "95e42e2437b0d8620e3d752d6ff87dc4c752946a4afa131a2f1791d305e8f856",
+      "rows": 517
+    },
+    {
+      "run_id": "20261028T144725_175603Z_b65c736c10374a8594d66a266637ef7f",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0101\\20261028T144725_175603Z_b65c736c10374a8594d66a266637ef7f",
+      "sha256": "cd8a152c9eaf335d2966c5bd46d1e90f2c985683e9b51946478d1690b7b0bf05",
+      "rows": 496
+    },
+    {
+      "run_id": "20261028T144725_189603Z_76111311ca3449d38b7e601a00703d8c",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0102\\20261028T144725_189603Z_76111311ca3449d38b7e601a00703d8c",
+      "sha256": "df4432979648b9b6b4ee4b490a6e5b7b9a7de37ad7defec7c3c9850f7ff24778",
+      "rows": 517
+    },
+    {
+      "run_id": "20261028T144725_395205Z_8fcff0fe2d10464b8de7f6fb6b5e1262",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0103\\20261028T144725_395205Z_8fcff0fe2d10464b8de7f6fb6b5e1262",
+      "sha256": "eda90ea6cc4dafdf0e7d778f9cd22ff79ad641a36ef1579a048393c5f7c6e9e5",
+      "rows": 495
+    },
+    {
+      "run_id": "20261028T144726_094084Z_844142942dd846d891b8d010a000e95a",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0104\\20261028T144726_094084Z_844142942dd846d891b8d010a000e95a",
+      "sha256": "a8639fd13f3802122ea2c5a9370698fe0fae4f3ca4ad4298f025edf620fa08ce",
+      "rows": 513
+    },
+    {
+      "run_id": "20261028T144726_186611Z_8aa09657f88a40739039e99b161b70db",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0105\\20261028T144726_186611Z_8aa09657f88a40739039e99b161b70db",
+      "sha256": "f92f457754b5536adcf6c328a62164595376ca7e6c07024c62511d21a4cf3b0d",
+      "rows": 499
+    },
+    {
+      "run_id": "20261028T144726_186611Z_12e7736e48e046a690269519fdc3dba7",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0106\\20261028T144726_186611Z_12e7736e48e046a690269519fdc3dba7",
+      "sha256": "db684245b9e592cb2869aa07f8adc2a7406312aae93350a15929d9fbd3fc2d2f",
+      "rows": 512
+    },
+    {
+      "run_id": "20261028T144726_335666Z_5ef91da07f56422db855ae4d4815b495",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0107\\20261028T144726_335666Z_5ef91da07f56422db855ae4d4815b495",
+      "sha256": "bf0545cd32524168d838f4c25417ff3d6d2b545e715d98b3990c9cb68d2e5dd0",
+      "rows": 504
+    },
+    {
+      "run_id": "20261028T144726_998716Z_678f75640b8f4fd5a1bd1cfc0e389c44",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0108\\20261028T144726_998716Z_678f75640b8f4fd5a1bd1cfc0e389c44",
+      "sha256": "adbf2ae65d8494d10b28c3b72753031447d7564cb2bba59114f0c3f777daf6ce",
+      "rows": 512
+    },
+    {
+      "run_id": "20261028T144727_043721Z_df982020c35e4c1080a2e04d076864e6",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0109\\20261028T144727_043721Z_df982020c35e4c1080a2e04d076864e6",
+      "sha256": "48671b91428baf2bbfaba12f84d5b699d712436baa725b0c488aab4b5534a0d3",
+      "rows": 493
+    },
+    {
+      "run_id": "20261028T144727_047782Z_db3f0bedaf8d48bab4e40797833ab5d3",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0110\\20261028T144727_047782Z_db3f0bedaf8d48bab4e40797833ab5d3",
+      "sha256": "197d3b7963b62f07ef68d6be61fd27b31ba47c080005a846692e2b927ec8a4e1",
+      "rows": 516
+    },
+    {
+      "run_id": "20261028T144727_237311Z_b4b7a58f95364c059c8f4dc8b614d57c",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0111\\20261028T144727_237311Z_b4b7a58f95364c059c8f4dc8b614d57c",
+      "sha256": "076648cd4ddf5406362351006906e06045082b9c851f3041ccbdff0fe3eadaab",
+      "rows": 497
+    },
+    {
+      "run_id": "20261028T144727_924190Z_9ad345ed8b9440ce816d3bd059eb1762",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0112\\20261028T144727_924190Z_9ad345ed8b9440ce816d3bd059eb1762",
+      "sha256": "a5da9c79730a14d67b1360b1d1fd6f57fde4762e83938cc3bcfe3cd0295589f2",
+      "rows": 519
+    },
+    {
+      "run_id": "20261028T144727_999714Z_d621740c059246ff92a755222d92786f",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0113\\20261028T144727_999714Z_d621740c059246ff92a755222d92786f",
+      "sha256": "572238b102cf066f81096fe636eda52029aa832e03626d524dc34ad39c257aaa",
+      "rows": 498
+    },
+    {
+      "run_id": "20261028T144728_029710Z_ced300efdfbe48418841628cd49624cf",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0114\\20261028T144728_029710Z_ced300efdfbe48418841628cd49624cf",
+      "sha256": "b45a83bdfcd0c137557204438a618cfd9ed89632a56b7e1ef85a130f950bb10f",
+      "rows": 520
+    },
+    {
+      "run_id": "20261028T144728_256790Z_d6b1f3efdf4849a788413320e71c4e44",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0115\\20261028T144728_256790Z_d6b1f3efdf4849a788413320e71c4e44",
+      "sha256": "f2907eb814853054e213fb796d26a867e4c902f91ebefa54c68923b26c705b54",
+      "rows": 498
+    },
+    {
+      "run_id": "20261028T144728_890318Z_cb3bf3c9d82e488d9d916b563339c8be",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0116\\20261028T144728_890318Z_cb3bf3c9d82e488d9d916b563339c8be",
+      "sha256": "9498707829e79b42c33020af900001630364bdde9863733005776ab49a9d0365",
+      "rows": 505
+    },
+    {
+      "run_id": "20261028T144728_952852Z_15669dcccb1c40e79c61827854cad828",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0117\\20261028T144728_952852Z_15669dcccb1c40e79c61827854cad828",
+      "sha256": "2d281db9c59e8c7c6be9c3f830bce0d83825cd964a1f460308bb262c2eac8af4",
+      "rows": 478
+    },
+    {
+      "run_id": "20261028T144728_963850Z_e0c5a3941496459884c9c3fa0a95ced6",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0118\\20261028T144728_963850Z_e0c5a3941496459884c9c3fa0a95ced6",
+      "sha256": "831d11e2c27d4ddad2559c039d1a82afa443bfcb0c0fc1d5c539ebfa31d62552",
+      "rows": 519
+    },
+    {
+      "run_id": "20261028T144729_142391Z_63b63fe404a343039137ba3719370a58",
+      "path": "D:\\D\u1ef1 \u00c1n CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\research_evaluation_20261028T144702_801498Z_fb57ebc2\\runs\\case_0119\\20261028T144729_142391Z_63b63fe404a343039137ba3719370a58",
+      "sha256": "a8f6524455c40e9514eb356646a4fd58c6eedd63ac144bdba4ebcaef76d7be74",
+      "rows": 498
+    }
+  ],
+  "skipped": [],
+  "groups": {
+    "train": [
+      "environment_seed:1200",
+      "environment_seed:1201",
+      "environment_seed:1202",
+      "environment_seed:1205",
+      "environment_seed:1206",
+      "environment_seed:1208",
+      "environment_seed:1209",
+      "environment_seed:1210",
+      "environment_seed:1211",
+      "environment_seed:1214",
+      "environment_seed:1215",
+      "environment_seed:1216",
+      "environment_seed:1217",
+      "environment_seed:1218",
+      "environment_seed:1221",
+      "environment_seed:1223",
+      "environment_seed:1224",
+      "environment_seed:1225"
+    ],
+    "validation": [
+      "environment_seed:1207",
+      "environment_seed:1219",
+      "environment_seed:1222",
+      "environment_seed:1226",
+      "environment_seed:1228",
+      "environment_seed:1229"
+    ],
+    "test": [
+      "environment_seed:1203",
+      "environment_seed:1204",
+      "environment_seed:1212",
+      "environment_seed:1213",
+      "environment_seed:1220",
+      "environment_seed:1227"
+    ]
+  },
+  "row_count": 53183,
+  "mission_count": 120,
+  "class_support": {
+    "train": {
+      "0": 30583,
+      "1": 653,
+      "2": 627,
+      "3": 88
+    },
+    "validation": {
+      "0": 10071,
+      "1": 255,
+      "2": 228,
+      "3": 30
+    },
+    "test": {
+      "0": 10173,
+      "1": 220,
+      "2": 226,
+      "3": 29
+    }
+  },
+  "dataset_sha256": "05285efc602ac725089782e6b4c3ce1ff6f96216b9cf06741cabb78bec4c0593",
+  "target_scope": "sampled future executed path, policy conditional; not counterfactual risk"
+}

@@ -1,0 +1,23 @@
+﻿mission_id,ten_mau,kich_ban,yaml_nhiem_vu,yaml_pin,ban_do_vi_du,ket_qua_vi_du,su_kien_kiem_tra
+SAR-MISSION-001,Quét zíc-zắc theo hàng,So sánh chiến lược trên toàn bản đồ,missions/001_co_ban.yaml,battery/standard.yaml,SAR-0378,returned_incomplete,
+SAR-MISSION-002,Quét vùng ưu tiên theo khoảng cách,So sánh chiến lược trên toàn bản đồ,missions/002_co_ban.yaml,battery/standard.yaml,SAR-0378,returned_incomplete,
+SAR-MISSION-003,Quét vùng ưu tiên có xét rủi ro,So sánh chiến lược trên toàn bản đồ,missions/003_co_ban.yaml,battery/standard.yaml,SAR-0378,returned_incomplete,
+SAR-MISSION-104,Tìm kiếm với thời gian rất ngắn,Ngân sách thời gian,missions/104_time_budget.yaml,battery/standard.yaml,SAR-0378,returned_incomplete,TIME_BUDGET
+SAR-MISSION-105,Tìm kiếm với thời gian giới hạn,Ngân sách thời gian,missions/105_time_budget.yaml,battery/standard.yaml,SAR-0378,returned_incomplete,TIME_BUDGET
+SAR-MISSION-021,Pin thấp khi bắt đầu nhiệm vụ,Năng lượng khả dụng,missions/021_pin_han_che.yaml,battery/limited.yaml,SAR-0378,returned_incomplete,LOW_BATTERY
+SAR-MISSION-031,Pin dưới mức dự trữ ngay tại trạm,Năng lượng khả dụng,missions/031_pin_khong_du.yaml,battery/low.yaml,SAR-0378,preflight_rejected,BATTERY_INSUFFICIENT
+SAR-MISSION-106,Pin sụt đột ngột khi đang bay,Năng lượng khả dụng,missions/106_low_battery.yaml,battery/standard.yaml,SAR-0378,returned_after_incident,LOW_BATTERY
+SAR-MISSION-107,Pin quá nóng trước khi cất cánh,Nhiệt độ pin,missions/107_battery_overheat.yaml,battery/hot.yaml,SAR-0378,preflight_rejected,BATTERY_OVERHEAT
+SAR-MISSION-108,Pin quá nóng trong lúc tìm kiếm,Nhiệt độ pin,missions/108_battery_overheat.yaml,battery/standard.yaml,SAR-0378,returned_after_incident,BATTERY_OVERHEAT
+SAR-MISSION-041,Gặp gió giật nhẹ trong lúc tìm kiếm,Gió và nhiễu động,missions/041_gio_giat.yaml,battery/standard.yaml,SAR-0378,returned_incomplete,WIND_GUST
+SAR-MISSION-042,Gặp gió giật mạnh trong lúc tìm kiếm,Gió và nhiễu động,missions/042_gio_giat.yaml,battery/standard.yaml,SAR-0378,aborted_in_place,WIND_GUST_LIMIT
+SAR-MISSION-051,Động cơ quá nóng ngay tại trạm,Nhiệt độ động cơ,missions/051_dong_co_nong.yaml,battery/standard.yaml,SAR-0378,preflight_rejected,MOTOR_OVERHEAT
+SAR-MISSION-052,Động cơ nóng dần khi chịu tải cao,Nhiệt độ động cơ,missions/052_dong_co_nong.yaml,battery/standard.yaml,SAR-0378,returned_after_incident,MOTOR_OVERHEAT
+SAR-MISSION-109,Camera chưa sẵn sàng trước khi cất cánh,Camera và cảm biến tìm kiếm,missions/109_sensor_fault.yaml,battery/standard.yaml,SAR-0378,preflight_rejected,SENSOR_FAULT
+SAR-MISSION-099,Lỗi cảm biến tìm kiếm giữa chuyến bay,Camera và cảm biến tìm kiếm,missions/099_loi_cam_bien.yaml,battery/standard.yaml,SAR-0378,returned_after_incident,SENSOR_FAULT
+SAR-MISSION-071,Mất liên lạc với trạm giữa chuyến bay,GPS và liên lạc,missions/071_mat_lien_lac.yaml,battery/standard.yaml,SAR-0378,returned_after_incident,LINK_LOSS
+SAR-MISSION-081,Mất định vị GPS giữa chuyến bay,GPS và liên lạc,missions/081_mat_gps.yaml,battery/standard.yaml,SAR-0378,aborted_in_place,GPS_LOSS
+SAR-MISSION-110,Động cơ gặp lỗi đột ngột giữa chuyến bay,Dừng khẩn cấp trong mô phỏng,missions/110_motor_fault.yaml,battery/standard.yaml,SAR-0378,aborted_in_place,MOTOR_FAULT
+SAR-MISSION-111,Va chạm giả lập trong lúc tìm kiếm,Dừng khẩn cấp trong mô phỏng,missions/111_collision.yaml,battery/standard.yaml,SAR-0378,aborted_in_place,COLLISION
+SAR-MISSION-061,Cảm biến khó phát hiện nạn nhân,Khả năng phát hiện thấp,missions/061_tam_nhin_kem.yaml,battery/standard.yaml,SAR-0378,returned_incomplete,NO_TARGET
+SAR-MISSION-062,Cảm biến rất khó phát hiện nạn nhân,Khả năng phát hiện thấp,missions/062_tam_nhin_kem.yaml,battery/standard.yaml,SAR-0378,returned_incomplete,NO_TARGET

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+results/logs/*
+results/animations/*
+data/scenarios_output/*
+!**/.gitkeep

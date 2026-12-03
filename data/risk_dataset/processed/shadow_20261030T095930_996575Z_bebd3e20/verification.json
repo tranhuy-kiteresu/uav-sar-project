@@ -1,0 +1,14 @@
+{
+  "full_tests_passed": 182,
+  "full_tests_wall_s": 43.42,
+  "AI_tests_added": 8,
+  "actual_archive_AppTest": {
+    "AI_shadow_view": true,
+    "exceptions": 0,
+    "dataframes": 6
+  },
+  "http_health": 200,
+  "source_and_zip_verified": true,
+  "device_sensitivity": "device_validation/report.json",
+  "M4_control_enabled": false
+}

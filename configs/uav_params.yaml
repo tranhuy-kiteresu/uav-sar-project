@@ -1,0 +1,19 @@
+uav:
+  gps_navigation_min_quality: 0.2  # assumed quality proxy, not hardware calibrated
+  speed: 5.0               # m/s
+  cell_size: 10.0          # mét / ô lưới
+  scan_radius: 1           # bán kính quét (ô): 1 => hình tròn r=1 (~5 ô)
+  scan_dwell_s: 1.0        # thời gian lơ lửng/quét mỗi ô (giây)
+  detection_prob: 0.85     # xác suất phát hiện nạn nhân trong vùng quét (thực tế ~85%)
+  allow_diagonal: true
+  allow_corner_cutting: false  # false: không cắt chéo qua góc vật cản
+
+battery:
+  capacity_wh: 80.0
+  reserve_ratio: 0.20      # giữ lại để bay về trạm
+  cruise_power_w: 150.0    # công suất khi bay
+  hover_power_w: 130.0     # công suất khi lơ lửng/quét
+
+  # Wind approximation coefficients (battery section)
+  min_ground_speed_m_s: 0.5
+  wind_power_coefficient: 0.1

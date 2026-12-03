@@ -1,0 +1,230 @@
+{
+  "maps_attempted": 1000,
+  "maps_passed": 1000,
+  "failed": [],
+  "strategy_runs": 3000,
+  "strategies": {
+    "sweep": "Quét zíc-zắc + A*",
+    "priority": "Ưu tiên P1/P2 theo khoảng cách + A*",
+    "risk": "Ưu tiên P1/P2 theo rủi ro + A*"
+  },
+  "summary": {
+    "sweep": {
+      "all": {
+        "count": 1000,
+        "mean": {
+          "coverage": 0.2596396088880518,
+          "p1_coverage": 0.26086503194658667,
+          "p2_coverage": 0.25967917571046895,
+          "scanned_victims": 2.131,
+          "elapsed": 855.4612487600377,
+          "distance": 2851.272162341785,
+          "energy": 35.90597087093794,
+          "score_mean": 0.31666418773680927
+        },
+        "stop_reasons": {
+          "return_time_budget_triggered": 1000
+        }
+      },
+      "easy": {
+        "count": 334,
+        "mean": {
+          "coverage": 0.25994099722644615,
+          "p1_coverage": 0.27544342683715317,
+          "p2_coverage": 0.25640245922655674,
+          "scanned_victims": 2.2095808383233533,
+          "elapsed": 853.7694281026655,
+          "distance": 2923.7813609064656,
+          "energy": 34.88976231226189,
+          "score_mean": 0.20938787861409303
+        },
+        "stop_reasons": {
+          "return_time_budget_triggered": 334
+        }
+      },
+      "medium": {
+        "count": 333,
+        "mean": {
+          "coverage": 0.26061033276821294,
+          "p1_coverage": 0.2497691214110416,
+          "p2_coverage": 0.2637228521315476,
+          "scanned_victims": 2.111111111111111,
+          "elapsed": 854.9055519050862,
+          "distance": 2867.4670984312925,
+          "energy": 35.75111224929779,
+          "score_mean": 0.31653554728618255
+        },
+        "stop_reasons": {
+          "return_time_budget_triggered": 333
+        }
+      },
+      "hard": {
+        "count": 333,
+        "mean": {
+          "coverage": 0.2583665915994111,
+          "p1_coverage": 0.25733876862792987,
+          "p2_coverage": 0.25892205576274363,
+          "scanned_victims": 2.0720720720720722,
+          "elapsed": 857.7138468148761,
+          "distance": 2762.3502823465624,
+          "energy": 37.08008972860753,
+          "score_mean": 0.4243912883885988
+        },
+        "stop_reasons": {
+          "return_time_budget_triggered": 333
+        }
+      }
+    },
+    "priority": {
+      "all": {
+        "count": 1000,
+        "mean": {
+          "coverage": 0.46882265463906553,
+          "p1_coverage": 0.9999236033365716,
+          "p2_coverage": 0.3401475833432647,
+          "scanned_victims": 4.985,
+          "elapsed": 893.9753764716754,
+          "distance": 3108.48086892761,
+          "energy": 37.74607101831063,
+          "score_mean": 0.33194631391763685
+        },
+        "stop_reasons": {
+          "return_time_budget_triggered": 1000
+        }
+      },
+      "easy": {
+        "count": 334,
+        "mean": {
+          "coverage": 0.4659312598189788,
+          "p1_coverage": 1.0,
+          "p2_coverage": 0.33402367841221625,
+          "scanned_victims": 4.9431137724550895,
+          "elapsed": 896.5288009895909,
+          "distance": 3243.5774632149705,
+          "energy": 36.86852829584683,
+          "score_mean": 0.21852427854866324
+        },
+        "stop_reasons": {
+          "return_time_budget_triggered": 334
+        }
+      },
+      "medium": {
+        "count": 333,
+        "mean": {
+          "coverage": 0.468057565305545,
+          "p1_coverage": 0.999976260845826,
+          "p2_coverage": 0.3384375036942623,
+          "scanned_victims": 4.990990990990991,
+          "elapsed": 895.5059730489281,
+          "distance": 3138.7203474860185,
+          "energy": 37.72268087430591,
+          "score_mean": 0.33162401862688606
+        },
+        "stop_reasons": {
+          "return_time_budget_triggered": 333
+        }
+      },
+      "hard": {
+        "count": 333,
+        "mean": {
+          "coverage": 0.4724878216600004,
+          "p1_coverage": 0.999794319744479,
+          "p2_coverage": 0.3479999580282137,
+          "scanned_victims": 5.021021021021021,
+          "elapsed": 889.8836874350119,
+          "distance": 2942.7391006035014,
+          "energy": 38.649639148209985,
+          "score_mean": 0.446031251290181
+        },
+        "stop_reasons": {
+          "return_time_budget_triggered": 333
+        }
+      }
+    },
+    "risk": {
+      "all": {
+        "count": 1000,
+        "mean": {
+          "coverage": 0.46564544649787654,
+          "p1_coverage": 0.9998759334234604,
+          "p2_coverage": 0.3362148053360129,
+          "scanned_victims": 4.992,
+          "elapsed": 893.976238619528,
+          "distance": 3117.236244751616,
+          "energy": 37.732657049398114,
+          "score_mean": 0.3214206496179104
+        },
+        "stop_reasons": {
+          "return_time_budget_triggered": 1000
+        }
+      },
+      "easy": {
+        "count": 334,
+        "mean": {
+          "coverage": 0.4608234727114916,
+          "p1_coverage": 0.9999086187015261,
+          "p2_coverage": 0.32766842436539007,
+          "scanned_victims": 4.931137724550898,
+          "elapsed": 896.1188019415655,
+          "distance": 3245.9033222522667,
+          "energy": 36.854424832439854,
+          "score_mean": 0.2119002927117005
+        },
+        "stop_reasons": {
+          "return_time_budget_triggered": 334
+        }
+      },
+      "medium": {
+        "count": 333,
+        "mean": {
+          "coverage": 0.46399249127628533,
+          "p1_coverage": 0.9999880833214166,
+          "p2_coverage": 0.3334347683089091,
+          "scanned_victims": 4.987987987987988,
+          "elapsed": 894.5892973204634,
+          "distance": 3146.9864576678983,
+          "energy": 37.671802484699,
+          "score_mean": 0.32104498403029397
+        },
+        "stop_reasons": {
+          "return_time_budget_triggered": 333
+        }
+      },
+      "hard": {
+        "count": 333,
+        "mean": {
+          "coverage": 0.4721348559076135,
+          "p1_coverage": 0.9997310000934503,
+          "p2_coverage": 0.3475668881414591,
+          "scanned_victims": 5.057057057057057,
+          "elapsed": 891.2141824724647,
+          "distance": 2958.432566714561,
+          "energy": 38.67438116504035,
+          "score_mean": 0.43164556207241594
+        },
+        "stop_reasons": {
+          "return_time_budget_triggered": 333
+        }
+      }
+    }
+  },
+  "checked": [
+    "four SHA256 checks and PNG decode per map",
+    "reference replay and AI feature domains",
+    "collision and no corner cutting",
+    "return to base",
+    "900 s and 64 Wh limits",
+    "trace and scan parity"
+  ],
+  "operational_ai": {
+    "model": "xgboost",
+    "maps_checked_with_advice": 1000,
+    "route_observations_predicted": 131574,
+    "alerts_at_lowest_gps_observation": {
+      "Medium": 363,
+      "High": 446,
+      "Critical": 189,
+      "Low": 2
+    }
+  }
+}

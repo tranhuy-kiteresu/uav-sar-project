@@ -1,0 +1,40 @@
+{
+  "scope": "assignment_items_21_to_26_simulation_only",
+  "deadline": "2026-12-03",
+  "source_snapshot": {
+    "file": "source_snapshot.zip",
+    "sha256": "363ef130468f18a0b0c8fe439c92a84be988b32edd344de31ff48d6da8aa6575",
+    "source_version": {
+      "kind": "source-sha256",
+      "sha256": "615a36f29101a43e2a32b2ef126e4a10a3fe6f040c9886c89ef46340b63f955d"
+    },
+    "files": 146
+  },
+  "full_regression": {
+    "passed": 298,
+    "seconds": 161.91,
+    "scope": "before final dashboard-only changes"
+  },
+  "final_focused_regression": {
+    "passed": 23,
+    "seconds": 58.42,
+    "warnings": 0,
+    "scope": "dashboard and operational risk"
+  },
+  "real_archive_ui": {
+    "passed": true,
+    "cold_load_s": 12.0262,
+    "runs": 60,
+    "completed": 17,
+    "returned": 60,
+    "critical_warning": true,
+    "saved_flight_ai": true
+  },
+  "search_evidence": "data/scenarios_output/assignment_evaluation_20261107_v1",
+  "operational_ai_evidence": "data/risk_dataset/processed/operational_v1/20261107T074324_080082Z_50d0dc11",
+  "datasets_embedded": false,
+  "off_device_backup": false,
+  "ai_benefit_over_rule_demonstrated": false,
+  "m4_enabled": false,
+  "guide": "docs/assignment_implementation.md"
+}

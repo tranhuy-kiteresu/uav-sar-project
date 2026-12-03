@@ -1,0 +1,13 @@
+scenario_id: S01
+description: "Môi trường tĩnh, không rủi ro — kịch bản đối chứng (control)"
+purpose: "lower bound / upper bound coverage không có nhiễu"
+
+weather:
+  wind_speed_profile: "constant"
+  wind_speed: 0.0
+  wind_dir_deg: 0.0
+  temperature: 28.0
+
+dynamic_events: []
+
+faults: {}

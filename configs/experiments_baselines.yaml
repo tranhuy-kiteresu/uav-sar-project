@@ -1,0 +1,38 @@
+# Step5 S01 integration checks only; not a research benchmark.
+experiments:
+  profile: shared_runner_development
+  repetitions: 2
+  method: m2
+  methods:
+  - m1
+  - m2
+  - m3
+  - greedy
+  seeds:
+  - 42
+  - 43
+  scenarios:
+  - scenarios/s01_static_clear.yaml
+map:
+  width: 10
+  height: 10
+  obstacle_density: 0.08
+zones:
+  p1_count: 1
+  p1_radius:
+  - 1
+  - 2
+  p2_margin: 1
+victims:
+  count: 4
+  min_separation: 1
+ga:
+  population_size: 8
+  generations: 4
+  elitism_count: 2
+  tournament_size: 3
+chromosome:
+  n_waypoints: 6
+  waypoint_strategy: row_endpoints
+early_stop:
+  no_improve_generations: 3

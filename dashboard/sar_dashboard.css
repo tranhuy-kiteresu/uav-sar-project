@@ -1,0 +1,108 @@
+:root {
+  color-scheme: light;
+  --sar-ink: #152b41;
+  --sar-muted: #4d6175;
+  --sar-teal: #0d6f68;
+  --sar-tint: #eaf5f2;
+  --sar-line: #d8e3ed;
+  --sar-canvas: #f4f7fb;
+}
+.stApp, .stApp input, .stApp button, .stApp select {
+  font-family: Inter, Roboto, "Segoe UI", sans-serif;
+}
+.stApp {background:var(--sar-canvas);color:var(--sar-ink)}
+[data-testid="stMainBlockContainer"] {
+  max-width:1360px;
+  padding:clamp(1rem,3vw,2.5rem);
+  padding-top:clamp(3.35rem,5vw,4rem);
+}
+.st-key-sar_menu [role="radiogroup"] {
+  display:flex;
+  flex-flow:row wrap;
+  gap:.35rem;
+  padding:.35rem;
+  background:#fff;
+  border:1px solid var(--sar-line);
+  border-radius:.75rem;
+}
+.st-key-sar_menu [role="radiogroup"] label {
+  display:flex;
+  align-items:center;
+  flex:0 0 auto;
+  margin:0;
+  min-height:2.75rem;
+  padding:.35rem .85rem;
+  border-radius:.5rem;
+  cursor:pointer;
+}
+/* Keep native radio keyboard behavior while showing navigation chips. */
+.st-key-sar_menu [role="radiogroup"] label {position:relative}
+.st-key-sar_menu [role="radiogroup"] label > span:has(input[type="radio"]) {
+  position:absolute;
+  width:1px;
+  height:1px;
+  margin:-1px;
+  overflow:hidden;
+  clip-path:inset(50%);
+}
+.st-key-sar_menu [role="radiogroup"] label p {margin:0;font-weight:550}
+.st-key-sar_menu [role="radiogroup"] label:hover {background:var(--sar-tint)}
+.st-key-sar_menu [role="radiogroup"] label:has(input:checked) {
+  background:var(--sar-teal);
+}
+.st-key-sar_menu [role="radiogroup"] label:has(input:checked) p {
+  color:#fff;
+  font-weight:650;
+}
+h1, h2, h3 {color:var(--sar-ink);letter-spacing:-.025em}
+.stApp h1 {font-size:clamp(1.75rem,3vw,2.65rem);line-height:1.15}
+.stApp [data-testid="stCaptionContainer"],
+.stApp [data-testid="stCaptionContainer"] p,
+.stApp [data-testid="stImageCaption"] {color:var(--sar-muted)}
+.st-key-sar_workspace [data-testid="stVerticalBlockBorderWrapper"] {
+  border-color:var(--sar-line);
+}
+.st-key-sar_workspace {
+  background:#fff;
+  border-radius:.8rem;
+  border-top:3px solid var(--sar-teal);
+}
+[data-testid="stMetric"] {
+  background:#fff;border:1px solid var(--sar-line);border-radius:.65rem;
+  min-width:0;padding:.75rem .9rem;
+}
+[data-testid="stMetricValue"] {font-weight:670;color:var(--sar-ink);font-variant-numeric:tabular-nums}
+[data-testid="stMetricValue"] > div {font-size:clamp(1.05rem,2vw,1.6rem)}
+[data-testid="stMetricLabel"] p {white-space:normal}
+[data-testid="stMetricValue"] > div {white-space:normal;overflow-wrap:anywhere}
+[data-testid="stDataFrame"] {border-radius:.6rem;overflow:hidden}
+[data-testid="stBaseButton-primary"] {box-shadow:0 2px 7px rgba(13,111,104,.15)}
+button:focus-visible, a:focus-visible, summary:focus-visible,
+.st-key-sar_menu label:has(input:focus-visible) {
+  outline:2px solid var(--sar-teal);
+  outline-offset:3px;
+}
+@media (prefers-reduced-motion:no-preference){
+  [data-testid="stBaseButton-primary"],.st-key-sar_menu [role="radiogroup"] label {
+    transition:background-color .15s ease,box-shadow .15s ease;
+  }
+  [data-testid="stBaseButton-primary"]:hover {box-shadow:0 4px 13px rgba(13,111,104,.24)}
+}
+@media (max-width:640px) {
+  [data-testid="stMainBlockContainer"] {padding-left:1rem;padding-right:1rem}
+  .st-key-sar_menu [role="radiogroup"] {
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    grid-auto-rows:minmax(2.75rem,auto);
+    align-items:stretch;
+  }
+  .st-key-sar_menu [role="radiogroup"] label {
+    width:100%;
+    justify-content:center;
+    padding:.3rem .35rem;
+  }
+  .st-key-sar_menu [role="radiogroup"] label p {font-size:.9rem;text-align:center}
+
+  [data-testid="stHorizontalBlock"] {flex-wrap:wrap}
+  [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {min-width:min(100%,10rem)}
+}

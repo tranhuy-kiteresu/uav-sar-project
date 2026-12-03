@@ -1,0 +1,31 @@
+assignment:
+  version: assignment-p1p2-v1
+  placement_attempts: 64
+  placement_draws: 5000
+  p1_guarantee: one_hidden_victim_per_connected_free_P1_region
+  target_zones:
+  - 1
+  - 2
+victims:
+  prior_by_zone:
+    P1: 0.7
+    P2: 0.3
+    P3: 0
+map:
+  generator_version: connected-quality-v2
+  quality_gate:
+    min_reachable_fraction: 0.5
+    max_attempts: 32
+    max_placement_draws: 10000
+operational_sensors:
+  version: fixed-altitude-barometric-reference-v1
+  altitude_m: 50.0
+  sea_level_pressure_pa: 101325.0
+  scale_height_m: 8434.5
+  pressure_source: derived_reference_not_independent_real_sensor
+flight_limits:
+  max_wind_m_s: 4.0
+  provenance: assumed_reference_simulation_not_hardware
+experiments:
+  profile: assignment_p1p2_v1
+  time_budget_s: 900.0

@@ -1,0 +1,5 @@
+﻿model,selected_on_validation,test_macro_f1,test_critical_recall,critical_rows_missed,critical_episodes_missed,critical_missions_entirely_missed,false_alert_seconds
+decision_tree,False,0.9351065622209485,0.9714640198511166,23,0,0,1290.0
+random_forest,False,0.9506804583390085,0.9727047146401985,22,4,2,950.0
+xgboost,True,0.9173546889111871,0.750620347394541,201,6,3,260.0
+rule,False,1.0,1.0,0,0,0,0.0

@@ -1,0 +1,40 @@
+# Reference simulation only: no manufacturer-certified flight envelope.
+experiments:
+  profile: research_dynamic_rules
+  repetitions: 30
+  time_budget_s: null
+flight_limits:
+  max_wind_m_s: 4.0
+  provenance: assumed_reference_simulation_not_hardware
+rule_replan:
+  risk_threshold: 0.55
+  critical_threshold: 0.80
+  cooldown_s: 10.0
+  max_replans: 10
+  risk_weight: 20.0
+  planning_delay_s: 1.0
+chromosome:
+  waypoint_strategy: row_endpoints
+  permutation_mutation_weights: [0.35, 0.30, 0.35]
+ga:
+  population_size: 80
+  generations: 150
+  elitism_count: 5
+  tournament_size: 3
+  crossover_prob: 0.85
+  mutation_prob: 0.15
+early_stop:
+  no_improve_generations: 30
+  target_fitness: 0.0
+research:
+  workers: 4
+  evaluation_start_seed: 1200
+  evaluation_count: 30
+  pilot_seeds: [9200, 9201]
+  methods: [row_order, row_rule]
+  candidate_method: row_rule
+  scenarios: [scenarios/s02_bounded_wind.yaml, scenarios/s03_bounded_danger.yaml]
+  validation_seeds: [9100, 9101]
+  validation_methods: [m3, ga_rule]
+  validation_candidate: ga_rule
+  validation_scenarios: [scenarios/s02_bounded_wind.yaml, scenarios/s03_bounded_danger.yaml]

@@ -1,0 +1,26 @@
+# Cấu hình chung — MỌI tham số nằm ở đây, không hard-code trong code
+seed: 42
+
+map:
+  width: 40            # số cột (x)
+  height: 40           # số hàng (y)
+  obstacle_density: 0.12   # tỉ lệ ô vật cản (0..1)
+  obstacle_blob_size: [2, 5]  # kích thước cụm vật cản (min, max) ô
+  base_station: [1, 1]     # (x, y) trạm điều khiển / điểm cất-hạ cánh
+
+zones:                 # vùng ưu tiên: P1 (cao nhất) > P2 > P3
+  p1_count: 2          # số vùng lõi P1
+  p1_radius: [3, 5]    # bán kính vùng P1 (ô)
+  p2_margin: 4         # P2 bao quanh P1 thêm bao nhiêu ô
+  weights:             # trọng số coverage theo ưu tiên
+    P1: 3.0
+    P2: 2.0
+    P3: 1.0
+
+victims:
+  count: 8
+  prior_by_zone:       # xác suất nạn nhân rơi vào từng vùng
+    P1: 0.5
+    P2: 0.3
+    P3: 0.2
+  min_separation: 3    # khoảng cách tối thiểu giữa 2 nạn nhân (ô)

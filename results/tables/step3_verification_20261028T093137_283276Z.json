@@ -1,0 +1,62 @@
+{
+  "checks": {
+    "unique_runs": true,
+    "same_seed_same_s01_telemetry": true,
+    "s03_event_recorded": true,
+    "offline_reader_ok": true,
+    "missing_ai_not_zero": true
+  },
+  "runs": [
+    {
+      "run_id": "20261028T093112_425803Z_cb752e671aeb4fa2868b743369b0bd9c",
+      "directory": "D:\\Dự Án CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\20261028T093112_425803Z_cb752e671aeb4fa2868b743369b0bd9c",
+      "status": "returned_early",
+      "reason": "return_reserve_triggered",
+      "distance_m": 5809.747468305828,
+      "coverage": 0.5756272401433692,
+      "returned_to_base": true,
+      "telemetry_rows": 438,
+      "time_s": 1597.949493661173,
+      "energy_used_wh": 64.15900668032631,
+      "victims_found": 3,
+      "code_version": {
+        "kind": "source-sha256",
+        "sha256": "3e4361758ab68646c280a014591b15310168cc11c049f39595a7a9fb86f1170b"
+      }
+    },
+    {
+      "run_id": "20261028T093123_650373Z_ea7b871097774bafa0cb21ff66e34ffd",
+      "directory": "D:\\Dự Án CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\20261028T093123_650373Z_ea7b871097774bafa0cb21ff66e34ffd",
+      "status": "returned_early",
+      "reason": "return_reserve_triggered",
+      "distance_m": 5809.747468305828,
+      "coverage": 0.5756272401433692,
+      "returned_to_base": true,
+      "telemetry_rows": 438,
+      "time_s": 1597.949493661173,
+      "energy_used_wh": 64.15900668032631,
+      "victims_found": 3,
+      "code_version": {
+        "kind": "source-sha256",
+        "sha256": "3e4361758ab68646c280a014591b15310168cc11c049f39595a7a9fb86f1170b"
+      }
+    },
+    {
+      "run_id": "20261028T093134_641277Z_61a08ce06ead4b8bbd3988b7fc1c89f8",
+      "directory": "D:\\Dự Án CNTT\\uav-sar-project\\uav-sar-project\\data\\scenarios_output\\20261028T093134_641277Z_61a08ce06ead4b8bbd3988b7fc1c89f8",
+      "status": "returned_early",
+      "reason": "return_reserve_triggered",
+      "distance_m": 1122.6702730475881,
+      "coverage": 0.1032258064516129,
+      "returned_to_base": true,
+      "telemetry_rows": 89,
+      "time_s": 526.0681092190348,
+      "energy_used_wh": 26.81167927199395,
+      "victims_found": 0,
+      "code_version": {
+        "kind": "source-sha256",
+        "sha256": "3e4361758ab68646c280a014591b15310168cc11c049f39595a7a9fb86f1170b"
+      }
+    }
+  ]
+}

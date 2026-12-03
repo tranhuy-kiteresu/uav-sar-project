@@ -1,0 +1,46 @@
+# Frozen one-factor policy comparison; all 30 pairs retained.
+experiments:
+  profile: controlled_greedy_to_m2_s01
+  repetitions: 30
+  time_budget_s: null
+chromosome:
+  waypoint_strategy: row_endpoints
+  permutation_mutation_weights:
+  - 0.35
+  - 0.3
+  - 0.35
+ga:
+  population_size: 80
+  generations: 150
+  elitism_count: 5
+  tournament_size: 3
+  crossover_prob: 0.85
+  mutation_prob: 0.15
+early_stop:
+  no_improve_generations: 30
+  target_fitness: 0.0
+research:
+  workers: 4
+  evaluation_start_seed: 1500
+  evaluation_count: 30
+  pilot_seeds:
+  - 9500
+  - 9501
+  methods:
+  - greedy
+  - m2
+  scenarios:
+  - scenarios/s01_static_clear.yaml
+  pilot_methods:
+  - greedy
+  - m2
+  candidate_method: m2
+  planner_seed_offset: 100000
+controlled_change:
+  id: greedy_to_m2_s01_v1
+  factor: search_policy
+  before_method: greedy
+  after_method: m2
+  diagnostic_min_free_fraction: 0.5
+  bootstrap_repetitions: 2000
+  bootstrap_seed: 20261031

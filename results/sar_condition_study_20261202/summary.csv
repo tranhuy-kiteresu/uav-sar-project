@@ -1,0 +1,97 @@
+﻿map_id,map_difficulty,test_case,status,incident,initial_battery_percent,initial_usable_wh,search_area_xyxy,detected,targets,elapsed_s,search_s,return_s,first_detection_s,last_detection_s,all_detected_s,energy_left_wh,decision
+SAR-0001,easy,baseline,returned_incomplete,,100.0,78.4,"[0, 0, 39, 39]",5,8,899.775,856.411,43.365,61.479,815.407,,41.6191,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0001,easy,favorable,completed,,100.0,117.6,"[0, 0, 39, 39]",8,8,1297.582,1257.624,39.958,43.75,1257.624,1257.624,65.8002,Cấu hình đạt mục tiêu trong lượt mô phỏng
+SAR-0001,easy,sector_search,completed,,100.0,78.4,"[0, 0, 19, 19]",2,2,378.74,335.32,43.42,60.568,335.32,335.32,62.9694,Cấu hình đạt mục tiêu trong lượt mô phỏng
+SAR-0001,easy,battery_blocked,preflight_rejected,BATTERY_INSUFFICIENT,15.0,11.76,"[0, 0, 39, 39]",0,8,0.0,0.0,0.0,,,,11.76,Tạm hoãn với cấu hình hiện tại
+SAR-0001,easy,battery_limited,returned_incomplete,,34.0,26.656000000000002,"[0, 0, 39, 39]",1,8,261.78,194.426,67.355,113.922,113.922,,15.8107,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0001,easy,motor_heating,returned_after_incident,MOTOR_OVERHEAT,100.0,78.4,"[0, 0, 39, 39]",0,8,79.47,51.809,27.66,,,,75.0989,Tạm hoãn với cấu hình hiện tại
+SAR-0001,easy,midflight_gust,aborted_in_place,WIND_GUST_LIMIT,100.0,78.4,"[0, 0, 39, 39]",1,8,61.479,61.479,0.0,61.479,61.479,,75.864,Tạm hoãn với cấu hình hiện tại
+SAR-0001,easy,poor_detection,returned_incomplete,,100.0,78.4,"[0, 0, 39, 39]",1,8,899.775,856.411,43.365,61.479,61.479,,41.6191,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0004,easy,baseline,returned_incomplete,,100.0,78.4,"[0, 0, 39, 39]",4,8,898.218,878.529,19.689,81.181,601.011,,41.4562,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0004,easy,favorable,returned_incomplete,,100.0,117.6,"[0, 0, 39, 39]",6,8,1573.265,1541.693,31.572,55.763,1452.198,,54.6721,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0004,easy,sector_search,completed,,100.0,78.4,"[0, 0, 19, 19]",2,2,603.375,547.404,55.971,79.325,547.404,547.404,53.5961,Kiểm tra cảnh báo trước khi lặp lại
+SAR-0004,easy,battery_blocked,preflight_rejected,BATTERY_INSUFFICIENT,15.0,11.76,"[0, 0, 39, 39]",0,8,0.0,0.0,0.0,,,,11.76,Tạm hoãn với cấu hình hiện tại
+SAR-0004,easy,battery_limited,returned_incomplete,,34.0,26.656000000000002,"[0, 0, 39, 39]",1,8,263.029,234.881,28.148,52.713,52.713,,15.8468,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0004,easy,motor_heating,returned_after_incident,MOTOR_OVERHEAT,100.0,78.4,"[0, 0, 39, 39]",0,8,74.457,49.478,24.979,,,,75.2723,Tạm hoãn với cấu hình hiện tại
+SAR-0004,easy,midflight_gust,aborted_in_place,WIND_GUST_LIMIT,100.0,78.4,"[0, 0, 39, 39]",0,8,62.178,62.178,0.0,,,,75.7753,Tạm hoãn với cấu hình hiện tại
+SAR-0004,easy,poor_detection,returned_incomplete,,100.0,78.4,"[0, 0, 39, 39]",3,8,898.218,878.529,19.689,81.181,601.011,,41.4562,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0007,easy,baseline,returned_incomplete,,100.0,78.4,"[0, 0, 39, 39]",5,8,899.887,884.461,15.426,33.744,608.054,,41.4851,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0007,easy,favorable,returned_incomplete,,100.0,117.6,"[0, 0, 39, 39]",7,8,1625.693,1618.484,7.21,26.224,1251.282,,52.7297,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0007,easy,sector_search,completed,,100.0,78.4,"[0, 0, 19, 19]",2,2,637.359,617.856,19.503,34.33,617.856,617.856,52.4337,Cấu hình đạt mục tiêu trong lượt mô phỏng
+SAR-0007,easy,battery_blocked,preflight_rejected,BATTERY_INSUFFICIENT,15.0,11.76,"[0, 0, 39, 39]",0,8,0.0,0.0,0.0,,,,11.76,Tạm hoãn với cấu hình hiện tại
+SAR-0007,easy,battery_limited,returned_incomplete,,34.0,26.656000000000002,"[0, 0, 39, 39]",1,8,260.321,215.118,45.203,33.73,33.73,,15.928,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0007,easy,motor_heating,returned_after_incident,MOTOR_OVERHEAT,100.0,78.4,"[0, 0, 39, 39]",1,8,90.474,55.516,34.957,33.744,33.744,,74.6185,Tạm hoãn với cấu hình hiện tại
+SAR-0007,easy,midflight_gust,aborted_in_place,WIND_GUST_LIMIT,100.0,78.4,"[0, 0, 39, 39]",1,8,63.798,63.798,0.0,33.744,33.744,,75.8314,Tạm hoãn với cấu hình hiện tại
+SAR-0007,easy,poor_detection,returned_incomplete,,100.0,78.4,"[0, 0, 39, 39]",3,8,899.887,884.461,15.426,33.744,668.02,,41.4851,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0010,easy,baseline,returned_incomplete,,100.0,78.4,"[0, 0, 39, 39]",4,8,893.373,845.618,47.755,33.905,838.572,,41.4578,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0010,easy,favorable,returned_incomplete,,100.0,117.6,"[0, 0, 39, 39]",7,8,1792.385,1745.149,47.235,23.743,1389.463,,45.8777,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0010,easy,sector_search,completed,,100.0,78.4,"[0, 0, 19, 19]",2,2,607.867,559.721,48.145,214.268,559.721,559.721,53.465,Cấu hình đạt mục tiêu trong lượt mô phỏng
+SAR-0010,easy,battery_blocked,preflight_rejected,BATTERY_INSUFFICIENT,15.0,11.76,"[0, 0, 39, 39]",0,8,0.0,0.0,0.0,,,,11.76,Tạm hoãn với cấu hình hiện tại
+SAR-0010,easy,battery_limited,returned_incomplete,,34.0,26.656000000000002,"[0, 0, 39, 39]",1,8,246.666,222.599,24.066,71.959,71.959,,16.5173,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0010,easy,motor_heating,returned_after_incident,MOTOR_OVERHEAT,100.0,78.4,"[0, 0, 39, 39]",1,8,79.197,57.347,21.85,33.905,33.905,,75.1264,Tạm hoãn với cấu hình hiện tại
+SAR-0010,easy,midflight_gust,aborted_in_place,WIND_GUST_LIMIT,100.0,78.4,"[0, 0, 39, 39]",1,8,61.205,61.205,0.0,33.905,33.905,,75.881,Tạm hoãn với cấu hình hiện tại
+SAR-0010,easy,poor_detection,returned_incomplete,,100.0,78.4,"[0, 0, 39, 39]",3,8,893.373,845.618,47.755,57.347,845.618,,41.4578,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0002,medium,baseline,returned_incomplete,,100.0,78.4,"[0, 0, 39, 39]",4,8,892.627,833.107,59.52,69.29,419.194,,40.5785,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0002,medium,favorable,returned_incomplete,,100.0,117.6,"[0, 0, 39, 39]",6,8,1580.617,1532.894,47.724,54.367,1072.59,,53.8594,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0002,medium,sector_search,returned_incomplete,,100.0,78.4,"[0, 0, 19, 19]",1,2,547.812,505.956,41.856,57.881,57.881,,55.8619,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0002,medium,battery_blocked,preflight_rejected,BATTERY_INSUFFICIENT,15.0,11.76,"[0, 0, 39, 39]",0,8,0.0,0.0,0.0,,,,11.76,Tạm hoãn với cấu hình hiện tại
+SAR-0002,medium,battery_limited,returned_incomplete,,34.0,26.656000000000002,"[0, 0, 39, 39]",2,8,186.359,163.926,22.433,69.29,160.828,,18.8897,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0002,medium,motor_heating,returned_after_incident,MOTOR_OVERHEAT,100.0,78.4,"[0, 0, 39, 39]",0,8,95.581,54.991,40.59,,,,74.3828,Tạm hoãn với cấu hình hiện tại
+SAR-0002,medium,midflight_gust,aborted_in_place,WIND_GUST_LIMIT,100.0,78.4,"[0, 0, 39, 39]",0,8,61.197,61.197,0.0,,,,75.9537,Tạm hoãn với cấu hình hiện tại
+SAR-0002,medium,poor_detection,returned_incomplete,,100.0,78.4,"[0, 0, 39, 39]",1,8,892.627,833.107,59.52,275.049,275.049,,40.5785,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0005,medium,baseline,returned_incomplete,,100.0,78.4,"[0, 0, 39, 39]",3,8,897.778,885.845,11.932,140.089,382.634,,40.5638,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0005,medium,favorable,returned_incomplete,,100.0,117.6,"[0, 0, 39, 39]",6,8,1769.09,1729.744,39.346,38.977,1304.274,,46.2498,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0005,medium,sector_search,returned_incomplete,,100.0,78.4,"[0, 0, 19, 19]",1,2,582.765,525.544,57.221,229.454,229.454,,53.9505,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0005,medium,battery_blocked,preflight_rejected,BATTERY_INSUFFICIENT,15.0,11.76,"[0, 0, 39, 39]",0,8,0.0,0.0,0.0,,,,11.76,Tạm hoãn với cấu hình hiện tại
+SAR-0005,medium,battery_limited,returned_incomplete,,34.0,26.656000000000002,"[0, 0, 39, 39]",1,8,206.145,195.183,10.962,140.089,140.089,,18.0247,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0005,medium,motor_heating,returned_after_incident,MOTOR_OVERHEAT,100.0,78.4,"[0, 0, 39, 39]",0,8,74.432,54.849,19.583,,,,75.2173,Tạm hoãn với cấu hình hiện tại
+SAR-0005,medium,midflight_gust,aborted_in_place,WIND_GUST_LIMIT,100.0,78.4,"[0, 0, 39, 39]",0,8,63.665,63.665,0.0,,,,75.6529,Tạm hoãn với cấu hình hiện tại
+SAR-0005,medium,poor_detection,returned_incomplete,,100.0,78.4,"[0, 0, 39, 39]",0,8,897.778,885.845,11.932,,,,40.5638,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0008,medium,baseline,returned_incomplete,,100.0,78.4,"[0, 0, 39, 39]",2,8,897.043,816.48,80.563,85.635,168.759,,40.1098,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0008,medium,favorable,returned_incomplete,,100.0,117.6,"[0, 0, 39, 39]",6,8,1712.856,1660.106,52.75,227.666,1115.441,,48.3028,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0008,medium,sector_search,completed,,100.0,78.4,"[0, 0, 19, 19]",2,2,455.025,404.444,50.582,215.32,404.444,404.444,59.4325,Cấu hình đạt mục tiêu trong lượt mô phỏng
+SAR-0008,medium,battery_blocked,preflight_rejected,BATTERY_INSUFFICIENT,15.0,11.76,"[0, 0, 39, 39]",0,8,0.0,0.0,0.0,,,,11.76,Tạm hoãn với cấu hình hiện tại
+SAR-0008,medium,battery_limited,returned_incomplete,,34.0,26.656000000000002,"[0, 0, 39, 39]",2,8,255.044,202.503,52.541,85.635,168.759,,15.7429,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0008,medium,motor_heating,returned_after_incident,MOTOR_OVERHEAT,100.0,78.4,"[0, 0, 39, 39]",0,8,55.902,41.69,14.212,,,,75.9355,Tạm hoãn với cấu hình hiện tại
+SAR-0008,medium,midflight_gust,aborted_in_place,WIND_GUST_LIMIT,100.0,78.4,"[0, 0, 39, 39]",0,8,63.157,63.157,0.0,,,,75.6006,Tạm hoãn với cấu hình hiện tại
+SAR-0008,medium,poor_detection,returned_incomplete,,100.0,78.4,"[0, 0, 39, 39]",1,8,897.043,816.48,80.563,85.635,85.635,,40.1098,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0011,medium,baseline,returned_incomplete,,100.0,78.4,"[0, 0, 39, 39]",4,8,897.851,874.018,23.834,26.74,623.151,,40.6069,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0011,medium,favorable,completed,,100.0,117.6,"[0, 0, 39, 39]",8,8,1630.38,1599.666,30.714,18.274,1599.666,1599.666,51.92,Cấu hình đạt mục tiêu trong lượt mô phỏng
+SAR-0011,medium,sector_search,completed,,100.0,78.4,"[0, 0, 19, 19]",2,2,323.999,287.331,36.668,46.825,287.331,287.331,64.9691,Cấu hình đạt mục tiêu trong lượt mô phỏng
+SAR-0011,medium,battery_blocked,preflight_rejected,BATTERY_INSUFFICIENT,15.0,11.76,"[0, 0, 39, 39]",0,8,0.0,0.0,0.0,,,,11.76,Tạm hoãn với cấu hình hiện tại
+SAR-0011,medium,battery_limited,returned_incomplete,,34.0,26.656000000000002,"[0, 0, 39, 39]",1,8,253.707,223.153,30.554,26.765,26.765,,16.0185,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0011,medium,motor_heating,returned_after_incident,MOTOR_OVERHEAT,100.0,78.4,"[0, 0, 39, 39]",1,8,71.47,53.568,17.901,26.74,26.74,,75.3812,Tạm hoãn với cấu hình hiện tại
+SAR-0011,medium,midflight_gust,aborted_in_place,WIND_GUST_LIMIT,100.0,78.4,"[0, 0, 39, 39]",1,8,61.473,61.473,0.0,26.74,26.74,,75.7934,Tạm hoãn với cấu hình hiện tại
+SAR-0011,medium,poor_detection,returned_incomplete,,100.0,78.4,"[0, 0, 39, 39]",2,8,897.851,874.018,23.834,85.903,425.035,,40.6069,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0003,hard,baseline,returned_incomplete,,100.0,78.4,"[0, 0, 39, 39]",3,8,896.705,808.037,88.668,74.366,563.183,,39.1507,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0003,hard,favorable,returned_incomplete,,100.0,117.6,"[0, 0, 39, 39]",5,8,1630.85,1600.635,30.215,49.972,1395.925,,51.3629,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0003,hard,sector_search,returned_incomplete,,100.0,78.4,"[0, 0, 19, 19]",1,2,673.603,592.272,81.332,356.245,356.245,,49.415,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0003,hard,battery_blocked,preflight_rejected,BATTERY_INSUFFICIENT,15.0,11.76,"[0, 0, 39, 39]",0,8,0.0,0.0,0.0,,,,11.76,Tạm hoãn với cấu hình hiện tại
+SAR-0003,hard,battery_limited,returned_incomplete,,34.0,26.656000000000002,"[0, 0, 39, 39]",1,8,256.848,205.467,51.381,74.366,74.366,,15.8039,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0003,hard,motor_heating,returned_after_incident,MOTOR_OVERHEAT,100.0,78.4,"[0, 0, 39, 39]",0,8,59.987,35.445,24.542,,,,75.8541,Tạm hoãn với cấu hình hiện tại
+SAR-0003,hard,midflight_gust,aborted_in_place,WIND_GUST_LIMIT,100.0,78.4,"[0, 0, 39, 39]",0,8,60.572,60.572,0.0,,,,75.8989,Tạm hoãn với cấu hình hiện tại
+SAR-0003,hard,poor_detection,returned_incomplete,,100.0,78.4,"[0, 0, 39, 39]",0,8,896.705,808.037,88.668,,,,39.1507,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0006,hard,baseline,returned_incomplete,,100.0,78.4,"[0, 0, 39, 39]",3,8,882.324,821.035,61.289,56.267,603.621,,40.6222,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0006,hard,favorable,returned_incomplete,,100.0,117.6,"[0, 0, 39, 39]",6,8,1635.26,1600.914,34.346,40.853,1149.462,,51.3018,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0006,hard,sector_search,completed,,100.0,78.4,"[0, 0, 19, 19]",2,2,498.026,441.071,56.954,143.861,441.071,441.071,57.5336,Kiểm tra cảnh báo trước khi lặp lại
+SAR-0006,hard,battery_blocked,preflight_rejected,BATTERY_INSUFFICIENT,15.0,11.76,"[0, 0, 39, 39]",0,8,0.0,0.0,0.0,,,,11.76,Tạm hoãn với cấu hình hiện tại
+SAR-0006,hard,battery_limited,returned_incomplete,,34.0,26.656000000000002,"[0, 0, 39, 39]",1,8,247.353,184.973,62.38,56.267,56.267,,15.9652,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0006,hard,motor_heating,aborted_in_place,MOTOR_THERMAL_LIMIT,100.0,78.4,"[0, 0, 39, 39]",0,8,63.161,32.827,30.333,,,,75.652,Tạm hoãn với cấu hình hiện tại
+SAR-0006,hard,midflight_gust,aborted_in_place,WIND_GUST_LIMIT,100.0,78.4,"[0, 0, 39, 39]",1,8,62.73,62.73,0.0,56.267,56.267,,75.7649,Tạm hoãn với cấu hình hiện tại
+SAR-0006,hard,poor_detection,returned_incomplete,,100.0,78.4,"[0, 0, 39, 39]",1,8,882.324,821.035,61.289,335.077,335.077,,40.6222,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0009,hard,baseline,returned_incomplete,,100.0,78.4,"[0, 0, 39, 39]",3,8,895.512,789.796,105.716,118.343,555.616,,39.2598,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0009,hard,favorable,returned_incomplete,,100.0,117.6,"[0, 0, 39, 39]",7,8,1486.702,1458.72,27.981,68.426,1149.931,,57.0823,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0009,hard,sector_search,returned_incomplete,,100.0,78.4,"[0, 0, 19, 19]",1,2,649.863,568.385,81.478,409.956,409.956,,50.9522,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0009,hard,battery_blocked,preflight_rejected,BATTERY_INSUFFICIENT,15.0,11.76,"[0, 0, 39, 39]",0,8,0.0,0.0,0.0,,,,11.76,Tạm hoãn với cấu hình hiện tại
+SAR-0009,hard,battery_limited,returned_incomplete,,34.0,26.656000000000002,"[0, 0, 39, 39]",1,8,244.344,181.581,62.763,118.343,118.343,,15.7828,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0009,hard,motor_heating,returned_after_incident,MOTOR_OVERHEAT,100.0,78.4,"[0, 0, 39, 39]",0,8,57.88,43.218,14.662,,,,75.735,Tạm hoãn với cấu hình hiện tại
+SAR-0009,hard,midflight_gust,aborted_in_place,WIND_GUST_LIMIT,100.0,78.4,"[0, 0, 39, 39]",0,8,64.725,64.725,0.0,,,,75.2739,Tạm hoãn với cấu hình hiện tại
+SAR-0009,hard,poor_detection,returned_incomplete,,100.0,78.4,"[0, 0, 39, 39]",0,8,895.512,789.796,105.716,,,,39.2598,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0012,hard,baseline,returned_incomplete,,100.0,78.4,"[0, 0, 39, 39]",5,8,894.91,819.962,74.948,27.758,711.179,,38.9744,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0012,hard,favorable,returned_incomplete,,100.0,117.6,"[0, 0, 39, 39]",7,8,1795.265,1770.906,24.358,17.06,1278.633,,44.4475,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0012,hard,sector_search,completed,,100.0,78.4,"[0, 0, 19, 19]",2,2,413.783,331.143,82.64,101.486,331.143,331.143,60.6104,Cấu hình đạt mục tiêu trong lượt mô phỏng
+SAR-0012,hard,battery_blocked,preflight_rejected,BATTERY_INSUFFICIENT,15.0,11.76,"[0, 0, 39, 39]",0,8,0.0,0.0,0.0,,,,11.76,Tạm hoãn với cấu hình hiện tại
+SAR-0012,hard,battery_limited,returned_incomplete,,34.0,26.656000000000002,"[0, 0, 39, 39]",2,8,240.633,219.581,21.053,27.758,128.292,,16.1624,Điều chỉnh kế hoạch trước khi lặp lại
+SAR-0012,hard,motor_heating,returned_after_incident,MOTOR_OVERHEAT,100.0,78.4,"[0, 0, 39, 39]",1,8,86.98,53.318,33.662,27.758,27.758,,74.6494,Tạm hoãn với cấu hình hiện tại
+SAR-0012,hard,midflight_gust,aborted_in_place,WIND_GUST_LIMIT,100.0,78.4,"[0, 0, 39, 39]",1,8,60.163,60.163,0.0,27.758,27.758,,75.898,Tạm hoãn với cấu hình hiện tại
+SAR-0012,hard,poor_detection,returned_incomplete,,100.0,78.4,"[0, 0, 39, 39]",2,8,894.91,819.962,74.948,131.184,711.179,,38.9744,Điều chỉnh kế hoạch trước khi lặp lại

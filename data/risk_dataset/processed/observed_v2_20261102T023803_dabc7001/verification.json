@@ -1,0 +1,37 @@
+{
+  "full_tests_passed": 273,
+  "full_tests_wall_s": 132.48,
+  "focused_risk_tests_passed": 16,
+  "new_missions": 420,
+  "source_missions_including_seen_development": 540,
+  "contributing_missions": 532,
+  "zero_window_missions_retained": 8,
+  "dataset_rows": 236198,
+  "same_world_pairs": 210,
+  "physical_telemetry_rows_audited": 240956,
+  "observations_audited": 202967,
+  "all_future_labels_recomputed": true,
+  "source_and_archives_unchanged": true,
+  "model_reload_predictions_match": true,
+  "train_validation_calibration_test_groups_disjoint": true,
+  "test_family": "double_onset",
+  "selected_model_by_validation": "xgboost",
+  "test_macro_f1": 0.8421641042650896,
+  "test_critical_recall": 0.869615832363213,
+  "test_critical_misses": 112,
+  "test_critical_support": 859,
+  "same_packet_rule_macro_f1": 0.6779440516154125,
+  "same_packet_rule_critical_misses": 67,
+  "offline_gates_passed": false,
+  "gate_failures": [
+    "critical_recall"
+  ],
+  "class_probabilities_calibrated": true,
+  "m4_enabled": false,
+  "mission_benefit_demonstrated": false,
+  "model_sha256": {
+    "decision_tree.joblib": "66f9b87da5ea24f7fbab0b16f50b3d92c62b19da0295c2cb1213d2e5802d3c02",
+    "random_forest.joblib": "6ce8deeeb5fb885a69e44e145e5c6c64cb3be54a94f265df188db4e237eefde4",
+    "xgboost.joblib": "15fdc24ea042b3718b29cce3b8bf129cc13c809a85a82018c02ce788d8f2ab78"
+  }
+}

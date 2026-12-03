@@ -1,0 +1,66 @@
+# Display names only. Archive keys remain unchanged for reproducibility.
+cohorts:
+  single: RUN-EXPLORATORY · Các lần chạy độc lập
+  assignment_evaluation_20261107_v1: SAR-P12-EVAL · Đối chứng tìm kiếm nạn nhân P1/P2
+  assignment_pilot_20261107_v1: SAR-P12-PILOT-01 · Tiền khảo sát tìm kiếm P1/P2 —
+    Ghi nhận lỗi lưu dữ liệu
+  assignment_pilot_20261107_v2: SAR-P12-PILOT-02 · Tiền khảo sát tìm kiếm P1/P2 —
+    Kiểm chứng thu thập dữ liệu
+  baseline_final_20261028T105337_061179Z: BASE-INT-01 · Kiểm thử tích hợp các phương
+    pháp cơ sở — Đợt 1
+  baseline_final_20261028T110134_518189Z: BASE-INT-02 · Kiểm thử tích hợp các phương
+    pháp cơ sở — Đợt 2
+  baseline_validation_20261028T104114_687130Z: BASE-VALID · Kiểm chứng các phương
+    pháp cơ sở
+  faults_quality_evaluation_20261101_v2: FAULT-EVAL · Đối chứng vùng nguy hiểm và
+    sự cố pin
+  greedy_development_20261031T021411_092353Z_4854cde3: GREEDY-DEV · Thực nghiệm phát
+    triển chính sách tham lam
+  manual_search_demo: SAR-DEMO · Minh họa tìm kiếm nạn nhân theo vùng ưu tiên
+  preflight_limits_v5_20261028T145156_510906Z: WIND-PREFLIGHT · Kiểm chứng giới hạn
+    gió trước chuyến bay
+  research_evaluation_20261028T121751_438748Z_e8e09d86: PLAN-EVAL · Đối chứng Random,
+    quét zíc-zắc và GA
+  research_evaluation_20261028T134206_906703Z_11285e9d: GA-ABLATION · Đánh giá đóng
+    góp của GA trên cùng tập waypoint
+  research_evaluation_20261028T143847_872353Z_27bfe2c7: REPLAN-EVAL-01 · Đánh giá
+    tái lập kế hoạch theo luật — Đợt 1
+  research_evaluation_20261028T144702_801498Z_fb57ebc2: REPLAN-EVAL-02 · Đánh giá
+    tái lập kế hoạch theo luật — Đợt 2
+  research_evaluation_20261030T101549_302773Z_3d67997f: GA-DYNAMIC-EVAL · Đối chứng
+    GA và GA tái lập kế hoạch theo luật
+  research_evaluation_20261031T040657_906588Z_f27871e1: POLICY-EVAL · Đối chứng chính
+    sách tham lam và quét zíc-zắc
+  research_evaluation_20261105T022836_021760Z_f5a1b512: SAR-LEGACY-EVAL · Đối chứng
+    tìm kiếm nạn nhân — Quy tắc vùng ban đầu
+  research_pilot_20261028T120921_382558Z_910c559a: GA-PILOT · Tiền khảo sát tối ưu
+    quỹ đạo bằng GA
+  research_pilot_20261031T040458_658103Z_36319526: POLICY-PILOT · Tiền khảo sát đối
+    chứng tham lam và quét zíc-zắc
+  research_pilot_20261101T091957_590417Z_f036376a: FAULT-PILOT · Tiền khảo sát vùng
+    nguy hiểm và sự cố pin
+  research_pilot_20261105T022105_233633Z_935062ad: SAR-LEGACY-PILOT-01 · Tiền khảo
+    sát tìm kiếm — Kiểm tra cấu hình
+  research_pilot_20261105T022513_611920Z_d4217a29: SAR-LEGACY-PILOT-02 · Tiền khảo
+    sát tìm kiếm — Quy tắc vùng ban đầu
+  research_validation_20261028T134019_790513Z_2a81c43c: GA-DYNAMIC-VALID-01 · Kiểm
+    chứng waypoint chung trong môi trường động
+  research_validation_20261028T144752_704546Z_066a9a04: GA-DYNAMIC-VALID-02 · Kiểm
+    chứng GA tái lập kế hoạch trong giới hạn gió
+  research_validation_20261031T043805_693481Z_b6933041: FAULT-DEV-01 · Kiểm chứng
+    ứng phó sự cố — Bản phát triển 1
+  research_validation_20261031T044157_445512Z_11b30788: FAULT-DEV-02 · Kiểm chứng
+    ứng phó sự cố — Bản phát triển 2
+  rule_faults_validation_20261031_v6_final: FAULT-VALID · Kiểm chứng hồi quy tái lập
+    kế hoạch khi có sự cố
+  shared_runner_fix_validation_20261031T025804_753449Z_6d8513a0: RUNNER-REGRESSION
+    · Kiểm thử hồi quy bộ chạy thực nghiệm thống nhất
+  shared_runner_s01_20261031T022506_281082Z_4a4da6a8: RUNNER-INT · Kiểm thử tích hợp
+    bộ chạy trong môi trường tĩnh
+prefixes:
+  assignment_evaluation: SAR-P12-EVAL · Đối chứng tìm kiếm nạn nhân P1/P2
+  assignment_pilot: SAR-P12-PILOT · Tiền khảo sát tìm kiếm nạn nhân P1/P2
+  research_evaluation: PLAN-EVAL · Đánh giá phương pháp lập quỹ đạo
+  research_validation: PLAN-VALID · Kiểm chứng phương pháp lập quỹ đạo
+  research_pilot: PLAN-PILOT · Tiền khảo sát phương pháp lập quỹ đạo
+unknown_label: EXP · Bộ thực nghiệm bổ sung
